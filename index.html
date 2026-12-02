@@ -361,7 +361,7 @@
     <div class="hero-bar">
       <div>
         <div class="brand-title"><span class="pulse-dot"></span> Malaysia Trip 2026</div>
-        <div class="brand-sub">23 Dec – 3 Jan • 7 Pax • v3.1 (All 4 Stays Booked!)</div>
+        <div class="brand-sub">23 Dec – 3 Jan • 7 Pax • v3.2 (All 4 Stays Booked!)</div>
       </div>
       <div class="hero-right">
         <div class="clock-pill">
@@ -419,7 +419,7 @@
   <section class="panel active" id="panel-live">
     <div id="liveHeroArea"></div>
     <div id="liveTodayArea"></div>
-    <div class="sync-footer">Synced Master Schedule v3.1 (All 4 Stays Confirmed!) • Last Updated: 2 Dec 2026 • Tip: Tap browser Share → "Add to Home Screen" to pin like an app!</div>
+    <div class="sync-footer">Synced Master Schedule v3.2 (All 4 Stays Confirmed!) • Last Updated: 2 Dec 2026 • Tip: Tap browser Share → "Add to Home Screen" to pin like an app!</div>
   </section>
 
   <!-- PANEL 2: FULL 12-DAY PLAN -->
@@ -431,8 +431,8 @@
   <!-- PANEL 3: BOOKINGS -->
   <section class="panel" id="panel-bookings">
     <div class="alert-box alert-green">
-      <strong class="a-head">ALL 4 STAYS + FERRY + INNOVA 100% CONFIRMED! (Total MYR 2,305.87)</strong>
-      Penang VIP Suites (#1781994960), Arau H&amp;B Homestay (#1805140121 PAID), Langkawi Simfoni Lavanya Suite 06 (#1805141960 PAID + RM 200 dep paid), Modern Cozy 3BR Suite Near KLIA (#1805301480, MYR 123.32 auto-charge 30 Dec), Cuti Cuti 7-Pax Ferry (#1796191735-3075696 PAID), and Nafihan Toyota Innova Crysta (#ORD-6B0FCDB081B7C)!
+      <strong class="a-head">ALL 4 STAYS + FERRY + INNOVA 100% CONFIRMED!</strong>
+      Penang VIP Suites (#1781994960 • auto-payment 8 Dec), Arau H&amp;B Homestay (#1805140121 • Paid), Langkawi Simfoni Lavanya Suite 06 (#1805141960 • Paid + security deposit paid), Modern Cozy 3BR Suite Near KLIA (#1805301480 • auto-payment 30 Dec), Cuti Cuti 7-Pax Ferry (#1796191735-3075696 • Paid), and Nafihan Toyota Innova Crysta (#ORD-6B0FCDB081B7C • balance at pickup)!
     </div>
     <div class="booking-grid" id="bookingCards"></div>
   </section>
@@ -441,7 +441,7 @@
   <section class="panel" id="panel-cars">
     <div class="alert-box alert-blue">
       <strong class="a-head">Honda City (5-Seater Sedan) Space, Luggage &amp; Safety Guide</strong>
-      Boot is ~519L — pack ONLY 3–4 soft compressible duffels for Penang (Dec 24–26) &amp; Arau/Langkawi (Dec 27–30) and keep big hard suitcases at Ipoh home! Park Honda City at guarded covered Kuala Perlis Jetty parking at 5:20 AM Dec 28 (~RM 15–20/day). On Sat 2 Jan (Ipoh → KL with ALL Bengaluru suitcases), consider sending 2 adults + big suitcases via ETS Train (Ipoh → KL Sentral, 2h 15m)!
+      Boot is ~519L — pack ONLY 3–4 soft compressible duffels for Penang (Dec 24–26) &amp; Arau/Langkawi (Dec 27–30) and keep big hard suitcases at Ipoh home! Park Honda City at guarded covered Kuala Perlis Jetty parking at 5:20 AM Dec 28 (paid overnight lot). On Sat 2 Jan (Ipoh → KL with ALL Bengaluru suitcases), consider sending 2 adults + big suitcases via ETS Train (Ipoh → KL Sentral, 2h 15m)!
     </div>
     <div id="checklistsArea"></div>
   </section>
@@ -473,7 +473,7 @@
 
 <script>
 // ============================================================================
-// MASTER TRIP DATA (v3.0 — CONTINUOUS 24-HOUR TIME-WISE TRACK FOR ALL 12 DAYS!)
+// MASTER TRIP DATA (v3.2 — CONTINUOUS 24-HOUR TIME-WISE TRACK FOR ALL 12 DAYS!)
 // Zero gaps between slots so every minute of every day stays cleanly ON TRACK!
 // ============================================================================
 const TRIP_DAYS = [
@@ -484,7 +484,7 @@ const TRIP_DAYS = [
     stay: "Ravi & Raji's Home, Ipoh", pace: "Arrival & Welcome",
     tip: "Leave hard flight suitcases at Ipoh home tonight — pack 2–3 soft duffels for tomorrow's Penang drive!",
     slots: [
-      { start: "00:00", end: "14:25", tag: "stay", title: "Pre-Flight Prep (Bengaluru) & Car Prep (Ipoh)", sub: "BLR Dep 11:55 AM IST = 2:25 PM MYT", desc: "Praveen, Bowya & Arjun head to BLR airport (verify MDAC & passports). Ravi clears Honda City boot & tops up TnG/RFID (~RM 40 tolls each way).", map: "Kuala Lumpur International Airport" },
+      { start: "00:00", end: "14:25", tag: "stay", title: "Pre-Flight Prep (Bengaluru) & Car Prep (Ipoh)", sub: "BLR Dep 11:55 AM IST = 2:25 PM MYT", desc: "Praveen, Bowya & Arjun head to BLR airport (verify MDAC & passports). Ravi clears Honda City boot & tops up TnG/RFID for PLUS highway tolls.", map: "Kuala Lumpur International Airport" },
       { start: "14:25", end: "18:30", tag: "ferry", title: "Flight BLR → KLIA & Ravi Drives Ipoh → KLIA", sub: "Flight lands ~6:30 PM MYT • Ravi departs Ipoh ~3:15 PM", desc: "Praveen's family is airborne (BLR 11:55 AM IST → KLIA 6:30 PM MYT). Ravi drives Honda City south (~250 km, ~3 hrs) to meet at KLIA Arrival.", map: "Kuala Lumpur International Airport" },
       { start: "18:30", end: "19:30", tag: "stay", title: "Touchdown KLIA & Family Reunion!", sub: "Confirm Terminal 1 vs Terminal 2 • 4 Pax in Honda City", desc: "Immigration, baggage claim & SIM/eSIM pickup. Only 4 passengers tonight (Ravi, Praveen, Bowya, Arjun) — suitcases fit easily in Honda City boot!", map: "Kuala Lumpur International Airport" },
       { start: "19:30", end: "20:15", tag: "food", title: "Quick Dinner / Refreshments", sub: "KLIA Food Court or Rawang / Tapah R&R", desc: "Warm meal & drinks for Arjun (7) and adults before cruising north on PLUS Highway.", map: "Tapah R&R Northbound" },
@@ -505,7 +505,7 @@ const TRIP_DAYS = [
       { start: "08:45", end: "11:30", tag: "drive", title: "Road Trip: Ipoh → Penang (PLUS Northbound)", sub: "Via Menora Tunnel → Taiping → Juru", desc: "Scenic highway drive; allow moderate Christmas Eve buffer near Juru Toll & Penang Bridge.", map: "R&R Gunung Semanggol Northbound" },
       { start: "11:30", end: "12:30", tag: "food", title: "Home-Packed Lunch Picnic at R&R", sub: "R&R Gunung Semanggol (Northbound)", desc: "Shaded picnic pavilions, restrooms & stretch break for everyone before crossing Penang Bridge!", map: "R&R Gunung Semanggol Northbound" },
       { start: "12:30", end: "15:00", tag: "sight", title: "Penang Bridge & Pre-Check-in Coastal Stop", sub: "Gurney Bay Park / Straits Quay Marina", desc: "Cross Penang Bridge and let the kids play at Gurney Bay Waterfront Playground before VIP Suites 3:00 PM check-in.", map: "Gurney Bay Penang" },
-      { start: "15:00", end: "16:45", tag: "stay", title: "Check-in: VIP Suites Batu Ferringhi & Refresh", sub: "188 Jalan Batu Ferringhi • Unit 1202 (#1781994960)", desc: "Self Check-in via Lockbox (code 72h prior = Dec 21). 3 Queen Beds, seaview! Parking RM 1/entry or RM 10 overnight.", map: "188 Jalan Batu Ferringhi Penang", phone: "+60194801273", ref: "1781994960" },
+      { start: "15:00", end: "16:45", tag: "stay", title: "Check-in: VIP Suites Batu Ferringhi & Refresh", sub: "188 Jalan Batu Ferringhi • Unit 1202 (#1781994960)", desc: "Self Check-in via Lockbox (code 72h prior = Dec 21). 3 Queen Beds, seaview! Paid parking available on site.", map: "188 Jalan Batu Ferringhi Penang", phone: "+60194801273", ref: "1781994960" },
       { start: "16:45", end: "18:45", tag: "sight", title: "Batu Ferringhi Beach Play & Sunset", sub: "Steps from VIP Suites • Sunset ~7:00 PM", desc: "Sandcastles & splashing for Viyanka (6) & Arjun (7); optional banana boat / jet ski for Jaghan (12) & adults.", map: "Batu Ferringhi Beach Penang" },
       { start: "18:45", end: "19:45", tag: "food", title: "Indian Dinner Near Stay: Enca Restaurant", sub: "101-A Jalan Batu Ferringhi (3–5 mins away!)", desc: "Butter chicken, tandoori, garlic naan, palak paneer + kid-friendly dishes. Alt (10m): Sri Ananda Bahwan Tanjung Bungah.", map: "Enca Restaurant Batu Ferringhi" },
       { start: "19:45", end: "22:00", tag: "sight", title: "Fire Dance Show & Batu Ferringhi Night Market!", sub: "Bora Bora @ Ferringhi • Shows ~7:45 PM & 9:30 PM", desc: "Live beachfront flame & fire-poi show right on the sand! Follow with a lively stroll through Batu Ferringhi Night Market.", map: "Bora Bora Batu Ferringhi Penang" },
@@ -524,7 +524,7 @@ const TRIP_DAYS = [
       { start: "07:15", end: "08:15", tag: "food", title: "Indian Breakfast: Sri Ananda Bahwan", sub: "Tanjung Bungah (10 mins from stay • Opens 7 AM)", desc: "Crispy ghee thosai, idli, poori, vada, teh tarik & filter coffee in breezy garden huts.", map: "Sri Ananda Bahwan Tanjung Bungah" },
       { start: "08:15", end: "09:45", tag: "sight", title: "Thanneermalai Temple (Waterfall Hill)", sub: "Arulmigu Balathandayuthapani • Open 6 AM–12 PM", desc: "Climb 513 shaded steps at an easy pace with water breaks for kids; breathtaking Murugan gopuram & city panorama! Free entry.", map: "Arulmigu Balathandayuthapani Temple Penang" },
       { start: "09:45", end: "12:00", tag: "sight", title: "Penang Hill (Bukit Bendera)", sub: "Air Itam Lower Station (15 mins from temple)", desc: "Funicular train to cool 833m summit (use Fast Lane!). SkyDeck, Love Lock Bridge, hilltop Murugan temple, buggy ride / Habitat.", map: "Penang Hill Lower Station" },
-      { start: "12:00", end: "13:30", tag: "sight", title: "Kek Lok Si Temple (Famous Chinese Temple)", sub: "Air Itam — 5 mins from Penang Hill!", desc: "Feed tortoises at Liberation Pond! Take the Inclined Lift (~RM 16 return) up to giant bronze Kuan Yin statue + Pagoda of 10,000 Buddhas.", map: "Kek Lok Si Temple Penang" },
+      { start: "12:00", end: "13:30", tag: "sight", title: "Kek Lok Si Temple (Famous Chinese Temple)", sub: "Air Itam — 5 mins from Penang Hill!", desc: "Feed tortoises at Liberation Pond! Take the optional Inclined Lift up to giant bronze Kuan Yin statue + Pagoda of 10,000 Buddhas.", map: "Kek Lok Si Temple Penang" },
       { start: "13:30", end: "14:45", tag: "food", title: "Hearty Indian Lunch (George Town / Little India)", sub: "Sri Ananda Bahwan / Woodlands Veg / Kapitan", desc: "15 mins from Air Itam: Banana leaf rice (Macalister Rd), Pure Veg Thali (Woodlands), or Claypot Biryani (Restoran Kapitan).", map: "Woodlands Vegetarian Restaurant Penang" },
       { start: "14:45", end: "17:30", tag: "stay", title: "Afternoon Recovery Rest at VIP Suites", sub: "Nap, shower & cool ocean views", desc: "Essential kids' recharge after 513 temple steps + Penang Hill + Kek Lok Si!", map: "188 Jalan Batu Ferringhi Penang" },
       { start: "17:30", end: "19:30", tag: "sight", title: "Batu Ferringhi Beach / Avatar Secret Garden", sub: "Relaxed Christmas Evening", desc: "Seaside walk OR illuminated LED forest trees at Penang Avatar Secret Garden (after 7 PM, 10 mins away).", map: "Penang Avatar Secret Garden" },
@@ -559,13 +559,13 @@ const TRIP_DAYS = [
     alert: { type: "blue", title: "NO NIGHT BUS! Smooth Car Drive + Soft-Bag Packing", text: "Pack ONLY soft duffels in Honda City boot + 1 tiny Arau overnight pouch! Carry ALL 7 original passports + printed Cuti Cuti ferry PDF (#1796191735-3075696)." },
     tip: "Refuel Honda City in Arau tonight & park facing outward so tomorrow's 5:00 AM jetty run takes zero stops!",
     slots: [
-      { start: "00:00", end: "07:45", tag: "stay", title: "Overnight Rest & Morning Load-Up (Ipoh)", sub: "Wake up ~7:00 AM • Prepare Langkawi docs", desc: "Double-check passports, ferry PDF, Nafihan receipt & Simfoni RM 200 deposit receipt.", map: "Ipoh Perak Malaysia" },
-      { start: "07:45", end: "08:15", tag: "drive", title: "Load Honda City & Depart Ipoh Home", sub: "Check Passports, Ferry PDF & Driver's License!", desc: "<strong>PASSPORT CHECK: CARRY ALL 7 ORIGINAL PASSPORTS!</strong> Soft duffels in boot + printed ferry PDF (#1796191735-3075696), Nafihan receipt (#ORD-6B0FCDB081B7C), Simfoni RM 200 deposit receipt &amp; TnG card.", map: "Madras Mess Ipoh" },
+      { start: "00:00", end: "07:45", tag: "stay", title: "Overnight Rest & Morning Load-Up (Ipoh)", sub: "Wake up ~7:00 AM • Prepare Langkawi docs", desc: "Double-check passports, ferry PDF, Nafihan receipt & Simfoni security deposit receipt.", map: "Ipoh Perak Malaysia" },
+      { start: "07:45", end: "08:15", tag: "drive", title: "Load Honda City & Depart Ipoh Home", sub: "Check Passports, Ferry PDF & Driver's License!", desc: "<strong>PASSPORT CHECK: CARRY ALL 7 ORIGINAL PASSPORTS!</strong> Soft duffels in boot + printed ferry PDF (#1796191735-3075696), Nafihan receipt (#ORD-6B0FCDB081B7C), Simfoni security deposit receipt &amp; TnG card.", map: "Madras Mess Ipoh" },
       { start: "08:15", end: "09:15", tag: "food", title: "Breakfast at Madras Mess, Ipoh", sub: "Jalan Silibin / Jelapang (By Ipoh North Toll)", desc: "Piping hot thosai, idli, poori &amp; filter coffee before cruising north on PLUS Highway!", map: "Madras Mess Ipoh" },
       { start: "09:15", end: "11:30", tag: "drive", title: "Drive Ipoh → Perai (PLUS Northbound)", sub: "~145 km (~1h 45m – 2h 00m)", desc: "Smooth Sunday morning highway drive; quick restroom stretch at Gunung Semanggol R&amp;R if needed.", map: "Sri Muniswarar Alayam Jalan Baru Perai" },
       { start: "11:30", end: "13:30", tag: "sight", title: "Perai Ayya Muniswarar Temple &amp; 12:30 PM Temple Lunch!", sub: "Sri Muniswarar Alayam, Jalan Baru • Open 7 AM–2 PM", desc: "Peaceful family darshan before 2 PM break. <strong>12:30 PM Planned Lunch: Traditional Sunday temple lunch (Annadhanam) right inside Perai Ayya Muniswarar Temple!</strong> (Quick backup 3m away if ever needed: Jalan Baru / Nasi Kandar Pelita).", map: "Sri Muniswarar Alayam Jalan Baru Perai", phone: "+6043901957" },
       { start: "13:30", end: "16:00", tag: "drive", title: "Scenic Drive: Perai → Arau, Perlis", sub: "PLUS Northbound (~155 km, ~2h 15m)", desc: "Pass Sungai Petani & Alor Setar paddy fields into Perlis! Optional tea stop at Gurun R&R.", map: "Taman Saujana Impian Arau Perlis" },
-      { start: "16:00", end: "18:30", tag: "stay", title: "Check-in: H&B HOMESTAY PERLIS 1 (Arau) & Rest", sub: "Jalan Impian 4, Taman Saujana Impian • PAID (#1805140121)", desc: "MYR 200.46 PAID! 1 King + 2 Queen Beds, Free Parking & WiFi — only 18 km (15–20 mins) from Kuala Perlis Jetty! Confirm 5:00 AM early key-drop with host.", map: "Jalan Impian 4 Taman Saujana Impian Arau Perlis", ref: "1805140121" },
+      { start: "16:00", end: "18:30", tag: "stay", title: "Check-in: H&B HOMESTAY PERLIS 1 (Arau) & Rest", sub: "Jalan Impian 4, Taman Saujana Impian • PAID (#1805140121)", desc: "Paid & Confirmed! 1 King + 2 Queen Beds, Free Parking & WiFi — only 18 km (15–20 mins) from Kuala Perlis Jetty! Confirm 5:00 AM early key-drop with host.", map: "Jalan Impian 4 Taman Saujana Impian Arau Perlis", ref: "1805140121" },
       { start: "18:30", end: "20:30", tag: "food", title: "Indian / Mamak Dinner in Arau & Refuel Car", sub: "Nasi Kandar Yasmeen (Tok Arau) / Shikha's / Abdul Alim", desc: "Comforting dinner 5–10 mins from homestay. Buy bottled water & kids' morning snacks + top up Honda City petrol tonight!", map: "Nasi Kandar Yasmeen Arau Perlis" },
       { start: "20:30", end: "24:00", tag: "stay", title: "Early Lights Out! (4:30 AM Wake-Up)", sub: "Full restful sleep before 6:30 AM Langkawi ferry!", desc: "Set two alarms for 4:30 AM — way more refreshing than an overnight bus!", map: "Taman Saujana Impian Arau Perlis" }
     ]
@@ -575,19 +575,19 @@ const TRIP_DAYS = [
     title: "5 AM Arau → Ferry → Innova Crysta → Simfoni Lavanya & Cenang Sunset",
     route: "Arau → K.Perlis → Kuah → Wildlife → Cenang", transport: "Honda City → 6:30 AM Ferry → Innova Crysta",
     stay: "Simfoni Lavanya Suite 06 (PAID #1805141960)", pace: "Early Crossing + Island Fun",
-    alert: { type: "amber", title: "Innova Inspection & Simfoni Pool Rule!", text: "Before leaving Jetty Point: film 360° video, photo petrol bar/odometer/scratches & check all 4 tyres! At Simfoni Suite: ALWAYS change into DRY clothes after swimming (RM 200 penalty if wet!)." },
+    alert: { type: "amber", title: "Innova Inspection & Simfoni Pool Rule!", text: "Before leaving Jetty Point: film 360° video, photo petrol bar/odometer/scratches & check all 4 tyres! At Simfoni Suite: ALWAYS change into DRY clothes after swimming (strict house penalty applies if wet!)." },
     tip: "Mon 7:45 AM to Wed 3:30 PM = ~55.5 hrs on Langkawi (>48h rule) — you qualify for full Duty-Free allowances!",
     slots: [
       { start: "00:00", end: "04:30", tag: "stay", title: "Early Morning Sleep (Arau Homestay)", sub: "Alarms set for 4:30 AM sharp", desc: "Rest well before Langkawi island crossing!", map: "Taman Saujana Impian Arau Perlis" },
       { start: "04:30", end: "05:00", tag: "stay", title: "Wake Up & Early Key Drop (Arau)", sub: "H&B Homestay Perlis 1 • Depart sharp 5:00 AM", desc: "Check all rooms for passports/chargers, leave keys per host plan & roll out at 5:00 AM.", map: "Kuala Perlis Ferry Terminal" },
-      { start: "05:00", end: "05:40", tag: "drive", title: "Drive Arau → Kuala Perlis Covered Parking", sub: "18 km / 15–20 mins • Arrive ~5:20 AM", desc: "Park Honda City in guarded covered (berbumbung) lot beside Jetty (e.g., Yusof Bee / SBS Muara, ~RM 15–20/day). Hide valuables, photo bay & walk 3–5m to terminal.", map: "Yusof Bee Parking Kuala Perlis Jetty" },
-      { start: "05:40", end: "06:30", tag: "ferry", title: "Check In for 06:30 AM Langkawi Ferry!", sub: "Cuti Cuti Ref: 1796191735-3075696 (PAID MYR 618)", desc: "<strong>PASSPORTS MANDATORY: Present ferry ticket + ALL 7 ORIGINAL PASSPORTS!</strong> Grab hot teh tarik/coffee. WhatsApp Nafihan (+601110108985) that you're boarding 6:30 AM sailing.", map: "Kuala Perlis Ferry Terminal", phone: "+6049610099", ref: "1796191735-3075696" },
+      { start: "05:00", end: "05:40", tag: "drive", title: "Drive Arau → Kuala Perlis Covered Parking", sub: "18 km / 15–20 mins • Arrive ~5:20 AM", desc: "Park Honda City in guarded covered (berbumbung) lot beside Jetty (e.g., Yusof Bee / SBS Muara — paid overnight lot). Hide valuables, photo bay & walk 3–5m to terminal.", map: "Yusof Bee Parking Kuala Perlis Jetty" },
+      { start: "05:40", end: "06:30", tag: "ferry", title: "Check In for 06:30 AM Langkawi Ferry!", sub: "Cuti Cuti Ref: 1796191735-3075696 (Paid & Confirmed • 7 Pax)", desc: "<strong>PASSPORTS MANDATORY: Present ferry ticket + ALL 7 ORIGINAL PASSPORTS!</strong> Grab hot teh tarik/coffee. WhatsApp Nafihan (+601110108985) that you're boarding 6:30 AM sailing.", map: "Kuala Perlis Ferry Terminal", phone: "+6049610099", ref: "1796191735-3075696" },
       { start: "06:30", end: "07:45", tag: "ferry", title: "Ferry Crossing: Kuala Perlis → Kuah Jetty", sub: "~1 hr 15 min Andaman Sea crossing", desc: "Air-conditioned cabin (keep light jackets handy!). Docks at Jetty Point ~7:45 AM.", map: "Kuah Jetty Langkawi" },
-      { start: "07:45", end: "08:30", tag: "drive", title: "Pick Up Toyota Innova Crysta & Full Check!", sub: "Nafihan Car Rental • #ORD-6B0FCDB081B7C (Jetty Point)", desc: "<strong>PAY REMAINING CAR RENTAL BALANCE AT PICKUP POINT</strong> (confirm RM 454 vs RM 504 ahead!). BEFORE DRIVING: 360° video, photo scratches/fuel gauge/odometer (send on WA!), check all 4 tyres &amp; rear AC vents!", map: "Jetty Point Complex Langkawi", phone: "+601110108985", ref: "ORD-6B0FCDB081B7C" },
+      { start: "07:45", end: "08:30", tag: "drive", title: "Pick Up Toyota Innova Crysta & Full Check!", sub: "Nafihan Car Rental • #ORD-6B0FCDB081B7C (Jetty Point)", desc: "<strong>PAYMENT REMINDER: PAY REMAINING CAR RENTAL BALANCE AT PICKUP POINT</strong> (confirm final balance w/ Nafihan ahead!). BEFORE DRIVING: 360° video, photo scratches/fuel gauge/odometer (send on WA!), check all 4 tyres &amp; rear AC vents!", map: "Jetty Point Complex Langkawi", phone: "+601110108985", ref: "ORD-6B0FCDB081B7C" },
       { start: "08:30", end: "10:30", tag: "food", title: "Kuah Indian Breakfast & Eagle Square", sub: "Apathaas Taste / Tomato Nasi Kandar + Dataran Lang", desc: "South Indian breakfast at Apathaas Taste (Kelana Mas, opens 7 AM) or 24-hr Tomato / Hameed's. Then iconic family photos at Eagle Square (2 mins away, free!).", map: "Apathaas Taste Indian Restaurant Langkawi" },
-      { start: "10:30", end: "12:45", tag: "sight", title: "Langkawi Wildlife Park (Fully Covered!)", sub: "15 mins from Kuah • Open 8:30 AM–5:30 PM", desc: "100% shaded walkways! Buy RM 10 feed packs so Viyanka (6), Arjun (7) & Jaghan (12) can hand-feed parrots, flamingos, deer & rabbits!", map: "Langkawi Wildlife Park" },
+      { start: "10:30", end: "12:45", tag: "sight", title: "Langkawi Wildlife Park (Fully Covered!)", sub: "15 mins from Kuah • Open 8:30 AM–5:30 PM", desc: "100% shaded walkways! Grab animal feed packs so Viyanka (6), Arjun (7) & Jaghan (12) can hand-feed parrots, flamingos, deer & rabbits!", map: "Langkawi Wildlife Park" },
       { start: "12:45", end: "15:00", tag: "food", title: "Kuah Indian Lunch & HIG Duty-Free Stop", sub: "Apathaas / Taj Palace / Maroush + HIG Mall", desc: "Hearty Indian lunch in Kuah followed by quick AC stop at Haji Ismail Group (HIG Mall) for water, kids' snacks & chocolates!", map: "Haji Ismail Group Complex Langkawi" },
-      { start: "15:00", end: "17:15", tag: "stay", title: "Check-in: Simfoni Lavanya Suite 06 &amp; Pool/Rest!", sub: "Jalan Simfoni, Kuah (7–10m from Jetty) • #1805141960", desc: "PAID RM 425.14! 4 Queen Beds + Free Parking + Pool! Key self-collection (+60127403818); <strong>RM 200 Deposit ALREADY PAID (keep receipt handy!)</strong> + Heritage Tax. DRY clothes required after pool (RM 200 fine!).", map: "Jalan Simfoni Kuah Langkawi", phone: "+60127403818", ref: "1805141960" },
+      { start: "15:00", end: "17:15", tag: "stay", title: "Check-in: Simfoni Lavanya Suite 06 &amp; Pool/Rest!", sub: "Jalan Simfoni, Kuah (7–10m from Jetty) • #1805141960", desc: "Paid & Confirmed! 4 Queen Beds + Free Parking + Pool! Key self-collection (+60127403818); <strong>Security Deposit ALREADY PAID (keep official receipt handy!)</strong> + local Heritage Tax reminder. DRY clothes required after pool (strict house fine if wet!).", map: "Jalan Simfoni Kuah Langkawi", phone: "+60127403818", ref: "1805141960" },
       { start: "17:15", end: "21:30", tag: "sight", title: "Pantai Cenang Sunset & Indian Dinner!", sub: "25–30 mins drive in Innova Crysta • Sunset ~7:15 PM", desc: "White-sand beach play + Indian dinner at Mumbai Palace, Asian Tadka, Taj Mahal, or Kirthika Kitchen. Optional beachfront fire spinners → drive back to Simfoni Suite!", map: "Mumbai Palace Langkawi Pantai Cenang" },
       { start: "21:30", end: "24:00", tag: "stay", title: "Goodnight at Simfoni Lavanya Suite 06", sub: "Rest well for SkyCab & SkyBridge tomorrow!", desc: "Quiet hours after 11 PM; recharge phones & cameras for full island loop!", map: "Jalan Simfoni Kuah Langkawi" }
     ]
@@ -605,7 +605,7 @@ const TRIP_DAYS = [
       { start: "09:30", end: "13:15", tag: "sight", title: "Langkawi SkyCab, SkyBridge & Oriental Village!", sub: "Mount Machinchang • Open 9:30 AM–6:00 PM", desc: "Cable car to 708m peak + iconic curved SkyBridge (optional SkyGlide lift!). Bundled kids' hits: 3D Art in Paradise, SkyRex 3D dinosaur tram & SkyDome!", map: "Langkawi SkyCab" },
       { start: "13:15", end: "14:30", tag: "food", title: "Indian Lunch at Pantai Cenang", sub: "Asian Tadka / Mumbai Palace / Kirthika Kitchen", desc: "20 mins south from Oriental Village — cool AC lunch & hydration break.", map: "Asian Tadka Langkawi" },
       { start: "14:30", end: "16:45", tag: "sight", title: "Underwater World Langkawi (or Tanjung Rhu)", sub: "Holiday Hours 9:30 AM–6:30 PM", desc: "Option A: 15m shark/ray tunnel, Rockhopper & African Penguins & seals! Option B: Calm turquoise water at Tanjung Rhu Beach + Black Sand Beach.", map: "Underwater World Langkawi" },
-      { start: "16:45", end: "18:45", tag: "stay", title: "Simfoni Pool Swim / Maha Tower Kuah Sunset", sub: "Flexible Late Afternoon", desc: "Fun kids' swim at Simfoni Lavanya (change into DRY clothes before lift — RM 200 fine!) OR sunset stroll at Maha Tower waterfront!", map: "MAHA Tower Langkawi" },
+      { start: "16:45", end: "18:45", tag: "stay", title: "Simfoni Pool Swim / Maha Tower Kuah Sunset", sub: "Flexible Late Afternoon", desc: "Fun kids' swim at Simfoni Lavanya (change into DRY clothes before lift — strict wet-clothes fine!) OR sunset stroll at Maha Tower waterfront!", map: "MAHA Tower Langkawi" },
       { start: "18:45", end: "21:00", tag: "food", title: "Tuesday Kedawang Night Market + Indian Dinner", sub: "Tuesday Pasar Malam (5–10 PM) or Kuah Dining", desc: "Mango shakes & local treats at Kedawang Night Market + Indian dinner at Cenang or Kuah (Taj Palace / Apathaas / Maroush).", map: "Kedawang Night Market Langkawi" },
       { start: "21:00", end: "24:00", tag: "stay", title: "Pack Bags & Goodnight (Simfoni Suite)", sub: "Prep for Strict <12 PM Photo Check-out Tomorrow!", desc: "Tie up rubbish bags & check petrol level for tomorrow's Kuah refuel before returning the Innova Crysta!", map: "Jalan Simfoni Kuah Langkawi" }
     ]
@@ -616,17 +616,17 @@ const TRIP_DAYS = [
     route: "Simfoni → Kilim → Jetty → K.Perlis → Ipoh", transport: "Innova → 3:30 PM Ferry → Honda City",
     stay: "Ravi & Raji's Home, Ipoh (~9:30 PM!)", pace: "Zero-Stress Return Countdown",
     alert: { type: "green", title: "Smooth Return Timeline (Every Buffer Built In!)", text: "11:45 AM: Trash to bin + Mailbox key PHOTO to +60127403818! → 1:30 PM: Refuel Innova → 2:00 PM: Return Innova at Jetty Point (30m early!) → 2:20 PM: Ferry Check-in → 3:30 PM Ferry → 4:45 PM K.Perlis → Drive Honda City home (~9:30 PM)!" },
-    tip: "Verify tomorrow morning (Dec 31 before 12 PM) that Simfoni Suite's RM 200 deposit refund has arrived!",
+    tip: "Verify tomorrow morning (Dec 31 before 12 PM) that Simfoni Suite's refundable security deposit has been returned!",
     slots: [
       { start: "00:00", end: "07:45", tag: "stay", title: "Overnight Rest & Final Langkawi Packing", sub: "Keep passports & duty-free receipts accessible!", desc: "Pack soft bags ready to load into Innova Crysta.", map: "Jalan Simfoni Kuah Langkawi" },
       { start: "07:45", end: "08:45", tag: "food", title: "Breakfast in Kuah & Load Bags", sub: "Apathaas Taste / Tomato Nasi Kandar", desc: "Quick breakfast before morning Kilim Mangrove boat tour or Duty-Free shopping.", map: "Apathaas Taste Indian Restaurant Langkawi" },
-      { start: "08:45", end: "11:20", tag: "sight", title: "Private 2-Hr Kilim Mangrove Boat Tour (or Duty-Free)", sub: "Kilim Jetty (15 mins from Simfoni) • ~RM 350–400/boat", desc: "Option A: Charter private boat for all 7 — Bat Cave, Eagle Feeding, Floating Fish Farm & mangrove rivers! Option B: HIG Mall duty-free shopping (48h rule met!).", map: "Kilim Karst Geoforest Park Jetty" },
-      { start: "11:20", end: "12:15", tag: "stay", title: "STRICT Check-out: Simfoni Lavanya Suite 06", sub: "ALL 3 Steps Before 12:00 PM Sharp!", desc: "1) Carry ALL rubbish to parking/lobby big bin (RM 20 fine if skipped). 2) Drop access card & key into mailbox AND WhatsApp photo to +60127403818 BEFORE 12 PM (RM 50/hr late fee!). 3) Confirm bank info for RM 200 deposit refund!", map: "Jalan Simfoni Kuah Langkawi", phone: "+60127403818", ref: "1805141960" },
+      { start: "08:45", end: "11:20", tag: "sight", title: "Private 2-Hr Kilim Mangrove Boat Tour (or Duty-Free)", sub: "Kilim Jetty (15 mins from Simfoni) • Private Boat for 7", desc: "Option A: Charter private boat for all 7 — Bat Cave, Eagle Feeding, Floating Fish Farm & mangrove rivers! Option B: HIG Mall duty-free shopping (48h rule met!).", map: "Kilim Karst Geoforest Park Jetty" },
+      { start: "11:20", end: "12:15", tag: "stay", title: "STRICT Check-out: Simfoni Lavanya Suite 06", sub: "ALL 3 Steps Before 12:00 PM Sharp!", desc: "1) Carry ALL rubbish to parking/lobby big bin (rubbish fine if skipped). 2) Drop access card & key into mailbox AND WhatsApp photo to +60127403818 BEFORE 12 PM (hourly late fee!). 3) Confirm bank info for refundable security deposit return!", map: "Jalan Simfoni Kuah Langkawi", phone: "+60127403818", ref: "1805141960" },
       { start: "12:15", end: "13:30", tag: "food", title: "Final Langkawi Indian Lunch in Kuah", sub: "Maroush / Apathaas / Taj Palace / Hameed's", desc: "Relaxed farewell island lunch just 5–8 mins from Jetty Point!", map: "Maroush Restaurant Kuah Langkawi" },
-      { start: "13:30", end: "14:15", tag: "drive", title: "Refuel & Return Innova Crysta (30 Mins Early!)", sub: "Jetty Point • Nafihan (+601110108985) • Official End 2:30 PM", desc: "Refuel in Kuah to exact pickup bar (save receipt!). Meet agent by 2:00 PM → film 360° return video + fuel bar photo → confirm clean return & RM 50 deposit!", map: "Jetty Point Complex Langkawi", phone: "+601110108985", ref: "ORD-6B0FCDB081B7C" },
+      { start: "13:30", end: "14:15", tag: "drive", title: "Refuel & Return Innova Crysta (30 Mins Early!)", sub: "Jetty Point • Nafihan (+601110108985) • Official End 2:30 PM", desc: "Refuel in Kuah to exact pickup bar (save receipt!). Meet agent by 2:00 PM → film 360° return video + fuel bar photo → confirm clean return & security deposit settled!", map: "Jetty Point Complex Langkawi", phone: "+601110108985", ref: "ORD-6B0FCDB081B7C" },
       { start: "14:15", end: "15:30", tag: "ferry", title: "Check In at Kuah Jetty for 03:30 PM Ferry!", sub: "Cuti Cuti Ref: 1796191735-3075696 (PL-KP 15:30)", desc: "Arrive 60–75 mins ahead! <strong>PASSPORTS MANDATORY: Keep ALL 7 ORIGINAL PASSPORTS + duty-free receipts ready</strong> for customs scan.", map: "Kuah Jetty Langkawi", phone: "+6049610099", ref: "1796191735-3075696" },
       { start: "15:30", end: "16:50", tag: "ferry", title: "Ferry Crossing: Kuah Jetty → Kuala Perlis", sub: "Confirmed 15:30 sailing (~1 hr 15 min)", desc: "Disembark Kuala Perlis Jetty ~4:45 PM & walk 3–5 mins to Covered Parking lot.", map: "Kuala Perlis Ferry Terminal" },
-      { start: "16:50", end: "17:15", tag: "drive", title: "Pick Up Honda City & Depart Kuala Perlis", sub: "Settle parking (~RM 45–60) & quick tyre check", desc: "Load soft bags & Langkawi chocolates cleanly into Honda City boot and hit PLUS Southbound!", map: "Kuala Perlis Ferry Terminal" },
+      { start: "16:50", end: "17:15", tag: "drive", title: "Pick Up Honda City & Depart Kuala Perlis", sub: "Settle overnight parking & quick tyre check", desc: "Load soft bags & Langkawi chocolates cleanly into Honda City boot and hit PLUS Southbound!", map: "Kuala Perlis Ferry Terminal" },
       { start: "17:15", end: "21:45", tag: "drive", title: "Drive Kuala Perlis → Ipoh Home (w/ R&R Dinner!)", sub: "~295 km (~3h 30m driving + 45m dinner stop)", desc: "Relaxed dinner & stretch stop around 7:00 PM at Gurun / Alor Setar / Gunung Semanggol R&R. Reach Ipoh comfortably by ~9:15–9:45 PM!", map: "R&R Gurun Southbound" },
       { start: "21:45", end: "24:00", tag: "stay", title: "Back Home Safely in Ipoh — Sleep Well!", sub: "Full rest day tomorrow (Thu Dec 31)!", desc: "Unpack & enjoy a deep, comfy sleep at home!", map: "Ipoh Perak Malaysia" }
     ]
@@ -637,12 +637,12 @@ const TRIP_DAYS = [
     route: "Ipoh (Local & Rest)", transport: "Honda City (Minimal)",
     stay: "Ravi & Raji's Home, Ipoh", pace: "Recovery + NYE",
     alert: { type: "blue", title: "Qing Xin Ling Is CLOSED Tomorrow (Jan 1 Public Holiday!)", text: "Reopened Oct 2026 but closed Sundays & Public Holidays — Thu 31 Dec afternoon (before 5 PM) is your ONLY window if you want to visit!" },
-    tip: "Check before 12:00 PM today that the RM 200 Simfoni Lavanya deposit refund has been credited!",
+    tip: "Check before 12:00 PM today that the Simfoni Lavanya refundable security deposit has been credited!",
     slots: [
       { start: "00:00", end: "09:00", tag: "stay", title: "Sleep In & Home Recovery (Ipoh)", sub: "Zero morning rush!", desc: "Rest comfortably after Langkawi trip.", map: "Ipoh Perak Malaysia" },
-      { start: "09:00", end: "13:00", tag: "stay", title: "Home Brunch, Laundry & Raji's Class", sub: "Check Simfoni RM 200 deposit refund (<12 PM!)", desc: "Home breakfast, unpack Langkawi chocolates, refresh laundry & verify RM 200 refund from Simfoni host. Raji attends her scheduled class.", map: "Ipoh Perak Malaysia" },
+      { start: "09:00", end: "13:00", tag: "stay", title: "Home Brunch, Laundry & Raji's Class", sub: "Check Simfoni deposit refund (<12 PM!)", desc: "Home breakfast, unpack Langkawi chocolates, refresh laundry & verify security deposit refund from Simfoni host. Raji attends her scheduled class.", map: "Ipoh Perak Malaysia" },
       { start: "13:00", end: "15:00", tag: "food", title: "Relaxed Ipoh Family Lunch", sub: "Home Feast or Ganesh Mess / Sri Ananda Bahwan", desc: "Comforting home lunch or rustic Ipoh Banana Leaf Rice!", map: "Sri Ananda Bahwan Ipoh" },
-      { start: "15:00", end: "17:30", tag: "sight", title: "Optional: Qing Xin Ling (Open Today Only!)", sub: "Gunung Rapat • Closes 5 PM (~RM 12) • Closed Jan 1", desc: "Flat, shaded nostalgic cultural village with vintage shophouses, limestone lake & family tandem bikes — OR chill at home / movie at Ipoh Parade!", map: "Qing Xin Ling Leisure and Cultural Village Ipoh" },
+      { start: "15:00", end: "17:30", tag: "sight", title: "Optional: Qing Xin Ling (Open Today Only!)", sub: "Gunung Rapat • Closes 5 PM (Ticketed Entry) • Closed Jan 1", desc: "Flat, shaded nostalgic cultural village with vintage shophouses, limestone lake & family tandem bikes — OR chill at home / movie at Ipoh Parade!", map: "Qing Xin Ling Leisure and Cultural Village Ipoh" },
       { start: "17:30", end: "19:00", tag: "stay", title: "Freshen Up for New Year's Eve", sub: "Get ready to welcome 2027!", desc: "Short home rest before New Year's Eve celebration!", map: "Ipoh Perak Malaysia" },
       { start: "19:00", end: "24:00", tag: "food", title: "New Year's Eve Dinner & 2027 Countdown!", sub: "Pakeeza / Sri Ananda Bahwan / Lost World Night Park", desc: "Celebratory NYE Mughlai dinner at Pakeeza or home BBQ! Optional: Lost World of Tambun Hot Springs & Luminous Forest (6–11 PM) or cozy midnight countdown at home!", map: "Pakeeza Restaurant Ipoh" }
     ]
@@ -657,7 +657,7 @@ const TRIP_DAYS = [
       { start: "00:00", end: "08:30", tag: "stay", title: "Happy New Year 2027! Morning Rest", sub: "Ready by 8:30 AM for Old Town breakfast", desc: "Welcome 2027! Comfy walking shoes, hats & water bottles for Ipoh sightseeing!", map: "Ipoh Perak Malaysia" },
       { start: "08:30", end: "09:30", tag: "food", title: "Ipoh Breakfast & Iconic Ipoh White Coffee", sub: "Sri Ananda Bahwan / M Salim + Old Town Coffee", desc: "Kick off 2027 with thosai/roti canai and authentic Ipoh White Coffee!", map: "Ipoh Old Town White Coffee" },
       { start: "09:30", end: "11:45", tag: "sight", title: "Concubine Lane & Ipoh Old Town Heritage Walk", sub: "Lorong Panglima • Visit early before midday heat!", desc: "Red-lantern alley, rainbow toast, tau fu fah, ice balls, Kong Heng Square, Ernest Zacharevic murals, Birch Clock Tower & Ipoh Railway Station!", map: "Concubine Lane Ipoh" },
-      { start: "11:45", end: "13:15", tag: "sight", title: "Gunung Lang Park (or Perak Cave Temple)", sub: "10–15 mins north of Old Town", desc: "Option A: Fun 5-min scenic boat ride across limestone lake (RM 3 / RM 1.50) to mini-zoo & boardwalks! Option B: Perak Cave Temple giant golden Buddha.", map: "Gunung Lang Recreational Park Ipoh" },
+      { start: "11:45", end: "13:15", tag: "sight", title: "Gunung Lang Park (or Perak Cave Temple)", sub: "10–15 mins north of Old Town", desc: "Option A: Fun 5-min scenic ticketed boat ride across limestone lake to mini-zoo & boardwalks! Option B: Perak Cave Temple giant golden Buddha.", map: "Gunung Lang Recreational Park Ipoh" },
       { start: "13:15", end: "14:30", tag: "food", title: "Signature Ipoh Indian Lunch", sub: "Ganesh Mess / Restoran M Salim / Sri Ananda Bahwan", desc: "Rustic Banana Leaf Rice or Ipoh's famous M Salim Nasi Kandar / Briyani!", map: "Restoran M Salim Ipoh" },
       { start: "14:30", end: "15:25", tag: "sight", title: "Kek Lok Tong Cave Temple & Zen Garden", sub: "Gunung Rapat • Closes ~4:30 PM (Free Entry)", desc: "Walk through a colossal limestone cavern into a breathtaking hidden valley lake & zen garden!", map: "Kek Lok Tong Cave Temple Ipoh" },
       { start: "15:25", end: "16:35", tag: "sight", title: "Tasik Cermin (Mirror Lake)", sub: "5 mins from Kek Lok Tong • Closes 5:00 PM", desc: "Walk through a dramatic dark mining tunnel into a hidden emerald lake framed by towering limestone walls (+ optional calm boat ride!).", map: "Tasik Cermin Ipoh" },
@@ -678,7 +678,7 @@ const TRIP_DAYS = [
       { start: "09:30", end: "12:30", tag: "drive", title: "Road Trip: Ipoh → Kota Warisan / Sepang", sub: "PLUS Southbound → ELITE Highway (~250 km, ~3 hrs)", desc: "Smooth Saturday cruise bypassing downtown KL traffic! Quick coffee & stretch break at Tapah or Rawang R&R.", map: "Kota Warisan Sepang Selangor" },
       { start: "12:30", end: "14:00", tag: "food", title: "Indian / Mamak Lunch in Kota Warisan", sub: "Restoran Al-Bismi / Restoran Ceria Maju (5 mins from Suite!)", desc: "Banana leaf rice, biryani, roti canai & teh tarik right beside your Kota Warisan stay before check-in!", map: "Restoran Al-Bismi Kota Warisan Sepang" },
       { start: "14:00", end: "15:00", tag: "sight", title: "Optional Stop: Putrajaya Pink Mosque OR Head Early to Mitsui", sub: "Putrajaya ~15m • Mitsui Outlet Park ~10–15m (Opens 10 AM)", desc: "Quick scenic family photo stop at Putra Mosque (Putrajaya) OR cool off early inside Mitsui Outlet Park KLIA before 3:00 PM check-in!", map: "Mitsui Outlet Park KLIA Sepang" },
-      { start: "15:00", end: "16:30", tag: "stay", title: "Check-in: Modern Cozy 3BR Suite Near KLIA &amp; Web Check-in!", sub: "1 Jalan WP 3/3, 43900 Sepang • #1805301480 (+60387031962)", desc: "CONFIRMED (MYR 123.32 auto-charges 30 Dec)! 100 m² 3BR Suite (2 Queen + 1 Single Bed, FREE Parking, WiFi &amp; Gym). Drop all suitcases &amp; complete online web check-in for tomorrow's 9:30 AM flight!", map: "1 Jalan WP 3/3 Sepang 43900", phone: "+60387031962", ref: "1805301480" },
+      { start: "15:00", end: "16:30", tag: "stay", title: "Check-in: Modern Cozy 3BR Suite Near KLIA &amp; Web Check-in!", sub: "1 Jalan WP 3/3, 43900 Sepang • #1805301480 (+60387031962)", desc: "Confirmed (Payment Reminder: Auto-payment scheduled 30 Dec)! 100 m² 3BR Suite (2 Queen + 1 Single Bed, FREE Parking, WiFi &amp; Gym). Drop all suitcases &amp; complete online web check-in for tomorrow's 9:30 AM flight!", map: "1 Jalan WP 3/3 Sepang 43900", phone: "+60387031962", ref: "1805301480" },
       { start: "16:30", end: "20:00", tag: "sight", title: "Mitsui Outlet Park KLIA Sepang (Shopping &amp; Family Hangout!)", sub: "Persiaran Komersial, 64000 KLIA • Open until 10:00 PM", desc: "Huge factory outlet deals (Nike, Adidas, Coach, Puma, Skechers, kids' wear, luggage &amp; chocolates!), 100% air-conditioned with cafés, Japan Avenue &amp; live KLIA flight screens!", map: "Mitsui Outlet Park KLIA Sepang" },
       { start: "20:00", end: "21:30", tag: "food", title: "Farewell Malaysia Family Dinner", sub: "Restoran Al-Bismi / Ceria Maju (Kota Warisan) or Mitsui", desc: "Relaxed final family dinner just 5 mins from your suite — zero traffic stress!", map: "Restoran Al-Bismi Kota Warisan Sepang" },
       { start: "21:30", end: "24:00", tag: "stay", title: "Pack Mitsui Shopping &amp; Early Sleep (5:30 AM Wake-Up!)", sub: "Only 15–20 mins drive to KLIA tomorrow!", desc: "Pack Mitsui purchases inside checked suitcases (check weight limits!). Confirm KLIA Terminal 1 vs Terminal 2 &amp; place ALL 7 passports + boarding passes by the door!", map: "1 Jalan WP 3/3 Sepang 43900" }
@@ -703,15 +703,15 @@ const TRIP_DAYS = [
 
 const BOOKINGS = [
   {
-    status: "CONFIRMED (Auto-Charge 8 Dec)", stClass: "st-conf",
+    status: "CONFIRMED (Auto-Pay 8 Dec)", stClass: "st-conf",
     title: "1. VIP Suites — Penang (2 Nights)",
     ref: "1781994960",
     rows: [
       ["Dates", "Thu 24 Dec (3:00 PM) → Sat 26 Dec (12:00 PM)"],
       ["Unit", "VIP Suite Seaview Batu Ferringhi 3 Rooms - 1202 (3 Queen Beds, 79 m²)"],
       ["Address", "188 Jalan Batu Ferringhi, 11100 Penang"],
-      ["Payment", "MYR 433.95 (Auto-charges 8 Dec, Visa ••3245; Free cancel until 9 Dec 11:59 PM)"],
-      ["Check-in / Parking", "Self Check-in Lockbox (code Dec 21) • Parking RM 1/entry or RM 10/night"]
+      ["Payment", "Payment Reminder: Auto-payment scheduled 8 Dec (Free cancel until 9 Dec 11:59 PM)"],
+      ["Check-in / Parking", "Self Check-in Lockbox (code Dec 21) • Paid parking on site"]
     ],
     warn: "Booked as 6 adults (kids 3–7 free in existing beds). WhatsApp +60194801273 by Dec 21 to confirm 7 guests & lockbox code.",
     phone: "+60194801273", map: "188 Jalan Batu Ferringhi Penang"
@@ -724,24 +724,24 @@ const BOOKINGS = [
       ["Dates", "Sun 27 Dec (2:00 PM) → Mon 28 Dec (Early 5:00 AM Exit! Official 12 PM)"],
       ["Unit", "Spacious Landed Homestay (1 King + 2 Queen Beds) • 4 Adults + 3 Kids"],
       ["Address", "Jalan Impian 4, Taman Saujana Impian, 02600 Arau, Perlis (~18 km / 15–20m to Jetty)"],
-      ["Payment", "MYR 200.46 PAID (Free cancel until 12 Dec 11:59 PM)"],
+      ["Payment", "Paid & Confirmed (Free cancel until 12 Dec 11:59 PM)"],
       ["Benefits", "FREE Parking & Free WiFi (no breakfast)"]
     ],
     warn: "No phone listed on Agoda — message host via Agoda Messages ahead to confirm host phone & 5:00 AM early checkout key-drop!",
     map: "Jalan Impian 4 Taman Saujana Impian Arau Perlis"
   },
   {
-    status: "PAID (+RM 200 DEPOSIT PAID)", stClass: "st-paid",
+    status: "PAID (Deposit Paid)", stClass: "st-paid",
     title: "3. Langkawi Simfoni Lavanya Suite 06 — Kuah (2 Nights)",
     ref: "1805141960",
     rows: [
       ["Dates", "Mon 28 Dec (3:00 PM) → Wed 30 Dec (12:00 PM)"],
       ["Unit", "88 m² Apartment • 4 Queen Beds! • 4 Adults + 3 Kids (12, 7, 6)"],
       ["Address", "Jalan Simfoni, 07000 Kuah, Langkawi (2–3 km / 7–10m from Kuah Jetty!)"],
-      ["Payment", "MYR 425.14 PAID (Non-refundable) + RM 200 Deposit ALREADY PAID"],
+      ["Payment", "Paid & Confirmed (Non-refundable) • Refundable security deposit already paid"],
       ["Benefits", "FREE Parking, Free WiFi & Shared Swimming Pool"]
     ],
-    warn: "RM 200 DEPOSIT ALREADY PAID — FOLLOW UP WITH HOST (+60127403818) FOR OFFICIAL RECEIPT! Strict rules: Mailbox key PHOTO checkout <12 PM (RM 50/hr late) • Bin rubbish (RM 20 fine) • DRY clothes after pool (RM 200 fine)!",
+    warn: "SECURITY DEPOSIT ALREADY PAID — FOLLOW UP WITH HOST (+60127403818) FOR OFFICIAL RECEIPT! Strict rules: Mailbox key PHOTO checkout <12 PM (hourly late fee) • Bin rubbish (penalty if left) • DRY clothes after pool (strict house fine)!",
     phone: "+60127403818", wa: "60127403818", map: "Jalan Simfoni Kuah Langkawi"
   },
   {
@@ -752,33 +752,33 @@ const BOOKINGS = [
       ["Onward", "Mon 28 Dec • 06:30 AM (Kuala Perlis → Kuah Jetty, ~1h 15m → arr ~7:45 AM)"],
       ["Return", "Wed 30 Dec • 03:30 PM (Kuah Jetty → Kuala Perlis, ~1h 15m → arr ~4:45 PM)"],
       ["Passengers", "7 Pax (5 Adult + 2 Child Non-MyKad) • Sales ID: 2471741 / Merchant ID: 8982737"],
-      ["Payment", "MYR 618.00 PAID (incl. MYR 28 fee) • Operator: Langkawi Ferry Line Ventures"]
+      ["Payment", "Paid & Confirmed (7 Pax Two-Way) • Operator: Langkawi Ferry Line Ventures"]
     ],
     warn: "PASSPORTS MANDATORY: Download/print ticket_1796191735-3075696.pdf from Gmail & carry ALL 7 ORIGINAL PASSPORTS! Check in 60 mins prior.",
     phone: "+6049610099", map: "Kuala Perlis Ferry Terminal"
   },
   {
-    status: "BOOKED (RM 51 PAID • BAL AT PICKUP)", stClass: "st-conf",
+    status: "BOOKED (Balance at Pickup)", stClass: "st-conf",
     title: "5. Nafihan Car Rental — Toyota Innova Crysta (7-Seater)",
     ref: "ORD-6B0FCDB081B7C",
     rows: [
-      ["Pickup", "Mon 28 Dec • 07:30 AM at Jetty Point (Kuah Jetty) — RM 0 Delivery Fee"],
+      ["Pickup", "Mon 28 Dec • 07:30 AM at Jetty Point (Kuah Jetty) — Free Delivery"],
       ["Return", "Wed 30 Dec • 02:30 PM at Jetty Point (Target return 2:00 PM for 3:30 PM ferry!)"],
-      ["Pricing", "RM 51 paid online • REMAINING BALANCE PAID AT PICKUP POINT (Rental RM 420 + Season RM 84 = RM 504)"],
+      ["Payment", "Payment Reminder: Advance paid online • Remaining rental balance payable at Jetty Point pickup"],
       ["Vendor", "Nafihan Car Rental Langkawi (Kompleks ABZ, Padang Matsirat)"]
     ],
-    warn: "Pay remaining balance directly at Jetty Point pickup! Quick WA (+601110108985) check: confirm exact pickup balance (RM 454 vs RM 504 w/ RM 50 deposit) & do 360° video, petrol & tyre checks!",
+    warn: "Payment Reminder: Pay remaining rental balance directly at Jetty Point pickup! Quick WA (+601110108985) check ahead to confirm final pickup balance & do 360° video, petrol & tyre checks!",
     phone: "+601110108985", wa: "601110108985", map: "Jetty Point Complex Langkawi"
   },
   {
-    status: "CONFIRMED (Auto-Charge 30 Dec)", stClass: "st-conf",
+    status: "CONFIRMED (Auto-Pay 30 Dec)", stClass: "st-conf",
     title: "6. Modern Cozy 3BR Suite Near KLIA — Sepang (1 Night)",
     ref: "1805301480",
     rows: [
       ["Dates", "Sat 2 Jan (3:00 PM) → Sun 3 Jan (Early ~6:00 AM Exit! Official 12 PM)"],
       ["Unit", "100 m² 3BR Suite • 2 Queen Beds + 1 Single Bed • 4 Adults + 3 Kids"],
       ["Address", "1 Jalan WP 3/3, 43900 Sepang / Kota Warisan (10–15m to Mitsui • 15–20m to KLIA!)"],
-      ["Payment", "MYR 123.32 auto-charges 30 Dec (Visa ••3245, after RM 64.43 AgodaCash; Free cancel until 31 Dec!)"],
+      ["Payment", "Payment Reminder: Auto-payment scheduled 30 Dec (Free cancel until 31 Dec!)"],
       ["Benefits", "FREE Parking, Free WiFi & Free Fitness Center Access"]
     ],
     warn: "Notify +60387031962 ahead of ~3 PM Sat arrival & ~6:00 AM Sun early checkout key-drop! Also confirm BLR↔KUL flights (KLIA T1 vs T2) & submit MDAC Dec 20–22.",
@@ -788,13 +788,13 @@ const BOOKINGS = [
 
 const CHECKLIST_GROUPS = [
   {
-    id: "pretrip", title: "1. Pre-Trip Action Checklist",
+    id: "pretrip", title: "1. Pre-Trip Action & Payment Reminders",
     items: [
-      { id: "p0", text: "Follow up with Langkawi Simfoni Lavanya Suite 06 (+60127403818) for OFFICIAL RECEIPT of the RM 200 deposit ALREADY PAID!", meta: "URGENT • Follow up NOW" },
-      { id: "p1", text: "WhatsApp Nafihan Car Rental (+601110108985): confirm exact remaining pickup payment (RM 454 vs RM 504), 7:45 AM Dec 28 meet-up & 2:00 PM Dec 30 return", meta: "URGENT • Pay Balance at Pickup" },
-      { id: "p2", text: "Verify Agoda Support closes cancelled Kuah Apartments (#1781971658) so Visa ••3245 isn't charged Dec 25", meta: "URGENT • By 8 Dec" },
+      { id: "p0", text: "Follow up with Langkawi Simfoni Lavanya Suite 06 (+60127403818) for OFFICIAL RECEIPT of the refundable security deposit ALREADY PAID!", meta: "URGENT • Follow up NOW" },
+      { id: "p1", text: "Payment Reminder — WhatsApp Nafihan Car Rental (+601110108985): confirm final remaining pickup balance, 7:45 AM Dec 28 meet-up & 2:00 PM Dec 30 return", meta: "URGENT • Pay Balance at Pickup" },
+      { id: "p2", text: "Payment Reminder — Verify Agoda Support closes cancelled Kuah Apartments (#1781971658) so no accidental Dec 25 auto-charge occurs", meta: "URGENT • By 8 Dec" },
       { id: "p3", text: "Notify Modern Cozy 3BR Suite Near KLIA (+60387031962, #1805301480) of Sat 2 Jan 3 PM arrival & Sun 3 Jan 6:00 AM early checkout", meta: "MEDIUM • By 29 Dec" },
-      { id: "p4", text: "Ensure Visa ••3245 ready for auto-charges: Penang VIP Suites (MYR 433.95 on 8 Dec) & KLIA 3BR Suite (MYR 123.32 on 30 Dec) + print Cuti Cuti Ferry PDF", meta: "HIGH • 8 Dec & 30 Dec" },
+      { id: "p4", text: "Payment Reminder — Ensure card is ready for scheduled auto-payments: Penang VIP Suites (8 Dec) & KLIA 3BR Suite (30 Dec) + print Cuti Cuti Ferry PDF", meta: "HIGH • 8 Dec & 30 Dec" },
       { id: "p5", text: "Message Arau H&B Homestay (#1805140121) on Agoda for host phone & 5:00 AM early checkout key-drop plan", meta: "MEDIUM • By 20 Dec" },
       { id: "p6", text: "WhatsApp Penang VIP Suites (+60194801273, Dec 21) & Simfoni Lavanya (+60127403818, Dec 25) for check-in guides", meta: "MEDIUM • Dec 21 & 25" },
       { id: "p7", text: "Pre-book Penang Hill Fast Lane (Dec 25), The TOP Komtar (Dec 26) & Langkawi SkyCab Express (Dec 29)", meta: "MEDIUM • By 20 Dec" },
@@ -810,27 +810,27 @@ const CHECKLIST_GROUPS = [
       { id: "c4", text: "PICKUP: Inspect all 4 tyres (tread depth, sidewalls, firm air pressure for 7 passengers!) + verify spare tyre & jack", meta: "Tyre safety check!" },
       { id: "c5", text: "PICKUP: Test headlights, brake/signal lights, wipers, reverse camera & 2nd/3rd-row rear AC vents for the kids!", meta: "Comfort & safety" },
       { id: "c6", text: "RETURN: Refuel Innova in Kuah to exact pickup bar (keep petrol receipt!) & arrive Jetty Point by 2:00 PM (30m early!)", meta: "Wed 30 Dec • 1:30–2:00 PM" },
-      { id: "c7", text: "RETURN: Film 360° return handover video + fuel bar photo with agent & confirm RM 50 deposit settled", meta: "Before 3:30 PM Ferry!" }
+      { id: "c7", text: "RETURN: Film 360° return handover video + fuel bar photo with agent & confirm rental deposit settled", meta: "Before 3:30 PM Ferry!" }
     ]
   },
   {
-    id: "simfoni", title: "3. Simfoni Lavanya Suite 06 — RM 200 Deposit Receipt & Rules",
+    id: "simfoni", title: "3. Simfoni Lavanya Suite 06 — Deposit Receipt & House Rules",
     items: [
-      { id: "s1", text: "RM 200 Deposit ALREADY PAID — follow up with host (+60127403818) for OFFICIAL RECEIPT & confirm bank info for refund (+ Heritage Tax)", meta: "Follow up NOW!" },
-      { id: "s2", text: "POOL RULE: Always dry off & change into DRY clothes before entering lifts/unit (avoids RM 200 penalty!)", meta: "Dec 28–30" },
-      { id: "s3", text: "CHECK-OUT STEP 1: Carry ALL rubbish down to the big trash bin in parking/lobby area (avoids RM 20 fine!)", meta: "Wed 30 Dec • 11:30 AM" },
-      { id: "s4", text: "CHECK-OUT STEP 2: Drop access card & room key in mailbox AND WhatsApp photo to +60127403818 BEFORE 12:00 PM (RM 50/hr late!)", meta: "Wed 30 Dec • <12:00 PM" },
-      { id: "s5", text: "Verify RM 200 deposit refund received in bank account (due before 12:00 PM next day)", meta: "Thu 31 Dec • <12:00 PM" }
+      { id: "s1", text: "Security Deposit ALREADY PAID — follow up with host (+60127403818) for OFFICIAL RECEIPT & confirm bank info for refund (+ Heritage Tax reminder)", meta: "Follow up NOW!" },
+      { id: "s2", text: "POOL RULE: Always dry off & change into DRY clothes before entering lifts/unit (avoids strict house penalty!)", meta: "Dec 28–30" },
+      { id: "s3", text: "CHECK-OUT STEP 1: Carry ALL rubbish down to the big trash bin in parking/lobby area (avoids rubbish fine!)", meta: "Wed 30 Dec • 11:30 AM" },
+      { id: "s4", text: "CHECK-OUT STEP 2: Drop access card & room key in mailbox AND WhatsApp photo to +60127403818 BEFORE 12:00 PM (hourly late fee!)", meta: "Wed 30 Dec • <12:00 PM" },
+      { id: "s5", text: "Verify Simfoni security deposit refund received in bank account (due before 12:00 PM next day)", meta: "Thu 31 Dec • <12:00 PM" }
     ]
   },
   {
     id: "honda", title: "4. Honda City Packing & Kuala Perlis Parking",
     items: [
-      { id: "h1", text: "Pre-trip Honda City check: tyres, spare tyre, wipers, coolant & top up Touch 'n Go / RFID balance (~RM 150)", meta: "Before Dec 23" },
+      { id: "h1", text: "Pre-trip Honda City check: tyres, spare tyre, wipers, coolant & top up Touch 'n Go / RFID balance", meta: "Before Dec 23" },
       { id: "h2", text: "SOFT BAGS ONLY for Penang & Arau/Langkawi (leave hard flight suitcases at Ravi's Ipoh home!)", meta: "Fits 519L boot cleanly" },
       { id: "h3", text: "Pack 1 tiny Arau overnight pouch separately so you don't unpack Langkawi bags on Sun 27 Dec night", meta: "Fast 5:00 AM exit!" },
       { id: "h4", text: "Refuel Honda City in Arau on Sun 27 Dec night & park facing outward for 5:00 AM departure", meta: "Zero-stop 5 AM drive" },
-      { id: "h5", text: "Park Honda City at guarded covered Kuala Perlis Jetty lot (~5:20 AM), fold mirrors, hide valuables & photo bay", meta: "Mon 28 Dec • ~RM 15–20/day" }
+      { id: "h5", text: "Park Honda City at guarded covered Kuala Perlis Jetty lot (~5:20 AM), fold mirrors, hide valuables & photo bay", meta: "Mon 28 Dec • Paid Covered Lot" }
     ]
   }
 ];
@@ -858,7 +858,7 @@ const CONTACTS = [
   { name: "PLUS Highway Patrol", sub: "24-Hr Breakdown Assistance", phone: "1800880000" },
   { name: "VIP Suites (Penang)", sub: "Agoda #1781994960 • Lockbox Dec 21", phone: "+60194801273" },
   { name: "Perai Ayya Muniswarar Temple", sub: "Day 5 Darshan & 12:30 PM Sunday Lunch", phone: "+6043901957" },
-  { name: "Simfoni Lavanya Suite 06", sub: "Agoda #1805141960 • Get RM 200 Receipt!", phone: "+60127403818", wa: "60127403818" },
+  { name: "Simfoni Lavanya Suite 06", sub: "Agoda #1805141960 • Get Deposit Receipt!", phone: "+60127403818", wa: "60127403818" },
   { name: "Nafihan Car Rental (Innova)", sub: "Order #ORD-6B0FCDB081B7C • Bal at Pickup", phone: "+601110108985", wa: "601110108985" },
   { name: "Cuti Cuti Langkawi Ferry", sub: "Ref #1796191735-3075696 (7 Pax 2-Way)", phone: "+6049610099" },
   { name: "Modern Cozy 3BR Suite Near KLIA", sub: "Agoda #1805301480 • 15m to KLIA & Mitsui!", phone: "+60387031962" }
@@ -1004,10 +1004,10 @@ function renderLive(shouldScroll = false) {
         </div>
       </div>
       <div class="alert-box alert-amber">
-        <strong class="a-head">Top Pre-Trip Reminders (ALL 4 STAYS BOOKED!):</strong>
-        1) Follow up with Simfoni Lavanya Suite (+60127403818) for <strong>OFFICIAL RECEIPT</strong> of RM 200 deposit already paid! &nbsp;
-        2) Innova Crysta (#ORD-6B0FCDB081B7C): remaining balance paid at Jetty Point pickup — quick-confirm exact amount w/ +601110108985. &nbsp;
-        3) Auto-charges on Visa ••3245: Penang Dec 8 (RM 433.95) &amp; KLIA Suite Dec 30 (RM 123.32) — verify cancelled Kuah Apartments (#1781971658) closed!
+        <strong class="a-head">Top Pre-Trip &amp; Payment Reminders (ALL 4 STAYS BOOKED!):</strong>
+        1) Follow up with Simfoni Lavanya Suite (+60127403818) for <strong>OFFICIAL RECEIPT</strong> of refundable security deposit already paid! &nbsp;
+        2) Innova Crysta (#ORD-6B0FCDB081B7C): remaining balance payable at Jetty Point pickup — quick-confirm w/ +601110108985. &nbsp;
+        3) Scheduled auto-payment reminders: Penang Stay (8 Dec) &amp; KLIA Suite (30 Dec) — verify cancelled Kuah Apartments (#1781971658) closed!
       </div>
     `;
     todayArea.innerHTML = `
