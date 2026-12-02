@@ -10,7 +10,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
 <meta name="apple-mobile-web-app-title" content="MY Trip 26" />
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230f3550'/><text y='.9em' x='50%' text-anchor='middle' font-size='68'>🌴</text></svg>" />
-<title>Malaysia Family Holiday — Live Schedule (Dec 2026 – Jan 2027)</title>
+<title>Malaysia Family Holiday — Live Moving Schedule (23 Dec 2026 – 3 Jan 2027)</title>
 <style>
   :root {
     --navy: #0f3550;
@@ -18,6 +18,7 @@
     --teal: #1d7a96;
     --teal-soft: #e6f4f8;
     --mint: #15803d;
+    --mint-bright: #16a34a;
     --mint-bg: #dcfce7;
     --amber: #b45309;
     --amber-bg: #fef3c7;
@@ -44,76 +45,82 @@
   }
   a { color: inherit; text-decoration: none; }
 
-  /* COMPACT STICKY HERO HEADER */
+  /* COMPACT STICKY HERO */
   .hero {
     background: linear-gradient(135deg, var(--navy-deep) 0%, var(--navy) 58%, var(--teal) 100%);
     color: #fff;
-    padding: calc(12px + env(safe-area-inset-top)) 14px 12px;
-    position: sticky;
-    top: 0;
-    z-index: 40;
-    box-shadow: 0 3px 16px rgba(9, 36, 56, 0.22);
+    padding: calc(11px + env(safe-area-inset-top)) 14px 11px;
+    position: sticky; top: 0; z-index: 40;
+    box-shadow: 0 3px 16px rgba(9, 36, 56, 0.24);
   }
   .hero-inner { max-width: 960px; margin: 0 auto; }
-  .hero-bar {
-    display: flex; align-items: center; justify-content: space-between; gap: 10px;
-  }
-  .brand-title { font-size: 17px; font-weight: 800; letter-spacing: -0.2px; display: flex; align-items: center; gap: 7px; }
-  .brand-sub { font-size: 11.5px; color: #bae6fd; margin-top: 1px; }
+  .hero-bar { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .brand-title { font-size: 16.5px; font-weight: 800; letter-spacing: -0.2px; display: flex; align-items: center; gap: 7px; }
+  .brand-sub { font-size: 11px; color: #bae6fd; margin-top: 1px; }
   .pulse-dot {
     width: 8px; height: 8px; border-radius: 50%; background: #4ade80; flex-shrink: 0;
-    box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.7);
-    animation: pulse 1.8s infinite;
+    box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.75); animation: pulse 1.8s infinite;
   }
   @keyframes pulse {
     0% { box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.75); }
     70% { box-shadow: 0 0 0 7px rgba(74, 222, 128, 0); }
     100% { box-shadow: 0 0 0 0 rgba(74, 222, 128, 0); }
   }
-  .hero-right { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+  .hero-right { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
   .clock-pill {
-    background: rgba(255,255,255,0.13); border: 1px solid rgba(255,255,255,0.22);
-    border-radius: 10px; padding: 5px 9px; text-align: right;
+    background: rgba(255,255,255,0.14); border: 1px solid rgba(255,255,255,0.22);
+    border-radius: 10px; padding: 4px 8px; text-align: right;
   }
-  .clock-time { font-size: 13.5px; font-weight: 800; font-variant-numeric: tabular-nums; line-height: 1.15; }
-  .clock-date { font-size: 10px; color: #cde8f5; line-height: 1.2; }
+  .clock-time { font-size: 13px; font-weight: 800; font-variant-numeric: tabular-nums; line-height: 1.15; }
+  .clock-date { font-size: 9.5px; color: #cde8f5; line-height: 1.2; }
   .icon-btn {
     background: rgba(255,255,255,0.16); color: #fff; border: 1px solid rgba(255,255,255,0.25);
-    border-radius: 10px; padding: 7px 9px; font-size: 12px; font-weight: 700; cursor: pointer;
+    border-radius: 10px; padding: 7px 9px; font-size: 12px; font-weight: 800; cursor: pointer;
     display: inline-flex; align-items: center; gap: 4px;
   }
   .icon-btn.active { background: #fde047; color: #713f12; border-color: #fde047; }
 
-  /* COLLAPSIBLE SIMULATOR DRAWER (HIDDEN BY DEFAULT FOR CLEAN MOBILE UI) */
+  /* INTERACTIVE ALL-12-DAY PREVIEW DRAWER */
   .sim-drawer {
-    display: none; max-width: 960px; margin: 10px auto 0; padding: 10px 12px;
-    background: rgba(255,255,255,0.13); border: 1px solid rgba(255,255,255,0.2);
-    border-radius: 12px; gap: 8px; flex-wrap: wrap; align-items: center; font-size: 12px;
+    display: none; max-width: 960px; margin: 10px auto 0; padding: 11px 12px;
+    background: rgba(255,255,255,0.14); border: 1px solid rgba(255,255,255,0.24);
+    border-radius: 12px; font-size: 12px;
   }
-  .sim-drawer.open { display: flex; }
-  .sim-drawer label { font-weight: 700; color: #bae6fd; font-size: 11px; text-transform: uppercase; }
-  .sim-select, .sim-input {
+  .sim-drawer.open { display: block; }
+  .sim-row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-bottom: 8px; }
+  .sim-row:last-child { margin-bottom: 0; }
+  .sim-label { font-weight: 800; color: #bae6fd; font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.4px; }
+  .sim-select {
     background: #fff; color: var(--text); border: none; border-radius: 8px;
-    padding: 6px 9px; font-size: 12.5px; font-weight: 600; max-width: 100%; flex: 1 1 170px;
+    padding: 7px 9px; font-size: 12.5px; font-weight: 700; flex: 1 1 200px; max-width: 100%;
   }
-  .sim-reset {
-    background: #38bdf8; color: #082f49; border: none; border-radius: 8px;
-    padding: 6px 11px; font-size: 12px; font-weight: 800; cursor: pointer;
+  .sim-slider-wrap { display: flex; align-items: center; gap: 10px; width: 100%; }
+  .sim-slider { flex: 1; accent-color: #4ade80; height: 6px; cursor: pointer; }
+  .sim-time-readout {
+    background: rgba(0,0,0,0.28); color: #fff; padding: 4px 9px; border-radius: 8px;
+    font-weight: 800; font-size: 12px; min-width: 78px; text-align: center; font-variant-numeric: tabular-nums;
   }
+  .sim-btn {
+    border: none; border-radius: 8px; padding: 6px 11px; font-size: 11.5px; font-weight: 800; cursor: pointer;
+  }
+  .sim-play { background: #4ade80; color: #052e16; }
+  .sim-play.playing { background: #fb923c; color: #431407; }
+  .sim-reset { background: #38bdf8; color: #082f49; }
+
   .sim-banner {
     display: none; background: #fef08a; color: #713f12; text-align: center;
-    font-size: 11.5px; font-weight: 800; padding: 5px 12px;
+    font-size: 11.5px; font-weight: 800; padding: 6px 12px; border-bottom: 1px solid #facc15;
   }
   .sim-banner.active { display: block; }
   .sim-banner button {
     margin-left: 8px; background: #713f12; color: #fff; border: none;
-    border-radius: 999px; padding: 2px 9px; font-size: 11px; font-weight: 700; cursor: pointer;
+    border-radius: 999px; padding: 2px 10px; font-size: 11px; font-weight: 700; cursor: pointer;
   }
 
   /* CONTAINER */
   .container { max-width: 960px; margin: 0 auto; padding: 12px 12px 24px; }
 
-  /* COMPACT BOLD PASSPORT BANNER */
+  /* BOLD PASSPORT BANNER */
   .passport-strip {
     background: var(--red-bg); border: 1.5px solid #fca5a5; border-left: 5px solid var(--red);
     color: #7f1d1d; border-radius: 12px; padding: 9px 12px; margin-bottom: 12px;
@@ -122,20 +129,14 @@
   .passport-strip strong { color: #991b1b; }
 
   /* DESKTOP TABS */
-  .nav-tabs {
-    display: flex; gap: 8px; overflow-x: auto; padding-bottom: 4px; margin-bottom: 12px;
-    scrollbar-width: none;
-  }
+  .nav-tabs { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 4px; margin-bottom: 12px; scrollbar-width: none; }
   .nav-tabs::-webkit-scrollbar { display: none; }
   .tab-btn {
     flex: 1 0 auto; border: 1px solid var(--border); background: var(--card); color: var(--muted);
-    padding: 10px 14px; border-radius: 12px; font-weight: 700; font-size: 13px;
-    cursor: pointer; transition: all 0.15s ease; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    padding: 10px 14px; border-radius: 12px; font-weight: 700; font-size: 13px; cursor: pointer;
+    display: inline-flex; align-items: center; justify-content: center; gap: 6px;
   }
-  .tab-btn.active {
-    background: var(--navy); color: #fff; border-color: var(--navy);
-    box-shadow: 0 3px 10px rgba(15, 53, 80, 0.2);
-  }
+  .tab-btn.active { background: var(--navy); color: #fff; border-color: var(--navy); box-shadow: 0 3px 10px rgba(15, 53, 80, 0.2); }
   .panel { display: none; }
   .panel.active { display: block; animation: fadeIn 0.18s ease; }
   @keyframes fadeIn { from { opacity: 0; transform: translateY(3px); } to { opacity: 1; transform: translateY(0); } }
@@ -153,18 +154,14 @@
   /* LIVE HERO CARDS */
   .live-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 12px; }
   @media (max-width: 720px) { .live-grid { grid-template-columns: 1fr; } }
-
   .now-card { background: linear-gradient(155deg, #064e3b 0%, #0f766e 100%); color: #fff; border: none; }
   .next-card { background: linear-gradient(155deg, #0f3550 0%, #1d7a96 100%); color: #fff; border: none; }
   .countdown-card {
     background: linear-gradient(145deg, #092438 0%, #0f3550 55%, #1d7a96 100%);
     color: #fff; border: none; text-align: center; padding: 20px 14px;
   }
-  .cd-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; max-width: 380px; margin: 14px auto 10px; }
-  .cd-unit {
-    background: rgba(255,255,255,0.14); border: 1px solid rgba(255,255,255,0.22);
-    border-radius: 12px; padding: 10px 6px;
-  }
+  .cd-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; max-width: 380px; margin: 14px auto 12px; }
+  .cd-unit { background: rgba(255,255,255,0.14); border: 1px solid rgba(255,255,255,0.22); border-radius: 12px; padding: 10px 6px; }
   .cd-num { font-size: 25px; font-weight: 900; line-height: 1.1; font-variant-numeric: tabular-nums; }
   .cd-lbl { font-size: 10px; text-transform: uppercase; letter-spacing: 0.7px; color: #bae6fd; margin-top: 3px; font-weight: 700; }
 
@@ -176,16 +173,23 @@
   .live-title { font-size: 18px; font-weight: 800; line-height: 1.25; margin-bottom: 4px; }
   .live-time { font-size: 12.5px; color: #ccfbf1; font-weight: 700; margin-bottom: 7px; }
   .live-desc { font-size: 13px; color: rgba(255,255,255,0.93); margin-bottom: 10px; }
-  .progress-wrap { background: rgba(255,255,255,0.2); height: 7px; border-radius: 999px; overflow: hidden; margin: 8px 0 5px; }
-  .progress-fill { height: 100%; background: #4ade80; border-radius: 999px; transition: width 0.4s ease; }
-  .progress-meta { display: flex; justify-content: space-between; font-size: 11px; color: #d1fae5; font-weight: 600; margin-bottom: 8px; }
+  .progress-wrap { background: rgba(255,255,255,0.22); height: 8px; border-radius: 999px; overflow: hidden; margin: 8px 0 5px; }
+  .progress-fill { height: 100%; background: #4ade80; border-radius: 999px; transition: width 0.35s ease; }
+  .progress-meta { display: flex; justify-content: space-between; font-size: 11.5px; color: #d1fae5; font-weight: 700; margin-bottom: 8px; }
+
+  /* DAY COMPLETION TRACK BAR */
+  .day-track-bar {
+    background: #f8fafc; border: 1px solid var(--border); border-radius: 12px; padding: 10px 12px; margin-bottom: 12px;
+  }
+  .dt-top { display: flex; justify-content: space-between; align-items: center; font-size: 12px; font-weight: 800; color: var(--navy); margin-bottom: 6px; }
+  .dt-rail { height: 8px; background: #e2e8f0; border-radius: 999px; overflow: hidden; }
+  .dt-fill { height: 100%; background: linear-gradient(90deg, #16a34a, #0d9488); border-radius: 999px; transition: width 0.35s ease; }
 
   /* BUTTONS */
   .btn-row { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 8px; }
   .btn {
     display: inline-flex; align-items: center; justify-content: center; gap: 5px; border-radius: 10px;
-    padding: 8px 12px; font-size: 12.5px; font-weight: 700; cursor: pointer; border: none;
-    min-height: 36px; transition: transform 0.1s ease;
+    padding: 8px 12px; font-size: 12.5px; font-weight: 700; cursor: pointer; border: none; min-height: 36px;
   }
   .btn:active { transform: scale(0.97); }
   .btn-light { background: rgba(255,255,255,0.95); color: var(--navy); }
@@ -196,17 +200,14 @@
   .btn-amber { background: var(--amber-bg); color: var(--amber); border: 1px solid #fcd34d; }
 
   /* ALERTS */
-  .alert-box {
-    border-radius: 12px; padding: 11px 13px; margin-bottom: 12px; font-size: 12.5px;
-    border-left: 4px solid; line-height: 1.45;
-  }
+  .alert-box { border-radius: 12px; padding: 11px 13px; margin-bottom: 12px; font-size: 12.5px; border-left: 4px solid; line-height: 1.45; }
   .alert-red { background: var(--red-bg); border-color: var(--red); color: #7f1d1d; }
   .alert-amber { background: var(--amber-bg); border-color: #d97706; color: #78350f; }
   .alert-green { background: var(--mint-bg); border-color: var(--mint); color: #14532d; }
   .alert-blue { background: var(--teal-soft); border-color: var(--teal); color: var(--navy); }
   .alert-box strong.a-head { display: block; margin-bottom: 3px; font-size: 13px; }
 
-  /* DAY PILLS — HORIZONTAL SNAP SCROLL */
+  /* DAY PILLS */
   .day-pills {
     display: flex; gap: 8px; overflow-x: auto; padding: 2px 2px 10px; margin-bottom: 8px;
     scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; scrollbar-width: none;
@@ -217,38 +218,64 @@
     border-radius: 12px; padding: 8px 11px; cursor: pointer; text-align: left; min-width: 102px;
   }
   .day-pill.active { background: var(--navy); color: #fff; border-color: var(--navy); box-shadow: 0 3px 10px rgba(15,53,80,0.2); }
-  .day-pill.today-mark { border-color: #16a34a; box-shadow: 0 0 0 2px rgba(22,163,74,0.2); }
+  .day-pill.today-mark { border-color: #16a34a; box-shadow: 0 0 0 2px rgba(22,163,74,0.22); }
   .dp-num { font-size: 10px; font-weight: 800; text-transform: uppercase; opacity: 0.78; }
   .dp-date { font-size: 12.5px; font-weight: 800; }
   .dp-city { font-size: 11px; opacity: 0.85; white-space: nowrap; }
 
-  /* TIMELINE */
+  /* TIME-WISE MOVING TIMELINE (WITH CLEAR CROSSING-OFF FOR DONE ITEMS!) */
   .day-meta { display: grid; grid-template-columns: repeat(4, 1fr); gap: 7px; margin-bottom: 12px; }
   @media (max-width: 680px) { .day-meta { grid-template-columns: repeat(2, 1fr); } }
   .meta-chip { background: var(--teal-soft); border: 1px solid #cce6f0; border-radius: 10px; padding: 7px 9px; }
   .meta-k { font-size: 9.5px; font-weight: 800; color: var(--teal); text-transform: uppercase; letter-spacing: 0.5px; }
   .meta-v { font-size: 12px; font-weight: 700; color: var(--navy); margin-top: 1px; }
 
-  .timeline { position: relative; padding-left: 20px; }
-  .timeline::before { content: ""; position: absolute; left: 6px; top: 8px; bottom: 8px; width: 2px; background: #cbd5e1; }
+  .timeline { position: relative; padding-left: 28px; }
+  .timeline::before { content: ""; position: absolute; left: 10px; top: 10px; bottom: 10px; width: 3px; background: #cbd5e1; border-radius: 3px; }
   .slot {
     position: relative; background: var(--card); border: 1px solid var(--border);
-    border-radius: 14px; padding: 12px 13px; margin-bottom: 10px;
+    border-radius: 14px; padding: 12px 13px; margin-bottom: 10px; transition: all 0.2s;
   }
-  .slot::before {
-    content: ""; position: absolute; left: -18px; top: 16px; width: 9px; height: 9px;
-    border-radius: 50%; background: var(--teal); border: 2px solid #fff; box-shadow: 0 0 0 2px var(--teal);
+  /* Status Node Marker on the Track */
+  .slot-node {
+    position: absolute; left: -27px; top: 13px; width: 20px; height: 20px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 900;
+    background: #fff; color: var(--teal); border: 2.5px solid var(--teal); z-index: 2;
   }
-  .slot.is-past { opacity: 0.6; background: #f8fafc; }
-  .slot.is-past::before { background: #94a3b8; box-shadow: 0 0 0 2px #cbd5e1; }
-  .slot.is-now { border: 2px solid #16a34a; background: #f0fdf4; box-shadow: 0 3px 14px rgba(22, 163, 74, 0.14); }
-  .slot.is-now::before { background: #16a34a; box-shadow: 0 0 0 4px rgba(22, 163, 74, 0.28); }
-  .slot-head { display: flex; justify-content: space-between; align-items: center; gap: 6px; flex-wrap: wrap; margin-bottom: 4px; }
-  .slot-time { font-size: 12px; font-weight: 800; color: var(--teal); }
+  /* COMPLETED / CROSSED-OFF STATE */
+  .slot.is-past {
+    background: #f8fafc; border-color: #e2e8f0;
+  }
+  .slot.is-past .slot-node {
+    background: var(--mint-bright); color: #fff; border-color: var(--mint-bright);
+  }
+  .slot.is-past .slot-title {
+    text-decoration: line-through; text-decoration-thickness: 2px; text-decoration-color: #16a34a;
+    color: #64748b;
+  }
+  .slot.is-past .slot-time { color: #64748b; text-decoration: line-through; }
+  .slot.is-past .slot-body, .slot.is-past .slot-sub { color: #94a3b8; }
+
+  /* ACTIVE LIVE ON-TRACK STATE */
+  .slot.is-now {
+    border: 2px solid var(--mint-bright); background: #f0fdf4;
+    box-shadow: 0 4px 16px rgba(22, 163, 74, 0.18);
+  }
+  .slot.is-now .slot-node {
+    background: var(--mint-bright); color: #fff; border-color: #fff;
+    box-shadow: 0 0 0 4px rgba(22, 163, 74, 0.35);
+    animation: pulse 1.8s infinite;
+  }
+
+  .slot-head { display: flex; justify-content: space-between; align-items: center; gap: 6px; flex-wrap: wrap; margin-bottom: 5px; }
+  .slot-time-wrap { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+  .slot-time { font-size: 12.5px; font-weight: 900; color: var(--navy); font-variant-numeric: tabular-nums; }
   .slot.is-now .slot-time { color: var(--mint); }
+  .slot-dur { font-size: 10.5px; font-weight: 700; color: var(--muted); background: #f1f5f9; padding: 1px 6px; border-radius: 6px; }
   .slot-badge { font-size: 10px; font-weight: 800; padding: 2px 7px; border-radius: 999px; text-transform: uppercase; letter-spacing: 0.3px; }
   .b-now { background: #16a34a; color: #fff; }
-  .b-done { background: #e2e8f0; color: #475569; }
+  .b-done { background: #dcfce7; color: #166534; }
+  .b-eta { background: #e0f2fe; color: #0369a1; }
   .b-food { background: #ffedd5; color: #9a3412; }
   .b-drive { background: #e0f2fe; color: #075985; }
   .b-stay { background: #ede9fe; color: #5b21b6; }
@@ -257,6 +284,8 @@
   .slot-title { font-size: 14.5px; font-weight: 800; color: var(--text); line-height: 1.3; }
   .slot-sub { font-size: 11.5px; color: var(--muted); font-style: italic; margin: 2px 0 5px; }
   .slot-body { font-size: 12.8px; color: #334155; }
+  .slot-mini-prog { margin-top: 8px; background: #bbf7d0; height: 6px; border-radius: 999px; overflow: hidden; }
+  .slot-mini-fill { height: 100%; background: #16a34a; border-radius: 999px; }
 
   /* BOOKINGS & FOOD GRIDS */
   .booking-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 12px; }
@@ -273,8 +302,7 @@
   /* CHECKLISTS */
   .chk-item {
     display: flex; align-items: flex-start; gap: 10px; padding: 10px 11px;
-    border-radius: 12px; border: 1px solid var(--border); margin-bottom: 8px;
-    background: #fff; cursor: pointer;
+    border-radius: 12px; border: 1px solid var(--border); margin-bottom: 8px; background: #fff; cursor: pointer;
   }
   .chk-item.checked { background: #f8fafc; opacity: 0.7; }
   .chk-item.checked .chk-text { text-decoration: line-through; color: var(--muted); }
@@ -293,11 +321,9 @@
   .filter-chip.active { background: var(--teal); color: #fff; border-color: var(--teal); }
   .food-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 10px; }
 
-  .sync-footer {
-    text-align: center; font-size: 11.5px; color: var(--muted); padding: 8px 4px 4px;
-  }
+  .sync-footer { text-align: center; font-size: 11.5px; color: var(--muted); padding: 8px 4px 4px; }
 
-  /* MOBILE FIXED BOTTOM BAR (iPhone SAFE-AREA AWARE) */
+  /* MOBILE BOTTOM BAR */
   .bottom-nav {
     display: none; position: fixed; bottom: 0; left: 0; right: 0; z-index: 50;
     background: rgba(255,255,255,0.97); backdrop-filter: blur(10px);
@@ -308,8 +334,8 @@
   @media (max-width: 680px) {
     .nav-tabs { display: none; }
     .bottom-nav { display: flex; justify-content: space-around; }
-    .brand-title { font-size: 15.5px; }
-    .brand-sub { font-size: 10.5px; }
+    .brand-title { font-size: 15px; }
+    .brand-sub { font-size: 10px; }
   }
   .bn-btn {
     background: none; border: none; color: var(--muted); font-size: 10px; font-weight: 700;
@@ -319,7 +345,6 @@
   .bn-btn span.ico { font-size: 19px; line-height: 1.1; }
   .bn-btn.active { color: var(--navy); background: var(--teal-soft); }
 
-  /* TOAST */
   .toast {
     position: fixed; bottom: calc(86px + env(safe-area-inset-bottom)); left: 50%;
     transform: translateX(-50%) translateY(16px); background: #0f172a; color: #fff;
@@ -336,41 +361,42 @@
     <div class="hero-bar">
       <div>
         <div class="brand-title"><span class="pulse-dot"></span> Malaysia Trip 2026</div>
-        <div class="brand-sub">23 Dec – 3 Jan • 7 Pax • v2.2</div>
+        <div class="brand-sub">23 Dec – 3 Jan • 7 Pax • v3.0</div>
       </div>
       <div class="hero-right">
         <div class="clock-pill">
           <div class="clock-time" id="clockTime">--:-- --</div>
           <div class="clock-date" id="clockDate">MYT</div>
         </div>
-        <button class="icon-btn" id="toggleSimBtn" type="button" title="Test any trip day & time">🧪</button>
+        <button class="icon-btn" id="toggleSimBtn" type="button" title="Preview any of the 12 days & watch live track">🧪 Test</button>
         <button class="icon-btn" id="shareBtn" type="button" title="Share live link">📤</button>
       </div>
     </div>
 
+    <!-- ALL-12-DAYS INTERACTIVE TIME SIMULATOR -->
     <div class="sim-drawer" id="simDrawer">
-      <label for="simPreset">Test Any Trip Moment:</label>
-      <select id="simPreset" class="sim-select">
-        <option value="live">Real Malaysia Time (Live)</option>
-        <option value="2026-12-23T18:45:00+08:00">Day 1 • Dec 23 6:45 PM (KLIA Pickup)</option>
-        <option value="2026-12-24T19:55:00+08:00">Day 2 • Dec 24 7:55 PM (Penang Fire Show)</option>
-        <option value="2026-12-25T10:15:00+08:00">Day 3 • Dec 25 10:15 AM (Penang Hill)</option>
-        <option value="2026-12-27T12:15:00+08:00">Day 5 • Dec 27 12:15 PM (Perai Temple Lunch)</option>
-        <option value="2026-12-28T07:55:00+08:00">Day 6 • Dec 28 7:55 AM (Innova Pickup!)</option>
-        <option value="2026-12-29T10:30:00+08:00">Day 7 • Dec 29 10:30 AM (Langkawi SkyCab)</option>
-        <option value="2026-12-30T13:45:00+08:00">Day 8 • Dec 30 1:45 PM (Return Car &amp; Ferry!)</option>
-        <option value="2027-01-01T10:15:00+08:00">Day 10 • Jan 1 10:15 AM (Concubine Lane)</option>
-        <option value="2027-01-02T20:05:00+08:00">Day 11 • Jan 2 8:05 PM (KLCC Fountain)</option>
-        <option value="2027-01-03T06:00:00+08:00">Day 12 • Jan 3 6:00 AM (KLIA Airport Run)</option>
-      </select>
-      <input type="datetime-local" id="simCustom" class="sim-input" title="Custom Malaysia date/time" />
-      <button class="sim-reset" id="simResetBtn" type="button">Back to Live</button>
+      <div class="sim-row">
+        <span class="sim-label">Pick Any Trip Day (All 12 Dates):</span>
+        <select id="simDaySelect" class="sim-select"></select>
+      </div>
+      <div class="sim-row">
+        <div class="sim-slider-wrap">
+          <span class="sim-label">Time:</span>
+          <input type="range" id="simSlider" class="sim-slider" min="0" max="1435" step="5" value="600" />
+          <span class="sim-time-readout" id="simTimeReadout">10:00 AM</span>
+        </div>
+      </div>
+      <div class="sim-row">
+        <button class="sim-btn sim-play" id="simPlayBtn" type="button">▶ Auto-Walk Day</button>
+        <button class="sim-btn sim-reset" id="simResetBtn" type="button">⏱ Back to Real Live MYT</button>
+      </div>
     </div>
   </div>
 </header>
 
 <div class="sim-banner" id="simBanner">
-  PREVIEWING SCHEDULE TIME <button type="button" onclick="resetToLive()">Return to Live MYT</button>
+  PREVIEWING <span id="simBannerText"></span>
+  <button type="button" onclick="resetToLive()">Back to Live MYT</button>
 </div>
 
 <main class="container">
@@ -382,18 +408,18 @@
 
   <!-- DESKTOP TABS -->
   <nav class="nav-tabs" aria-label="Dashboard sections">
-    <button class="tab-btn active" data-tab="live">⏱ Live Now</button>
-    <button class="tab-btn" data-tab="itinerary">📅 12-Day Plan</button>
-    <button class="tab-btn" data-tab="bookings">🎫 Bookings &amp; Tickets</button>
-    <button class="tab-btn" data-tab="cars">🚗 Cars &amp; Checklists</button>
-    <button class="tab-btn" data-tab="food">🍛 Indian Food &amp; SOS</button>
+    <button class="tab-btn active" data-tab="live">⏱ Live Track</button>
+    <button class="tab-btn" data-tab="itinerary">📅 All 12 Days</button>
+    <button class="tab-btn" data-tab="bookings">🎫 Bookings</button>
+    <button class="tab-btn" data-tab="cars">🚗 Cars &amp; Lists</button>
+    <button class="tab-btn" data-tab="food">🍛 Food &amp; SOS</button>
   </nav>
 
-  <!-- PANEL 1: LIVE NOW -->
+  <!-- PANEL 1: LIVE TRACK -->
   <section class="panel active" id="panel-live">
     <div id="liveHeroArea"></div>
     <div id="liveTodayArea"></div>
-    <div class="sync-footer">Synced Master Schedule v2.2 • Last Updated: 2 Dec 2026 • Tip: Tap browser Share → "Add to Home Screen" for 1-tap access!</div>
+    <div class="sync-footer">Synced Master Schedule v3.0 • Last Updated: 2 Dec 2026 • Tip: Tap browser Share → "Add to Home Screen" to pin like an app!</div>
   </section>
 
   <!-- PANEL 2: FULL 12-DAY PLAN -->
@@ -402,7 +428,7 @@
     <div id="dayDetailArea"></div>
   </section>
 
-  <!-- PANEL 3: BOOKINGS & TICKETS -->
+  <!-- PANEL 3: BOOKINGS -->
   <section class="panel" id="panel-bookings">
     <div class="alert-box alert-green">
       <strong class="a-head">Booked Total So Far: MYR 2,182.55 (MYR 1,294.60 Paid + RM 200 Deposit Paid!)</strong>
@@ -447,7 +473,8 @@
 
 <script>
 // ============================================================================
-// MASTER TRIP DATA (v2.2 — SYNCED WITH WORD DOCUMENT ON 2 DEC 2026)
+// MASTER TRIP DATA (v3.0 — CONTINUOUS 24-HOUR TIME-WISE TRACK FOR ALL 12 DAYS!)
+// Zero gaps between slots so every minute of every day stays cleanly ON TRACK!
 // ============================================================================
 const TRIP_DAYS = [
   {
@@ -457,11 +484,12 @@ const TRIP_DAYS = [
     stay: "Ravi & Raji's Home, Ipoh", pace: "Arrival & Welcome",
     tip: "Leave hard flight suitcases at Ipoh home tonight — pack 2–3 soft duffels for tomorrow's Penang drive!",
     slots: [
-      { start: "14:25", end: "18:30", tag: "ferry", title: "Flight: Bengaluru (BLR) → KLIA", sub: "Dep 11:55 AM IST • Praveen, Bowya & Arjun", desc: "Ensure MDAC confirmation & return flight ticket are saved offline. Confirm KLIA Terminal 1 vs Terminal 2.", map: "Kuala Lumpur International Airport" },
-      { start: "15:15", end: "18:30", tag: "drive", title: "Ravi Drives Ipoh → KLIA (Honda City)", sub: "PLUS Highway Southbound (~250 km)", desc: "Empty Honda City boot ready for Bengaluru suitcases. Top up Touch 'n Go / RFID (~RM 40 tolls one-way).", map: "Kuala Lumpur International Airport" },
-      { start: "18:30", end: "19:30", tag: "stay", title: "Touchdown KLIA & Family Reunion!", sub: "4 Passengers in Honda City — Roomy Fit!", desc: "Immigration, baggage claim & SIM/eSIM pickup. Ravi picks up at KLIA Arrival Level.", map: "Kuala Lumpur International Airport" },
-      { start: "19:30", end: "20:15", tag: "food", title: "Quick Dinner / Refreshments", sub: "KLIA Food Court or Rawang / Tapah R&R", desc: "Warm meal & drinks for Arjun (7) and adults before heading north on PLUS highway.", map: "Tapah R&R Northbound" },
-      { start: "20:15", end: "23:30", tag: "drive", title: "Drive KLIA → Ipoh Home & Repack Soft Bags", sub: "~3 hrs northbound highway drive", desc: "Arrive Ipoh home ~11:15 PM. Pack 2–3 soft duffels + home lunch boxes for tomorrow's 8 AM Penang start!", map: "Ipoh Perak Malaysia" }
+      { start: "00:00", end: "14:25", tag: "stay", title: "Pre-Flight Prep (Bengaluru) & Car Prep (Ipoh)", sub: "BLR Dep 11:55 AM IST = 2:25 PM MYT", desc: "Praveen, Bowya & Arjun head to BLR airport (verify MDAC & passports). Ravi clears Honda City boot & tops up TnG/RFID (~RM 40 tolls each way).", map: "Kuala Lumpur International Airport" },
+      { start: "14:25", end: "18:30", tag: "ferry", title: "Flight BLR → KLIA & Ravi Drives Ipoh → KLIA", sub: "Flight lands ~6:30 PM MYT • Ravi departs Ipoh ~3:15 PM", desc: "Praveen's family is airborne (BLR 11:55 AM IST → KLIA 6:30 PM MYT). Ravi drives Honda City south (~250 km, ~3 hrs) to meet at KLIA Arrival.", map: "Kuala Lumpur International Airport" },
+      { start: "18:30", end: "19:30", tag: "stay", title: "Touchdown KLIA & Family Reunion!", sub: "Confirm Terminal 1 vs Terminal 2 • 4 Pax in Honda City", desc: "Immigration, baggage claim & SIM/eSIM pickup. Only 4 passengers tonight (Ravi, Praveen, Bowya, Arjun) — suitcases fit easily in Honda City boot!", map: "Kuala Lumpur International Airport" },
+      { start: "19:30", end: "20:15", tag: "food", title: "Quick Dinner / Refreshments", sub: "KLIA Food Court or Rawang / Tapah R&R", desc: "Warm meal & drinks for Arjun (7) and adults before cruising north on PLUS Highway.", map: "Tapah R&R Northbound" },
+      { start: "20:15", end: "23:15", tag: "drive", title: "Drive KLIA → Ipoh Home (Honda City)", sub: "PLUS Highway Northbound (~250 km, ~3 hrs)", desc: "Smooth late-evening highway cruise back to Ravi & Raji's home in Ipoh.", map: "Ipoh Perak Malaysia" },
+      { start: "23:15", end: "24:00", tag: "stay", title: "Arrive Ipoh Home & Repack Soft Bags for Penang", sub: "Rest up for 8:00 AM Madras Mess breakfast!", desc: "Welcome home! Leave big hard flight suitcases safely at Ipoh home & pack 2–3 soft duffels + home lunch boxes for tomorrow's Penang road trip.", map: "Ipoh Perak Malaysia" }
     ]
   },
   {
@@ -471,15 +499,17 @@ const TRIP_DAYS = [
     stay: "VIP Suites (#1781994960)", pace: "Beach & Fire Show",
     tip: "Sleep early tonight — Fri Dec 25 is Christmas Day (Public Holiday), so departing by 7:15 AM beats long Penang Hill queues!",
     slots: [
-      { start: "07:30", end: "08:00", tag: "drive", title: "Load Honda City Boot (Soft Bags Only)", sub: "Insulated home lunch + beachwear + temple clothes", desc: "<strong>PASSPORT CHECK: CARRY ALL 7 ORIGINAL PASSPORTS!</strong> Keep passenger cabin 100% luggage-free for a comfy 2.5-hour road trip.", map: "Madras Mess Jalan Silibin Ipoh" },
+      { start: "00:00", end: "07:30", tag: "stay", title: "Overnight Rest & Morning Prep (Ipoh Home)", sub: "Wake up ~7:00 AM • Pack home-cooked R&R lunch", desc: "Freshen up and pack home-cooked lunch boxes, beachwear, swimwear & modest temple attire for tomorrow.", map: "Ipoh Perak Malaysia" },
+      { start: "07:30", end: "08:00", tag: "drive", title: "Load Honda City Boot (Soft Bags Only) & Depart", sub: "Keep Cabin Clear & Comfortable!", desc: "<strong>PASSPORT CHECK: CARRY ALL 7 ORIGINAL PASSPORTS!</strong> Pack 2–3 soft duffels + insulated home lunch box cleanly in boot.", map: "Madras Mess Jalan Silibin Ipoh" },
       { start: "08:00", end: "08:45", tag: "food", title: "Breakfast at Madras Mess, Ipoh", sub: "Jalan Silibin / Jelapang (Beside PLUS Toll!)", desc: "Authentic South Indian thosai, idli, poori, pongal, vadai & hot filter coffee.", map: "Madras Mess Ipoh" },
-      { start: "08:45", end: "11:30", tag: "drive", title: "Drive Ipoh → Penang (PLUS Northbound)", sub: "Via Menora Tunnel → Taiping → Juru", desc: "Expect moderate Christmas Eve traffic approaching Juru Toll & Penang Bridge.", map: "R&R Gunung Semanggol Northbound" },
+      { start: "08:45", end: "11:30", tag: "drive", title: "Road Trip: Ipoh → Penang (PLUS Northbound)", sub: "Via Menora Tunnel → Taiping → Juru", desc: "Scenic highway drive; allow moderate Christmas Eve buffer near Juru Toll & Penang Bridge.", map: "R&R Gunung Semanggol Northbound" },
       { start: "11:30", end: "12:30", tag: "food", title: "Home-Packed Lunch Picnic at R&R", sub: "R&R Gunung Semanggol (Northbound)", desc: "Shaded picnic pavilions, restrooms & stretch break for everyone before crossing Penang Bridge!", map: "R&R Gunung Semanggol Northbound" },
-      { start: "12:30", end: "14:45", tag: "sight", title: "Penang Bridge & Pre-Check-in Coastal Stop", sub: "Gurney Bay Park / Straits Quay Marina", desc: "Let the kids stretch at Gurney Bay Waterfront Playground before VIP Suites 3:00 PM check-in.", map: "Gurney Bay Penang" },
-      { start: "15:00", end: "16:45", tag: "stay", title: "Check-in: VIP Suites Batu Ferringhi", sub: "188 Jalan Batu Ferringhi • Unit 1202 (#1781994960)", desc: "Self Check-in via Lockbox (code 72h prior = Dec 21). 3 Queen Beds, seaview! Parking RM 1/entry or RM 10 overnight.", map: "188 Jalan Batu Ferringhi Penang", phone: "+60194801273", ref: "1781994960" },
+      { start: "12:30", end: "15:00", tag: "sight", title: "Penang Bridge & Pre-Check-in Coastal Stop", sub: "Gurney Bay Park / Straits Quay Marina", desc: "Cross Penang Bridge and let the kids play at Gurney Bay Waterfront Playground before VIP Suites 3:00 PM check-in.", map: "Gurney Bay Penang" },
+      { start: "15:00", end: "16:45", tag: "stay", title: "Check-in: VIP Suites Batu Ferringhi & Refresh", sub: "188 Jalan Batu Ferringhi • Unit 1202 (#1781994960)", desc: "Self Check-in via Lockbox (code 72h prior = Dec 21). 3 Queen Beds, seaview! Parking RM 1/entry or RM 10 overnight.", map: "188 Jalan Batu Ferringhi Penang", phone: "+60194801273", ref: "1781994960" },
       { start: "16:45", end: "18:45", tag: "sight", title: "Batu Ferringhi Beach Play & Sunset", sub: "Steps from VIP Suites • Sunset ~7:00 PM", desc: "Sandcastles & splashing for Viyanka (6) & Arjun (7); optional banana boat / jet ski for Jaghan (12) & adults.", map: "Batu Ferringhi Beach Penang" },
       { start: "18:45", end: "19:45", tag: "food", title: "Indian Dinner Near Stay: Enca Restaurant", sub: "101-A Jalan Batu Ferringhi (3–5 mins away!)", desc: "Butter chicken, tandoori, garlic naan, palak paneer + kid-friendly dishes. Alt (10m): Sri Ananda Bahwan Tanjung Bungah.", map: "Enca Restaurant Batu Ferringhi" },
-      { start: "19:45", end: "21:45", tag: "sight", title: "Fire Dance Show & Batu Ferringhi Night Market!", sub: "Bora Bora @ Ferringhi • Shows ~7:45 PM & 9:30 PM", desc: "Live beachfront flame & fire-poi show right on the sand! Follow with a lively stroll through Batu Ferringhi Night Market.", map: "Bora Bora Batu Ferringhi Penang" }
+      { start: "19:45", end: "22:00", tag: "sight", title: "Fire Dance Show & Batu Ferringhi Night Market!", sub: "Bora Bora @ Ferringhi • Shows ~7:45 PM & 9:30 PM", desc: "Live beachfront flame & fire-poi show right on the sand! Follow with a lively stroll through Batu Ferringhi Night Market.", map: "Bora Bora Batu Ferringhi Penang" },
+      { start: "22:00", end: "24:00", tag: "stay", title: "Goodnight at VIP Suites Batu Ferringhi", sub: "Rest early for 7:15 AM Christmas Day start!", desc: "Set alarm for 6:45 AM to beat Christmas Day Penang Hill queues.", map: "188 Jalan Batu Ferringhi Penang" }
     ]
   },
   {
@@ -490,14 +520,16 @@ const TRIP_DAYS = [
     alert: { type: "amber", title: "Christmas Day Public Holiday Tip", text: "Pre-book Penang Hill Fast Lane tickets online to skip 90–120 min queues! Wear modest clothes (shoulders & knees covered) for both temples." },
     tip: "Pack soft Penang bags tonight so tomorrow's 12:00 PM check-out is quick and smooth!",
     slots: [
-      { start: "07:15", end: "08:00", tag: "food", title: "Indian Breakfast: Sri Ananda Bahwan", sub: "Tanjung Bungah (10 mins from stay • Opens 7 AM)", desc: "Crispy ghee thosai, idli, poori, vada, teh tarik & filter coffee in breezy garden huts.", map: "Sri Ananda Bahwan Tanjung Bungah" },
-      { start: "08:15", end: "09:30", tag: "sight", title: "Thanneermalai Temple (Waterfall Hill)", sub: "Arulmigu Balathandayuthapani • Open 6 AM–12 PM", desc: "Climb 513 shaded steps at an easy pace with water breaks for kids; breathtaking Murugan gopuram & city panorama! Free entry.", map: "Arulmigu Balathandayuthapani Temple Penang" },
-      { start: "09:45", end: "11:45", tag: "sight", title: "Penang Hill (Bukit Bendera)", sub: "Air Itam Lower Station (15 mins from temple)", desc: "Funicular train to cool 833m summit (use Fast Lane!). SkyDeck, Love Lock Bridge, hilltop Murugan temple, buggy ride / Habitat.", map: "Penang Hill Lower Station" },
-      { start: "12:00", end: "13:15", tag: "sight", title: "Kek Lok Si Temple (Famous Chinese Temple)", sub: "Air Itam — 5 mins from Penang Hill!", desc: "Feed tortoises at Liberation Pond! Take the Inclined Lift (~RM 16 return) up to giant bronze Kuan Yin statue + Pagoda of 10,000 Buddhas.", map: "Kek Lok Si Temple Penang" },
-      { start: "13:30", end: "14:30", tag: "food", title: "Hearty Indian Lunch (George Town / Little India)", sub: "Sri Ananda Bahwan / Woodlands Veg / Kapitan", desc: "15 mins from Air Itam: Banana leaf rice (Macalister Rd), Pure Veg Thali (Woodlands), or Claypot Biryani (Restoran Kapitan).", map: "Woodlands Vegetarian Restaurant Penang" },
-      { start: "14:45", end: "17:15", tag: "stay", title: "Afternoon Recovery Rest at VIP Suites", sub: "Nap, shower & cool ocean views", desc: "Essential kids' recharge after 513 temple steps + Penang Hill + Kek Lok Si!", map: "188 Jalan Batu Ferringhi Penang" },
+      { start: "00:00", end: "07:15", tag: "stay", title: "Overnight Rest & Temple Attire Prep", sub: "Depart VIP Suites sharp 7:15 AM!", desc: "Modest temple clothing covering shoulders & knees; pack water bottles & caps for 513 steps!", map: "188 Jalan Batu Ferringhi Penang" },
+      { start: "07:15", end: "08:15", tag: "food", title: "Indian Breakfast: Sri Ananda Bahwan", sub: "Tanjung Bungah (10 mins from stay • Opens 7 AM)", desc: "Crispy ghee thosai, idli, poori, vada, teh tarik & filter coffee in breezy garden huts.", map: "Sri Ananda Bahwan Tanjung Bungah" },
+      { start: "08:15", end: "09:45", tag: "sight", title: "Thanneermalai Temple (Waterfall Hill)", sub: "Arulmigu Balathandayuthapani • Open 6 AM–12 PM", desc: "Climb 513 shaded steps at an easy pace with water breaks for kids; breathtaking Murugan gopuram & city panorama! Free entry.", map: "Arulmigu Balathandayuthapani Temple Penang" },
+      { start: "09:45", end: "12:00", tag: "sight", title: "Penang Hill (Bukit Bendera)", sub: "Air Itam Lower Station (15 mins from temple)", desc: "Funicular train to cool 833m summit (use Fast Lane!). SkyDeck, Love Lock Bridge, hilltop Murugan temple, buggy ride / Habitat.", map: "Penang Hill Lower Station" },
+      { start: "12:00", end: "13:30", tag: "sight", title: "Kek Lok Si Temple (Famous Chinese Temple)", sub: "Air Itam — 5 mins from Penang Hill!", desc: "Feed tortoises at Liberation Pond! Take the Inclined Lift (~RM 16 return) up to giant bronze Kuan Yin statue + Pagoda of 10,000 Buddhas.", map: "Kek Lok Si Temple Penang" },
+      { start: "13:30", end: "14:45", tag: "food", title: "Hearty Indian Lunch (George Town / Little India)", sub: "Sri Ananda Bahwan / Woodlands Veg / Kapitan", desc: "15 mins from Air Itam: Banana leaf rice (Macalister Rd), Pure Veg Thali (Woodlands), or Claypot Biryani (Restoran Kapitan).", map: "Woodlands Vegetarian Restaurant Penang" },
+      { start: "14:45", end: "17:30", tag: "stay", title: "Afternoon Recovery Rest at VIP Suites", sub: "Nap, shower & cool ocean views", desc: "Essential kids' recharge after 513 temple steps + Penang Hill + Kek Lok Si!", map: "188 Jalan Batu Ferringhi Penang" },
       { start: "17:30", end: "19:30", tag: "sight", title: "Batu Ferringhi Beach / Avatar Secret Garden", sub: "Relaxed Christmas Evening", desc: "Seaside walk OR illuminated LED forest trees at Penang Avatar Secret Garden (after 7 PM, 10 mins away).", map: "Penang Avatar Secret Garden" },
-      { start: "19:30", end: "21:30", tag: "food", title: "Christmas Indian Dinner & Backup Fire Show", sub: "Sri Ananda Bahwan (Tanjung Bungah) / Enca", desc: "Festive Indian feast + catch the Friday 9:30 PM Bora Bora fire show if missed on Christmas Eve!", map: "Sri Ananda Bahwan Tanjung Bungah" }
+      { start: "19:30", end: "21:30", tag: "food", title: "Christmas Indian Dinner & Backup Fire Show", sub: "Sri Ananda Bahwan (Tanjung Bungah) / Enca", desc: "Festive Indian feast + catch the Friday 9:30 PM Bora Bora fire show if missed on Christmas Eve!", map: "Sri Ananda Bahwan Tanjung Bungah" },
+      { start: "21:30", end: "24:00", tag: "stay", title: "Pack Soft Bags & Goodnight (VIP Suites)", sub: "Check-out tomorrow by 12:00 PM", desc: "Pre-pack clothes so tomorrow's Entopia / beach morning & checkout stay relaxed.", map: "188 Jalan Batu Ferringhi Penang" }
     ]
   },
   {
@@ -507,14 +539,16 @@ const TRIP_DAYS = [
     stay: "Ravi & Raji's Home, Ipoh", pace: "Kids' Fun + Views + Return",
     tip: "Swap laundry & pack fresh soft duffels for Arau + Langkawi tonight — leave big suitcases in Ipoh!",
     slots: [
-      { start: "07:45", end: "08:30", tag: "food", title: "Indian Breakfast Near Stay", sub: "Sri Ananda Bahwan (Tanjung Bungah) / Mamak", desc: "Thosai, idli, roti canai & coffee before your final Penang morning.", map: "Sri Ananda Bahwan Tanjung Bungah" },
-      { start: "09:00", end: "11:00", tag: "sight", title: "Option A: Entopia Butterfly Farm (or Beach)", sub: "Teluk Bahang — 10 mins from VIP Suites (Opens 9 AM)", desc: "Glass-domed living sanctuary with 15,000+ free-flying butterflies, waterfalls & Natureland! Or relaxed beach/pool time.", map: "Entopia by Penang Butterfly Farm" },
-      { start: "11:15", end: "12:00", tag: "stay", title: "Check-out from VIP Suites (<12:00 PM)", sub: "Return key to lockbox outside Unit 1202", desc: "Check all 3 rooms for chargers/swimwear and pack soft bags cleanly into Honda City boot.", map: "188 Jalan Batu Ferringhi Penang", phone: "+60194801273" },
-      { start: "12:30", end: "13:30", tag: "food", title: "Penang Little India Lunch", sub: "Karaikudi / Woodlands Veg / Kapitan", desc: "Authentic Chettinad meals & Biryani at Karaikudi (20 Lebuh Pasar) or pure veg Thali at Woodlands. Grab samosas/sweets for the drive!", map: "Karaikudi Restaurant Penang" },
-      { start: "13:30", end: "14:30", tag: "sight", title: "Armenian Street Murals & Chew Jetty", sub: "George Town UNESCO Heritage (5 mins walk)", desc: "'Kids on Bicycle' mural, ice balls/cendol for kids, plus scenic 20-min walk along Chew Jetty wooden stilts.", map: "Armenian Street Penang" },
+      { start: "00:00", end: "07:45", tag: "stay", title: "Overnight Rest & Morning Freshen Up", sub: "Final Penang morning at VIP Suites", desc: "Wake up comfortably & pack most items before breakfast.", map: "188 Jalan Batu Ferringhi Penang" },
+      { start: "07:45", end: "09:00", tag: "food", title: "Indian Breakfast Near Stay", sub: "Sri Ananda Bahwan (Tanjung Bungah) / Mamak", desc: "Thosai, idli, roti canai & coffee before your final Penang morning.", map: "Sri Ananda Bahwan Tanjung Bungah" },
+      { start: "09:00", end: "11:15", tag: "sight", title: "Option A: Entopia Butterfly Farm (or Beach)", sub: "Teluk Bahang — 10 mins from VIP Suites (Opens 9 AM)", desc: "Glass-domed living sanctuary with 15,000+ free-flying butterflies, waterfalls & Natureland! Or relaxed beach/pool time.", map: "Entopia by Penang Butterfly Farm" },
+      { start: "11:15", end: "12:15", tag: "stay", title: "Check-out from VIP Suites (<12:00 PM)", sub: "Return key to lockbox outside Unit 1202", desc: "Check all 3 rooms for chargers/swimwear, return key to lockbox & load soft bags cleanly into Honda City boot.", map: "188 Jalan Batu Ferringhi Penang", phone: "+60194801273", ref: "1781994960" },
+      { start: "12:15", end: "13:30", tag: "food", title: "Penang Little India Lunch", sub: "Karaikudi / Woodlands Veg / Kapitan", desc: "Authentic Chettinad meals & Biryani at Karaikudi (20 Lebuh Pasar) or pure veg Thali at Woodlands. Grab samosas/sweets for the drive!", map: "Karaikudi Restaurant Penang" },
+      { start: "13:30", end: "14:45", tag: "sight", title: "Armenian Street Murals & Chew Jetty", sub: "George Town UNESCO Heritage (5 mins walk)", desc: "'Kids on Bicycle' mural, ice balls/cendol for kids, plus scenic 20-min walk along Chew Jetty wooden stilts.", map: "Armenian Street Penang" },
       { start: "14:45", end: "17:45", tag: "sight", title: "The TOP Komtar (Skywalk & Kids' Parks!)", sub: "1 Jalan Penang • Park in Komtar covered basement", desc: "Level 68 Rainbow Skywalk (open-air glass floor 249m high!), Level 65 Observatory, Jurassic Research Center, Aquarium & Tech Dome!", map: "The TOP Penang Komtar" },
       { start: "17:45", end: "18:30", tag: "food", title: "Early Dinner / Quick Bites Near Komtar", sub: "Restoran Kapitan / Nasi Kandar Line Clear", desc: "Quick hot meal or takeaway rolls before crossing Penang Bridge.", map: "Restoran Kapitan Chulia Street Penang" },
-      { start: "18:30", end: "22:00", tag: "drive", title: "Drive Penang → Ipoh Home", sub: "Penang Bridge → PLUS Southbound (~160 km)", desc: "~2h 45m – 3h 15m drive; quick stretch at Bukit Gantang / Sungai Perak R&R. Reach Ipoh home ~9:45–10:00 PM!", map: "Ipoh Perak Malaysia" }
+      { start: "18:30", end: "22:00", tag: "drive", title: "Drive Penang → Ipoh Home (Honda City)", sub: "Penang Bridge → PLUS Southbound (~160 km)", desc: "~2h 45m – 3h 15m drive; quick stretch at Bukit Gantang / Sungai Perak R&R. Reach Ipoh home ~9:45–10:00 PM!", map: "Ipoh Perak Malaysia" },
+      { start: "22:00", end: "24:00", tag: "stay", title: "Arrive Ipoh Home & Repack for Langkawi", sub: "Soft bags + 1 tiny Arau overnight pouch!", desc: "Refresh laundry and keep ALL 7 original passports + printed ferry ticket ready for tomorrow's 7:45 AM departure!", map: "Ipoh Perak Malaysia" }
     ]
   },
   {
@@ -525,14 +559,15 @@ const TRIP_DAYS = [
     alert: { type: "blue", title: "NO NIGHT BUS! Smooth Car Drive + Soft-Bag Packing", text: "Pack ONLY soft duffels in Honda City boot + 1 tiny Arau overnight pouch! Carry ALL 7 original passports + printed Cuti Cuti ferry PDF (#1796191735-3075696)." },
     tip: "Refuel Honda City in Arau tonight & park facing outward so tomorrow's 5:00 AM jetty run takes zero stops!",
     slots: [
-      { start: "07:45", end: "08:15", tag: "drive", title: "Load Honda City & Depart Ipoh Home", sub: "Check Passports, Ferry PDF & Driver's License!", desc: "<strong>PASSPORT CHECK: CARRY ALL 7 ORIGINAL PASSPORTS!</strong> Soft duffels in boot; double-check printed ferry PDF (#1796191735-3075696), Nafihan receipt (#ORD-6B0FCDB081B7C), Simfoni RM 200 deposit receipt &amp; TnG card.", map: "Madras Mess Ipoh" },
-      { start: "08:15", end: "09:00", tag: "food", title: "Breakfast at Madras Mess, Ipoh", sub: "Jalan Silibin / Jelapang (By Ipoh North Toll)", desc: "Piping hot thosai, idli, poori &amp; filter coffee before cruising north on PLUS Highway!", map: "Madras Mess Ipoh" },
-      { start: "09:15", end: "11:15", tag: "drive", title: "Drive Ipoh → Perai (PLUS Northbound)", sub: "~145 km (~1h 45m – 2h 00m)", desc: "Smooth Sunday morning highway drive; quick restroom stretch at Gunung Semanggol R&amp;R if needed.", map: "Sri Muniswarar Alayam Jalan Baru Perai" },
-      { start: "11:30", end: "13:15", tag: "sight", title: "Perai Ayya Muniswarar Temple &amp; 12:30 PM Temple Lunch!", sub: "Sri Muniswarar Alayam, Jalan Baru • Open 7 AM–2 PM", desc: "Peaceful family darshan before 2 PM break. <strong>12:30 PM Planned Lunch: Traditional Sunday temple lunch (Annadhanam) right inside Perai Ayya Muniswarar Temple!</strong> (Quick backup 3m away if ever needed: Jalan Baru / Nasi Kandar Pelita).", map: "Sri Muniswarar Alayam Jalan Baru Perai", phone: "+6043901957" },
-      { start: "13:30", end: "15:45", tag: "drive", title: "Scenic Drive: Perai → Arau, Perlis", sub: "PLUS Northbound (~155 km, ~2h 15m)", desc: "Pass Sungai Petani & Alor Setar paddy fields into Perlis! Optional tea stop at Gurun R&R.", map: "Taman Saujana Impian Arau Perlis" },
-      { start: "16:00", end: "18:15", tag: "stay", title: "Check-in: H&B HOMESTAY PERLIS 1 (Arau)", sub: "Jalan Impian 4, Taman Saujana Impian • PAID (#1805140121)", desc: "MYR 200.46 PAID! 1 King + 2 Queen Beds, Free Parking & WiFi — only 18 km (15–20 mins) from Kuala Perlis Jetty! Confirm 5:00 AM early key-drop with host.", map: "Jalan Impian 4 Taman Saujana Impian Arau Perlis", ref: "1805140121" },
-      { start: "18:30", end: "20:00", tag: "food", title: "Indian / Mamak Dinner in Arau & Refuel Car", sub: "Nasi Kandar Yasmeen (Tok Arau) / Shikha's / Abdul Alim", desc: "Comforting dinner 5–10 mins from homestay. Buy bottled water & kids' morning snacks + top up Honda City petrol tonight!", map: "Nasi Kandar Yasmeen Arau Perlis" },
-      { start: "21:00", end: "23:59", tag: "stay", title: "Early Lights Out! (4:30 AM Wake-Up)", sub: "Full restful sleep before 6:30 AM Langkawi ferry!", desc: "Set two alarms for 4:30 AM — way more refreshing than an overnight bus!", map: "Taman Saujana Impian Arau Perlis" }
+      { start: "00:00", end: "07:45", tag: "stay", title: "Overnight Rest & Morning Load-Up (Ipoh)", sub: "Wake up ~7:00 AM • Prepare Langkawi docs", desc: "Double-check passports, ferry PDF, Nafihan receipt & Simfoni RM 200 deposit receipt.", map: "Ipoh Perak Malaysia" },
+      { start: "07:45", end: "08:15", tag: "drive", title: "Load Honda City & Depart Ipoh Home", sub: "Check Passports, Ferry PDF & Driver's License!", desc: "<strong>PASSPORT CHECK: CARRY ALL 7 ORIGINAL PASSPORTS!</strong> Soft duffels in boot + printed ferry PDF (#1796191735-3075696), Nafihan receipt (#ORD-6B0FCDB081B7C), Simfoni RM 200 deposit receipt &amp; TnG card.", map: "Madras Mess Ipoh" },
+      { start: "08:15", end: "09:15", tag: "food", title: "Breakfast at Madras Mess, Ipoh", sub: "Jalan Silibin / Jelapang (By Ipoh North Toll)", desc: "Piping hot thosai, idli, poori &amp; filter coffee before cruising north on PLUS Highway!", map: "Madras Mess Ipoh" },
+      { start: "09:15", end: "11:30", tag: "drive", title: "Drive Ipoh → Perai (PLUS Northbound)", sub: "~145 km (~1h 45m – 2h 00m)", desc: "Smooth Sunday morning highway drive; quick restroom stretch at Gunung Semanggol R&amp;R if needed.", map: "Sri Muniswarar Alayam Jalan Baru Perai" },
+      { start: "11:30", end: "13:30", tag: "sight", title: "Perai Ayya Muniswarar Temple &amp; 12:30 PM Temple Lunch!", sub: "Sri Muniswarar Alayam, Jalan Baru • Open 7 AM–2 PM", desc: "Peaceful family darshan before 2 PM break. <strong>12:30 PM Planned Lunch: Traditional Sunday temple lunch (Annadhanam) right inside Perai Ayya Muniswarar Temple!</strong> (Quick backup 3m away if ever needed: Jalan Baru / Nasi Kandar Pelita).", map: "Sri Muniswarar Alayam Jalan Baru Perai", phone: "+6043901957" },
+      { start: "13:30", end: "16:00", tag: "drive", title: "Scenic Drive: Perai → Arau, Perlis", sub: "PLUS Northbound (~155 km, ~2h 15m)", desc: "Pass Sungai Petani & Alor Setar paddy fields into Perlis! Optional tea stop at Gurun R&R.", map: "Taman Saujana Impian Arau Perlis" },
+      { start: "16:00", end: "18:30", tag: "stay", title: "Check-in: H&B HOMESTAY PERLIS 1 (Arau) & Rest", sub: "Jalan Impian 4, Taman Saujana Impian • PAID (#1805140121)", desc: "MYR 200.46 PAID! 1 King + 2 Queen Beds, Free Parking & WiFi — only 18 km (15–20 mins) from Kuala Perlis Jetty! Confirm 5:00 AM early key-drop with host.", map: "Jalan Impian 4 Taman Saujana Impian Arau Perlis", ref: "1805140121" },
+      { start: "18:30", end: "20:30", tag: "food", title: "Indian / Mamak Dinner in Arau & Refuel Car", sub: "Nasi Kandar Yasmeen (Tok Arau) / Shikha's / Abdul Alim", desc: "Comforting dinner 5–10 mins from homestay. Buy bottled water & kids' morning snacks + top up Honda City petrol tonight!", map: "Nasi Kandar Yasmeen Arau Perlis" },
+      { start: "20:30", end: "24:00", tag: "stay", title: "Early Lights Out! (4:30 AM Wake-Up)", sub: "Full restful sleep before 6:30 AM Langkawi ferry!", desc: "Set two alarms for 4:30 AM — way more refreshing than an overnight bus!", map: "Taman Saujana Impian Arau Perlis" }
     ]
   },
   {
@@ -543,16 +578,18 @@ const TRIP_DAYS = [
     alert: { type: "amber", title: "Innova Inspection & Simfoni Pool Rule!", text: "Before leaving Jetty Point: film 360° video, photo petrol bar/odometer/scratches & check all 4 tyres! At Simfoni Suite: ALWAYS change into DRY clothes after swimming (RM 200 penalty if wet!)." },
     tip: "Mon 7:45 AM to Wed 3:30 PM = ~55.5 hrs on Langkawi (>48h rule) — you qualify for full Duty-Free allowances!",
     slots: [
+      { start: "00:00", end: "04:30", tag: "stay", title: "Early Morning Sleep (Arau Homestay)", sub: "Alarms set for 4:30 AM sharp", desc: "Rest well before Langkawi island crossing!", map: "Taman Saujana Impian Arau Perlis" },
       { start: "04:30", end: "05:00", tag: "stay", title: "Wake Up & Early Key Drop (Arau)", sub: "H&B Homestay Perlis 1 • Depart sharp 5:00 AM", desc: "Check all rooms for passports/chargers, leave keys per host plan & roll out at 5:00 AM.", map: "Kuala Perlis Ferry Terminal" },
       { start: "05:00", end: "05:40", tag: "drive", title: "Drive Arau → Kuala Perlis Covered Parking", sub: "18 km / 15–20 mins • Arrive ~5:20 AM", desc: "Park Honda City in guarded covered (berbumbung) lot beside Jetty (e.g., Yusof Bee / SBS Muara, ~RM 15–20/day). Hide valuables, photo bay & walk 3–5m to terminal.", map: "Yusof Bee Parking Kuala Perlis Jetty" },
       { start: "05:40", end: "06:30", tag: "ferry", title: "Check In for 06:30 AM Langkawi Ferry!", sub: "Cuti Cuti Ref: 1796191735-3075696 (PAID MYR 618)", desc: "<strong>PASSPORTS MANDATORY: Present ferry ticket + ALL 7 ORIGINAL PASSPORTS!</strong> Grab hot teh tarik/coffee. WhatsApp Nafihan (+601110108985) that you're boarding 6:30 AM sailing.", map: "Kuala Perlis Ferry Terminal", phone: "+6049610099", ref: "1796191735-3075696" },
       { start: "06:30", end: "07:45", tag: "ferry", title: "Ferry Crossing: Kuala Perlis → Kuah Jetty", sub: "~1 hr 15 min Andaman Sea crossing", desc: "Air-conditioned cabin (keep light jackets handy!). Docks at Jetty Point ~7:45 AM.", map: "Kuah Jetty Langkawi" },
-      { start: "07:45", end: "08:25", tag: "drive", title: "Pick Up Toyota Innova Crysta & Full Check!", sub: "Nafihan Car Rental • #ORD-6B0FCDB081B7C (Jetty Point)", desc: "<strong>PAY REMAINING CAR RENTAL BALANCE AT PICKUP POINT</strong> (confirm RM 454 vs RM 504 ahead!). BEFORE DRIVING: 360° video, photo scratches/fuel gauge/odometer (send on WA!), check all 4 tyres &amp; rear AC vents!", map: "Jetty Point Complex Langkawi", phone: "+601110108985", ref: "ORD-6B0FCDB081B7C" },
-      { start: "08:30", end: "10:15", tag: "food", title: "Kuah Indian Breakfast & Eagle Square", sub: "Apathaas Taste / Tomato Nasi Kandar + Dataran Lang", desc: "South Indian breakfast at Apathaas Taste (Kelana Mas, opens 7 AM) or 24-hr Tomato / Hameed's. Then iconic family photos at Eagle Square (2 mins away, free!).", map: "Apathaas Taste Indian Restaurant Langkawi" },
-      { start: "10:30", end: "12:30", tag: "sight", title: "Langkawi Wildlife Park (Fully Covered!)", sub: "15 mins from Kuah • Open 8:30 AM–5:30 PM", desc: "100% shaded walkways! Buy RM 10 feed packs so Viyanka (6), Arjun (7) & Jaghan (12) can hand-feed parrots, flamingos, deer & rabbits!", map: "Langkawi Wildlife Park" },
-      { start: "12:45", end: "14:45", tag: "food", title: "Kuah Indian Lunch & HIG Duty-Free Stop", sub: "Apathaas / Taj Palace / Maroush + HIG Mall", desc: "Hearty Indian lunch in Kuah followed by quick AC stop at Haji Ismail Group (HIG Mall) for water, kids' snacks & chocolates!", map: "Haji Ismail Group Complex Langkawi" },
-      { start: "15:00", end: "17:00", tag: "stay", title: "Check-in: Simfoni Lavanya Suite 06 &amp; Pool/Rest!", sub: "Jalan Simfoni, Kuah (7–10m from Jetty) • #1805141960", desc: "PAID RM 425.14! 4 Queen Beds + Free Parking + Pool! Key self-collection (+60127403818); <strong>RM 200 Deposit ALREADY PAID (keep receipt handy!)</strong> + Heritage Tax. DRY clothes required after pool (RM 200 fine!).", map: "Jalan Simfoni Kuah Langkawi", phone: "+60127403818", ref: "1805141960" },
-      { start: "17:15", end: "21:00", tag: "sight", title: "Pantai Cenang Sunset & Indian Dinner!", sub: "25–30 mins drive in Innova Crysta • Sunset ~7:15 PM", desc: "White-sand beach play + Indian dinner at Mumbai Palace, Asian Tadka, Taj Mahal, or Kirthika Kitchen. Optional beachfront fire spinners → drive back to Simfoni Suite!", map: "Mumbai Palace Langkawi Pantai Cenang" }
+      { start: "07:45", end: "08:30", tag: "drive", title: "Pick Up Toyota Innova Crysta & Full Check!", sub: "Nafihan Car Rental • #ORD-6B0FCDB081B7C (Jetty Point)", desc: "<strong>PAY REMAINING CAR RENTAL BALANCE AT PICKUP POINT</strong> (confirm RM 454 vs RM 504 ahead!). BEFORE DRIVING: 360° video, photo scratches/fuel gauge/odometer (send on WA!), check all 4 tyres &amp; rear AC vents!", map: "Jetty Point Complex Langkawi", phone: "+601110108985", ref: "ORD-6B0FCDB081B7C" },
+      { start: "08:30", end: "10:30", tag: "food", title: "Kuah Indian Breakfast & Eagle Square", sub: "Apathaas Taste / Tomato Nasi Kandar + Dataran Lang", desc: "South Indian breakfast at Apathaas Taste (Kelana Mas, opens 7 AM) or 24-hr Tomato / Hameed's. Then iconic family photos at Eagle Square (2 mins away, free!).", map: "Apathaas Taste Indian Restaurant Langkawi" },
+      { start: "10:30", end: "12:45", tag: "sight", title: "Langkawi Wildlife Park (Fully Covered!)", sub: "15 mins from Kuah • Open 8:30 AM–5:30 PM", desc: "100% shaded walkways! Buy RM 10 feed packs so Viyanka (6), Arjun (7) & Jaghan (12) can hand-feed parrots, flamingos, deer & rabbits!", map: "Langkawi Wildlife Park" },
+      { start: "12:45", end: "15:00", tag: "food", title: "Kuah Indian Lunch & HIG Duty-Free Stop", sub: "Apathaas / Taj Palace / Maroush + HIG Mall", desc: "Hearty Indian lunch in Kuah followed by quick AC stop at Haji Ismail Group (HIG Mall) for water, kids' snacks & chocolates!", map: "Haji Ismail Group Complex Langkawi" },
+      { start: "15:00", end: "17:15", tag: "stay", title: "Check-in: Simfoni Lavanya Suite 06 &amp; Pool/Rest!", sub: "Jalan Simfoni, Kuah (7–10m from Jetty) • #1805141960", desc: "PAID RM 425.14! 4 Queen Beds + Free Parking + Pool! Key self-collection (+60127403818); <strong>RM 200 Deposit ALREADY PAID (keep receipt handy!)</strong> + Heritage Tax. DRY clothes required after pool (RM 200 fine!).", map: "Jalan Simfoni Kuah Langkawi", phone: "+60127403818", ref: "1805141960" },
+      { start: "17:15", end: "21:30", tag: "sight", title: "Pantai Cenang Sunset & Indian Dinner!", sub: "25–30 mins drive in Innova Crysta • Sunset ~7:15 PM", desc: "White-sand beach play + Indian dinner at Mumbai Palace, Asian Tadka, Taj Mahal, or Kirthika Kitchen. Optional beachfront fire spinners → drive back to Simfoni Suite!", map: "Mumbai Palace Langkawi Pantai Cenang" },
+      { start: "21:30", end: "24:00", tag: "stay", title: "Goodnight at Simfoni Lavanya Suite 06", sub: "Rest well for SkyCab & SkyBridge tomorrow!", desc: "Quiet hours after 11 PM; recharge phones & cameras for full island loop!", map: "Jalan Simfoni Kuah Langkawi" }
     ]
   },
   {
@@ -562,13 +599,15 @@ const TRIP_DAYS = [
     stay: "Simfoni Lavanya Suite 06 (PAID)", pace: "Big Adventure Day",
     tip: "Pre-pack bags & tie up rubbish tonight so tomorrow's 12:00 PM Simfoni photo checkout is effortless!",
     slots: [
+      { start: "00:00", end: "08:00", tag: "stay", title: "Overnight Rest & Morning Prep (Simfoni)", sub: "Caps, sunglasses & comfy shoes for SkyBridge!", desc: "Leave Simfoni by 8:00 AM to beat peak year-end SkyCab tour bus crowds!", map: "Jalan Simfoni Kuah Langkawi" },
       { start: "08:00", end: "08:45", tag: "food", title: "Indian Breakfast in Kuah", sub: "Apathaas Taste (5 mins from Simfoni) / Tomato", desc: "Thosai, idli, poori, roti canai & coffee before heading across the island!", map: "Apathaas Taste Indian Restaurant Langkawi" },
-      { start: "08:45", end: "09:30", tag: "drive", title: "Drive Kuah → Oriental Village (Innova Crysta)", sub: "~35–40 mins scenic island drive", desc: "Arrive right at 9:30 AM opening to beat peak year-end tour bus crowds!", map: "Langkawi SkyCab Oriental Village" },
-      { start: "09:30", end: "13:00", tag: "sight", title: "Langkawi SkyCab, SkyBridge & Oriental Village!", sub: "Mount Machinchang • Open 9:30 AM–6:00 PM", desc: "Cable car to 708m peak + iconic curved SkyBridge (optional SkyGlide lift!). Bundled kids' hits: 3D Art in Paradise, SkyRex 3D dinosaur tram & SkyDome!", map: "Langkawi SkyCab" },
-      { start: "13:15", end: "14:15", tag: "food", title: "Indian Lunch at Pantai Cenang", sub: "Asian Tadka / Mumbai Palace / Kirthika Kitchen", desc: "20 mins south from Oriental Village — cool AC lunch & hydration break.", map: "Asian Tadka Langkawi" },
-      { start: "14:30", end: "16:30", tag: "sight", title: "Underwater World Langkawi (or Tanjung Rhu)", sub: "Holiday Hours 9:30 AM–6:30 PM", desc: "Option A: 15m shark/ray tunnel, Rockhopper & African Penguins & seals! Option B: Calm turquoise water at Tanjung Rhu Beach + Black Sand Beach.", map: "Underwater World Langkawi" },
-      { start: "16:45", end: "18:30", tag: "stay", title: "Simfoni Pool Swim / Maha Tower Kuah Sunset", sub: "Flexible Late Afternoon", desc: "Fun kids' swim at Simfoni Lavanya (change into DRY clothes before lift — RM 200 fine!) OR sunset stroll at Maha Tower waterfront!", map: "MAHA Tower Langkawi" },
-      { start: "18:45", end: "20:45", tag: "food", title: "Tuesday Kedawang Night Market + Indian Dinner", sub: "Tuesday Pasar Malam (5–10 PM) or Kuah Dining", desc: "Mango shakes & local treats at Kedawang Night Market + Indian dinner at Cenang or Kuah (Taj Palace / Apathaas / Maroush).", map: "Kedawang Night Market Langkawi" }
+      { start: "08:45", end: "09:30", tag: "drive", title: "Drive Kuah → Oriental Village (Innova Crysta)", sub: "~35–40 mins scenic island drive", desc: "Arrive right at 9:30 AM opening to beat peak year-end tour bus queues!", map: "Langkawi SkyCab Oriental Village" },
+      { start: "09:30", end: "13:15", tag: "sight", title: "Langkawi SkyCab, SkyBridge & Oriental Village!", sub: "Mount Machinchang • Open 9:30 AM–6:00 PM", desc: "Cable car to 708m peak + iconic curved SkyBridge (optional SkyGlide lift!). Bundled kids' hits: 3D Art in Paradise, SkyRex 3D dinosaur tram & SkyDome!", map: "Langkawi SkyCab" },
+      { start: "13:15", end: "14:30", tag: "food", title: "Indian Lunch at Pantai Cenang", sub: "Asian Tadka / Mumbai Palace / Kirthika Kitchen", desc: "20 mins south from Oriental Village — cool AC lunch & hydration break.", map: "Asian Tadka Langkawi" },
+      { start: "14:30", end: "16:45", tag: "sight", title: "Underwater World Langkawi (or Tanjung Rhu)", sub: "Holiday Hours 9:30 AM–6:30 PM", desc: "Option A: 15m shark/ray tunnel, Rockhopper & African Penguins & seals! Option B: Calm turquoise water at Tanjung Rhu Beach + Black Sand Beach.", map: "Underwater World Langkawi" },
+      { start: "16:45", end: "18:45", tag: "stay", title: "Simfoni Pool Swim / Maha Tower Kuah Sunset", sub: "Flexible Late Afternoon", desc: "Fun kids' swim at Simfoni Lavanya (change into DRY clothes before lift — RM 200 fine!) OR sunset stroll at Maha Tower waterfront!", map: "MAHA Tower Langkawi" },
+      { start: "18:45", end: "21:00", tag: "food", title: "Tuesday Kedawang Night Market + Indian Dinner", sub: "Tuesday Pasar Malam (5–10 PM) or Kuah Dining", desc: "Mango shakes & local treats at Kedawang Night Market + Indian dinner at Cenang or Kuah (Taj Palace / Apathaas / Maroush).", map: "Kedawang Night Market Langkawi" },
+      { start: "21:00", end: "24:00", tag: "stay", title: "Pack Bags & Goodnight (Simfoni Suite)", sub: "Prep for Strict <12 PM Photo Check-out Tomorrow!", desc: "Tie up rubbish bags & check petrol level for tomorrow's Kuah refuel before returning the Innova Crysta!", map: "Jalan Simfoni Kuah Langkawi" }
     ]
   },
   {
@@ -579,15 +618,17 @@ const TRIP_DAYS = [
     alert: { type: "green", title: "Smooth Return Timeline (Every Buffer Built In!)", text: "11:45 AM: Trash to bin + Mailbox key PHOTO to +60127403818! → 1:30 PM: Refuel Innova → 2:00 PM: Return Innova at Jetty Point (30m early!) → 2:20 PM: Ferry Check-in → 3:30 PM Ferry → 4:45 PM K.Perlis → Drive Honda City home (~9:30 PM)!" },
     tip: "Verify tomorrow morning (Dec 31 before 12 PM) that Simfoni Suite's RM 200 deposit refund has arrived!",
     slots: [
-      { start: "07:45", end: "08:30", tag: "food", title: "Breakfast in Kuah & Finish Packing", sub: "Apathaas Taste / Tomato Nasi Kandar", desc: "Quick breakfast & load soft bags into Innova Crysta ready for 11:30 AM checkout.", map: "Apathaas Taste Indian Restaurant Langkawi" },
-      { start: "08:45", end: "11:15", tag: "sight", title: "Private 2-Hr Kilim Mangrove Boat Tour (or Duty-Free)", sub: "Kilim Jetty (15 mins from Simfoni) • ~RM 350–400/boat", desc: "Option A: Charter private boat for all 7 — Bat Cave, Eagle Feeding, Floating Fish Farm & mangrove rivers! Option B: HIG Mall duty-free shopping (48h rule met!).", map: "Kilim Karst Geoforest Park Jetty" },
-      { start: "11:20", end: "12:00", tag: "stay", title: "STRICT Check-out: Simfoni Lavanya Suite 06", sub: "ALL 3 Steps Before 12:00 PM Sharp!", desc: "1) Carry ALL rubbish to parking/lobby big bin (RM 20 fine if skipped). 2) Drop access card & key into mailbox AND WhatsApp photo to +60127403818 BEFORE 12 PM (RM 50/hr late fee!). 3) Share bank info for RM 200 deposit refund!", map: "Jalan Simfoni Kuah Langkawi", phone: "+60127403818", ref: "1805141960" },
-      { start: "12:15", end: "13:20", tag: "food", title: "Final Langkawi Indian Lunch in Kuah", sub: "Maroush / Apathaas / Taj Palace / Hameed's", desc: "Relaxed farewell island lunch just 5–8 mins from Jetty Point!", map: "Maroush Restaurant Kuah Langkawi" },
-      { start: "13:30", end: "14:10", tag: "drive", title: "Refuel & Return Innova Crysta (30 Mins Early!)", sub: "Jetty Point • Nafihan (+601110108985) • Official End 2:30 PM", desc: "Refuel in Kuah to exact pickup bar (save receipt!). Meet agent by 2:00 PM → film 360° return video + fuel bar photo → confirm clean return & RM 50 deposit!", map: "Jetty Point Complex Langkawi", phone: "+601110108985", ref: "ORD-6B0FCDB081B7C" },
+      { start: "00:00", end: "07:45", tag: "stay", title: "Overnight Rest & Final Langkawi Packing", sub: "Keep passports & duty-free receipts accessible!", desc: "Pack soft bags ready to load into Innova Crysta.", map: "Jalan Simfoni Kuah Langkawi" },
+      { start: "07:45", end: "08:45", tag: "food", title: "Breakfast in Kuah & Load Bags", sub: "Apathaas Taste / Tomato Nasi Kandar", desc: "Quick breakfast before morning Kilim Mangrove boat tour or Duty-Free shopping.", map: "Apathaas Taste Indian Restaurant Langkawi" },
+      { start: "08:45", end: "11:20", tag: "sight", title: "Private 2-Hr Kilim Mangrove Boat Tour (or Duty-Free)", sub: "Kilim Jetty (15 mins from Simfoni) • ~RM 350–400/boat", desc: "Option A: Charter private boat for all 7 — Bat Cave, Eagle Feeding, Floating Fish Farm & mangrove rivers! Option B: HIG Mall duty-free shopping (48h rule met!).", map: "Kilim Karst Geoforest Park Jetty" },
+      { start: "11:20", end: "12:15", tag: "stay", title: "STRICT Check-out: Simfoni Lavanya Suite 06", sub: "ALL 3 Steps Before 12:00 PM Sharp!", desc: "1) Carry ALL rubbish to parking/lobby big bin (RM 20 fine if skipped). 2) Drop access card & key into mailbox AND WhatsApp photo to +60127403818 BEFORE 12 PM (RM 50/hr late fee!). 3) Confirm bank info for RM 200 deposit refund!", map: "Jalan Simfoni Kuah Langkawi", phone: "+60127403818", ref: "1805141960" },
+      { start: "12:15", end: "13:30", tag: "food", title: "Final Langkawi Indian Lunch in Kuah", sub: "Maroush / Apathaas / Taj Palace / Hameed's", desc: "Relaxed farewell island lunch just 5–8 mins from Jetty Point!", map: "Maroush Restaurant Kuah Langkawi" },
+      { start: "13:30", end: "14:15", tag: "drive", title: "Refuel & Return Innova Crysta (30 Mins Early!)", sub: "Jetty Point • Nafihan (+601110108985) • Official End 2:30 PM", desc: "Refuel in Kuah to exact pickup bar (save receipt!). Meet agent by 2:00 PM → film 360° return video + fuel bar photo → confirm clean return & RM 50 deposit!", map: "Jetty Point Complex Langkawi", phone: "+601110108985", ref: "ORD-6B0FCDB081B7C" },
       { start: "14:15", end: "15:30", tag: "ferry", title: "Check In at Kuah Jetty for 03:30 PM Ferry!", sub: "Cuti Cuti Ref: 1796191735-3075696 (PL-KP 15:30)", desc: "Arrive 60–75 mins ahead! <strong>PASSPORTS MANDATORY: Keep ALL 7 ORIGINAL PASSPORTS + duty-free receipts ready</strong> for customs scan.", map: "Kuah Jetty Langkawi", phone: "+6049610099", ref: "1796191735-3075696" },
-      { start: "15:30", end: "16:45", tag: "ferry", title: "Ferry Crossing: Kuah Jetty → Kuala Perlis", sub: "Confirmed 15:30 sailing (~1 hr 15 min)", desc: "Disembark Kuala Perlis Jetty ~4:45 PM & walk 3–5 mins to Covered Parking lot.", map: "Kuala Perlis Ferry Terminal" },
+      { start: "15:30", end: "16:50", tag: "ferry", title: "Ferry Crossing: Kuah Jetty → Kuala Perlis", sub: "Confirmed 15:30 sailing (~1 hr 15 min)", desc: "Disembark Kuala Perlis Jetty ~4:45 PM & walk 3–5 mins to Covered Parking lot.", map: "Kuala Perlis Ferry Terminal" },
       { start: "16:50", end: "17:15", tag: "drive", title: "Pick Up Honda City & Depart Kuala Perlis", sub: "Settle parking (~RM 45–60) & quick tyre check", desc: "Load soft bags & Langkawi chocolates cleanly into Honda City boot and hit PLUS Southbound!", map: "Kuala Perlis Ferry Terminal" },
-      { start: "17:15", end: "21:30", tag: "drive", title: "Drive Kuala Perlis → Ipoh Home (w/ R&R Dinner!)", sub: "~295 km (~3h 30m driving + 45m dinner stop)", desc: "Relaxed dinner & stretch stop around 7:00 PM at Gurun / Alor Setar / Gunung Semanggol R&R. Reach Ipoh comfortably by ~9:15–9:45 PM!", map: "R&R Gurun Southbound" }
+      { start: "17:15", end: "21:45", tag: "drive", title: "Drive Kuala Perlis → Ipoh Home (w/ R&R Dinner!)", sub: "~295 km (~3h 30m driving + 45m dinner stop)", desc: "Relaxed dinner & stretch stop around 7:00 PM at Gurun / Alor Setar / Gunung Semanggol R&R. Reach Ipoh comfortably by ~9:15–9:45 PM!", map: "R&R Gurun Southbound" },
+      { start: "21:45", end: "24:00", tag: "stay", title: "Back Home Safely in Ipoh — Sleep Well!", sub: "Full rest day tomorrow (Thu Dec 31)!", desc: "Unpack & enjoy a deep, comfy sleep at home!", map: "Ipoh Perak Malaysia" }
     ]
   },
   {
@@ -598,10 +639,12 @@ const TRIP_DAYS = [
     alert: { type: "blue", title: "Qing Xin Ling Is CLOSED Tomorrow (Jan 1 Public Holiday!)", text: "Reopened Oct 2026 but closed Sundays & Public Holidays — Thu 31 Dec afternoon (before 5 PM) is your ONLY window if you want to visit!" },
     tip: "Check before 12:00 PM today that the RM 200 Simfoni Lavanya deposit refund has been credited!",
     slots: [
-      { start: "08:30", end: "12:30", tag: "stay", title: "Sleep In, Home Rest & Raji's Class", sub: "Well-rested after ~9:30 PM Langkawi return!", desc: "Home breakfast, unpack Langkawi chocolates, refresh laundry & verify RM 200 Simfoni deposit refund. Raji attends her scheduled class.", map: "Ipoh Perak Malaysia" },
-      { start: "13:00", end: "14:30", tag: "food", title: "Relaxed Ipoh Family Lunch", sub: "Home Feast or Ganesh Mess / Sri Ananda Bahwan", desc: "Comforting home lunch or rustic Ipoh Banana Leaf Rice!", map: "Sri Ananda Bahwan Ipoh" },
-      { start: "15:00", end: "17:00", tag: "sight", title: "Optional: Qing Xin Ling (Open Today Only!)", sub: "Gunung Rapat • Closes 5 PM (~RM 12) • Closed Jan 1", desc: "Flat, shaded nostalgic cultural village with vintage shophouses, limestone lake & family tandem bikes — OR chill at home / movie at Ipoh Parade!", map: "Qing Xin Ling Leisure and Cultural Village Ipoh" },
-      { start: "18:30", end: "22:30", tag: "food", title: "New Year's Eve Dinner & Optional Tambun Night Park!", sub: "Pakeeza / Sri Ananda Bahwan / Lost World Hot Springs", desc: "Celebratory NYE Mughlai dinner at Pakeeza or home BBQ! Optional: Lost World of Tambun Hot Springs & Luminous Forest (6–11 PM) or cozy midnight countdown at home!", map: "Pakeeza Restaurant Ipoh" }
+      { start: "00:00", end: "09:00", tag: "stay", title: "Sleep In & Home Recovery (Ipoh)", sub: "Zero morning rush!", desc: "Rest comfortably after Langkawi trip.", map: "Ipoh Perak Malaysia" },
+      { start: "09:00", end: "13:00", tag: "stay", title: "Home Brunch, Laundry & Raji's Class", sub: "Check Simfoni RM 200 deposit refund (<12 PM!)", desc: "Home breakfast, unpack Langkawi chocolates, refresh laundry & verify RM 200 refund from Simfoni host. Raji attends her scheduled class.", map: "Ipoh Perak Malaysia" },
+      { start: "13:00", end: "15:00", tag: "food", title: "Relaxed Ipoh Family Lunch", sub: "Home Feast or Ganesh Mess / Sri Ananda Bahwan", desc: "Comforting home lunch or rustic Ipoh Banana Leaf Rice!", map: "Sri Ananda Bahwan Ipoh" },
+      { start: "15:00", end: "17:30", tag: "sight", title: "Optional: Qing Xin Ling (Open Today Only!)", sub: "Gunung Rapat • Closes 5 PM (~RM 12) • Closed Jan 1", desc: "Flat, shaded nostalgic cultural village with vintage shophouses, limestone lake & family tandem bikes — OR chill at home / movie at Ipoh Parade!", map: "Qing Xin Ling Leisure and Cultural Village Ipoh" },
+      { start: "17:30", end: "19:00", tag: "stay", title: "Freshen Up for New Year's Eve", sub: "Get ready to welcome 2027!", desc: "Short home rest before New Year's Eve celebration!", map: "Ipoh Perak Malaysia" },
+      { start: "19:00", end: "24:00", tag: "food", title: "New Year's Eve Dinner & 2027 Countdown!", sub: "Pakeeza / Sri Ananda Bahwan / Lost World Night Park", desc: "Celebratory NYE Mughlai dinner at Pakeeza or home BBQ! Optional: Lost World of Tambun Hot Springs & Luminous Forest (6–11 PM) or cozy midnight countdown at home!", map: "Pakeeza Restaurant Ipoh" }
     ]
   },
   {
@@ -611,14 +654,16 @@ const TRIP_DAYS = [
     stay: "Ravi & Raji's Home, Ipoh", pace: "Full Ipoh Tour (No Lata Kinjang)",
     tip: "Test-fit ALL Bengaluru flight suitcases into Honda City boot tonight — decide if 2 adults + big bags take ETS train tomorrow!",
     slots: [
-      { start: "08:30", end: "09:15", tag: "food", title: "Ipoh Breakfast & Iconic Ipoh White Coffee", sub: "Sri Ananda Bahwan / M Salim + Old Town Coffee", desc: "Kick off 2027 with thosai/roti canai and authentic Ipoh White Coffee!", map: "Ipoh Old Town White Coffee" },
-      { start: "09:30", end: "11:30", tag: "sight", title: "Concubine Lane & Ipoh Old Town Heritage Walk", sub: "Lorong Panglima • Visit early before midday heat!", desc: "Red-lantern alley, rainbow toast, tau fu fah, ice balls, Kong Heng Square, Ernest Zacharevic murals, Birch Clock Tower & Ipoh Railway Station!", map: "Concubine Lane Ipoh" },
-      { start: "11:45", end: "13:00", tag: "sight", title: "Gunung Lang Park (or Perak Cave Temple)", sub: "10–15 mins north of Old Town", desc: "Option A: Fun 5-min scenic boat ride across limestone lake (RM 3 / RM 1.50) to mini-zoo & boardwalks! Option B: Perak Cave Temple giant golden Buddha.", map: "Gunung Lang Recreational Park Ipoh" },
-      { start: "13:15", end: "14:15", tag: "food", title: "Signature Ipoh Indian Lunch", sub: "Ganesh Mess / Restoran M Salim / Sri Ananda Bahwan", desc: "Rustic Banana Leaf Rice or Ipoh's famous M Salim Nasi Kandar / Briyani!", map: "Restoran M Salim Ipoh" },
-      { start: "14:30", end: "15:20", tag: "sight", title: "Kek Lok Tong Cave Temple & Zen Garden", sub: "Gunung Rapat • Closes ~4:30 PM (Free Entry)", desc: "Walk through a colossal limestone cavern into a breathtaking hidden valley lake & zen garden!", map: "Kek Lok Tong Cave Temple Ipoh" },
-      { start: "15:25", end: "16:20", tag: "sight", title: "Tasik Cermin (Mirror Lake)", sub: "5 mins from Kek Lok Tong • Closes 5:00 PM", desc: "Walk through a dramatic dark mining tunnel into a hidden emerald lake framed by towering limestone walls (+ optional calm boat ride!).", map: "Tasik Cermin Ipoh" },
-      { start: "16:40", end: "18:00", tag: "sight", title: "Kellie's Castle (Batu Gajah)", sub: "20–25 mins south • Open until 6:00 PM", desc: "Unfinished Scottish-Moorish mansion in golden late-afternoon light — secret passages, rooftop views! (Lata Kinjang excluded as requested.)", map: "Kellie's Castle Batu Gajah" },
-      { start: "18:30", end: "20:30", tag: "stay", title: "Farewell Ipoh Dinner & Final Flight Packing", sub: "Pack ALL suitcases + check Honda City boot fit", desc: "Pack Langkawi liquids >100ml inside checked suitcases and finalize tomorrow's KL departure!", map: "Ipoh Perak Malaysia" }
+      { start: "00:00", end: "08:30", tag: "stay", title: "Happy New Year 2027! Morning Rest", sub: "Ready by 8:30 AM for Old Town breakfast", desc: "Welcome 2027! Comfy walking shoes, hats & water bottles for Ipoh sightseeing!", map: "Ipoh Perak Malaysia" },
+      { start: "08:30", end: "09:30", tag: "food", title: "Ipoh Breakfast & Iconic Ipoh White Coffee", sub: "Sri Ananda Bahwan / M Salim + Old Town Coffee", desc: "Kick off 2027 with thosai/roti canai and authentic Ipoh White Coffee!", map: "Ipoh Old Town White Coffee" },
+      { start: "09:30", end: "11:45", tag: "sight", title: "Concubine Lane & Ipoh Old Town Heritage Walk", sub: "Lorong Panglima • Visit early before midday heat!", desc: "Red-lantern alley, rainbow toast, tau fu fah, ice balls, Kong Heng Square, Ernest Zacharevic murals, Birch Clock Tower & Ipoh Railway Station!", map: "Concubine Lane Ipoh" },
+      { start: "11:45", end: "13:15", tag: "sight", title: "Gunung Lang Park (or Perak Cave Temple)", sub: "10–15 mins north of Old Town", desc: "Option A: Fun 5-min scenic boat ride across limestone lake (RM 3 / RM 1.50) to mini-zoo & boardwalks! Option B: Perak Cave Temple giant golden Buddha.", map: "Gunung Lang Recreational Park Ipoh" },
+      { start: "13:15", end: "14:30", tag: "food", title: "Signature Ipoh Indian Lunch", sub: "Ganesh Mess / Restoran M Salim / Sri Ananda Bahwan", desc: "Rustic Banana Leaf Rice or Ipoh's famous M Salim Nasi Kandar / Briyani!", map: "Restoran M Salim Ipoh" },
+      { start: "14:30", end: "15:25", tag: "sight", title: "Kek Lok Tong Cave Temple & Zen Garden", sub: "Gunung Rapat • Closes ~4:30 PM (Free Entry)", desc: "Walk through a colossal limestone cavern into a breathtaking hidden valley lake & zen garden!", map: "Kek Lok Tong Cave Temple Ipoh" },
+      { start: "15:25", end: "16:35", tag: "sight", title: "Tasik Cermin (Mirror Lake)", sub: "5 mins from Kek Lok Tong • Closes 5:00 PM", desc: "Walk through a dramatic dark mining tunnel into a hidden emerald lake framed by towering limestone walls (+ optional calm boat ride!).", map: "Tasik Cermin Ipoh" },
+      { start: "16:35", end: "18:30", tag: "sight", title: "Kellie's Castle (Batu Gajah)", sub: "20–25 mins south • Open until 6:00 PM", desc: "Unfinished Scottish-Moorish mansion in golden late-afternoon light — secret passages, rooftop views! (Lata Kinjang excluded as requested.)", map: "Kellie's Castle Batu Gajah" },
+      { start: "18:30", end: "21:30", tag: "food", title: "Farewell Ipoh Dinner & Final Flight Packing", sub: "Pack ALL suitcases + check Honda City boot fit", desc: "Pack Langkawi liquids >100ml inside checked suitcases and finalize tomorrow's KL departure!", map: "Ipoh Perak Malaysia" },
+      { start: "21:30", end: "24:00", tag: "stay", title: "Final Night at Ipoh Home", sub: "Depart for Kuala Lumpur tomorrow ~9:30 AM!", desc: "Double-check passports, chargers & souvenirs!", map: "Ipoh Perak Malaysia" }
     ]
   },
   {
@@ -628,13 +673,14 @@ const TRIP_DAYS = [
     stay: "KL Hotel (TO BE BOOKED)", pace: "Highway + KL Grand Finale",
     tip: "Leave Honda City parked at KL hotel Saturday evening and use Grab downtown — sleep by 10 PM sharp for 5 AM wake-up!",
     slots: [
+      { start: "00:00", end: "08:30", tag: "stay", title: "Overnight Rest & Final Morning in Ipoh", sub: "Wake up ~7:45 AM", desc: "Final check of rooms before loading suitcases!", map: "Ipoh Perak Malaysia" },
       { start: "08:30", end: "09:30", tag: "stay", title: "Final Ipoh Breakfast &amp; Load Flight Suitcases", sub: "Optional: 2 adults + big suitcases via 2h 15m ETS to KL Sentral", desc: "<strong>PASSPORT CHECK: CARRY ALL 7 ORIGINAL PASSPORTS!</strong> Double-check home for chargers &amp; souvenirs before departing.", map: "Ipoh Railway Station" },
-      { start: "09:30", end: "12:30", tag: "drive", title: "Drive Ipoh → Kuala Lumpur", sub: "PLUS Southbound (~205 km, ~2h 30m – 3h)", desc: "Smooth Saturday morning drive; quick coffee stop at Tapah or Behrang R&R.", map: "Brickfields Little India Kuala Lumpur" },
-      { start: "12:30", end: "14:00", tag: "food", title: "Indian Lunch in Brickfields (KL Little India!)", sub: "MTR 1924 Malaysia / Saravanaa Bhavan / Jai Hind", desc: "Fun Bengaluru nostalgia at MTR 1924 (authentic Bangalore Rava Idli & Masala Dosa!), pure veg Saravanaa Bhavan, or Jai Hind + Little India sweets!", map: "MTR 1924 Malaysia Brickfields" },
-      { start: "15:00", end: "16:15", tag: "stay", title: "Check-in at Kuala Lumpur Hotel & Web Check-in", sub: "KL Hotel TO BE BOOKED (Check-in 3:00 PM)", desc: "Freshen up, complete Online Web Check-in for tomorrow's 9:30 AM BLR flight, and inform reception of 5:15–5:30 AM early checkout.", map: "KLCC Kuala Lumpur" },
-      { start: "16:30", end: "18:30", tag: "sight", title: "Afternoon KL Highlight (Pick 1)", sub: "Batu Caves OR Petrosains / Aquaria + Saloma Link", desc: "Option A: Batu Caves 272 rainbow steps (cooler after 4:30 PM; watch monkeys!). Option B: Indoor Petrosains / Aquaria KLCC + neon Saloma Link Bridge at dusk!", map: "Batu Caves Selangor Malaysia" },
-      { start: "19:00", end: "21:30", tag: "sight", title: "GRAND FINALE: Petronas Twin Towers & 8 PM Fountain!", sub: "Suria KLCC Esplanade & Symphony Lake", desc: "7 PM farewell Indian dinner at Restoran Pelita Nasi Kandar (Jalan Ampang, 5m walk) or KLCC. 8:00 PM (and 9:00 PM): FREE Lake Symphony Light & Sound Fountain Show right beneath the glittering Twin Towers!", map: "Suria KLCC Lake Symphony" },
-      { start: "22:00", end: "23:59", tag: "stay", title: "EARLY LIGHTS OUT! (4:45–5:00 AM Wake-Up)", sub: "Confirm KLIA Terminal 1 vs Terminal 2 tonight!", desc: "Set two alarms; lay out passports, boarding passes & kids' travel clothes by the door.", map: "KLCC Kuala Lumpur" }
+      { start: "09:30", end: "12:30", tag: "drive", title: "Road Trip: Ipoh → Kuala Lumpur", sub: "PLUS Southbound (~205 km, ~2h 30m – 3h)", desc: "Smooth Saturday morning drive; quick coffee stop at Tapah or Behrang R&R.", map: "Brickfields Little India Kuala Lumpur" },
+      { start: "12:30", end: "15:00", tag: "food", title: "Indian Lunch in Brickfields (KL Little India!)", sub: "MTR 1924 Malaysia / Saravanaa Bhavan / Jai Hind", desc: "Fun Bengaluru nostalgia at MTR 1924 (authentic Bangalore Rava Idli & Masala Dosa!), pure veg Saravanaa Bhavan, or Jai Hind + Little India sweets stroll!", map: "MTR 1924 Malaysia Brickfields" },
+      { start: "15:00", end: "16:30", tag: "stay", title: "Check-in at Kuala Lumpur Hotel & Web Check-in", sub: "KL Hotel TO BE BOOKED (Check-in 3:00 PM)", desc: "Freshen up, complete Online Web Check-in for tomorrow's 9:30 AM BLR flight, and inform reception of 5:15–5:30 AM early checkout.", map: "KLCC Kuala Lumpur" },
+      { start: "16:30", end: "19:00", tag: "sight", title: "Afternoon KL Highlight (Pick 1)", sub: "Batu Caves OR Petrosains / Aquaria + Saloma Link", desc: "Option A: Batu Caves 272 rainbow steps (cooler after 4:30 PM; watch monkeys!). Option B: Indoor Petrosains / Aquaria KLCC + neon Saloma Link Bridge at dusk!", map: "Batu Caves Selangor Malaysia" },
+      { start: "19:00", end: "22:00", tag: "sight", title: "GRAND FINALE: Petronas Twin Towers & 8 PM Fountain!", sub: "Suria KLCC Esplanade & Symphony Lake", desc: "7 PM farewell Indian dinner at Restoran Pelita Nasi Kandar (Jalan Ampang, 5m walk) or KLCC. 8:00 PM (and 9:00 PM): FREE Lake Symphony Light & Sound Fountain Show right beneath the glittering Twin Towers!", map: "Suria KLCC Lake Symphony" },
+      { start: "22:00", end: "24:00", tag: "stay", title: "EARLY LIGHTS OUT! (4:45 AM Wake-Up)", sub: "Confirm KLIA Terminal 1 vs Terminal 2 tonight!", desc: "Set two alarms; lay out passports, boarding passes & kids' travel clothes by the door.", map: "KLCC Kuala Lumpur" }
     ]
   },
   {
@@ -644,11 +690,12 @@ const TRIP_DAYS = [
     stay: "Home Sweet Home!", pace: "Dawn Airport Run + Relaxed Return",
     tip: "Safe flight to Praveen, Bowya & Arjun — message the family WhatsApp group once landed in Bengaluru (~11:05 AM IST)!",
     slots: [
+      { start: "00:00", end: "04:45", tag: "stay", title: "Early Sleep at KL Hotel", sub: "Alarms set for 4:45 AM!", desc: "Final hours of rest before airport transfer.", map: "KLCC Kuala Lumpur" },
       { start: "04:45", end: "05:30", tag: "stay", title: "Early Wake-Up &amp; Express Hotel Check-out", sub: "Check rooms, safes &amp; chargers!", desc: "<strong>FINAL PASSPORT CHECK: Verify ALL 7 ORIGINAL PASSPORTS &amp; boarding passes in hand!</strong> Return keys &amp; load Bengaluru suitcases into car.", map: "Kuala Lumpur International Airport" },
       { start: "05:30", end: "06:30", tag: "drive", title: "Drive KL Hotel → KLIA (T1 or T2)", sub: "~60 km via MEX / ELITE (~50–60 mins Sunday AM)", desc: "Verify Terminal 1 vs Terminal 2 before departing! Arrive KLIA 3 hours before international flight.", map: "Kuala Lumpur International Airport" },
-      { start: "06:30", end: "07:45", tag: "food", title: "KLIA Check-in & Farewell Breakfast Together", sub: "Departure Hall Drop-Off • 9:30 AM Flight", desc: "Baggage drop & boarding passes for Praveen, Bowya & Arjun. Share one final warm coffee/breakfast landside before immigration (~7:45 AM)!", map: "Kuala Lumpur International Airport" },
-      { start: "09:30", end: "13:35", tag: "ferry", title: "Flight: KLIA → Bengaluru (BLR)", sub: "Dep 9:30 AM MYT • Arr ~11:05 AM IST", desc: "Safe flight home to Bengaluru!", map: "Kempegowda International Airport Bengaluru" },
-      { start: "08:00", end: "12:30", tag: "drive", title: "Ravi, Raji, Jaghan & Viyanka Drive KLIA → Ipoh", sub: "Honda City (4 Pax — Super Roomy!) • ~250 km", desc: "Relaxed Sunday morning highway drive north with leisurely breakfast/tea break at Rawang or Tapah R&R. Home in Ipoh by ~12:00–12:30 PM!", map: "Ipoh Perak Malaysia" }
+      { start: "06:30", end: "08:00", tag: "food", title: "KLIA Check-in & Farewell Breakfast Together", sub: "Departure Hall Drop-Off • 9:30 AM Flight", desc: "Baggage drop & boarding passes for Praveen, Bowya & Arjun. Share one final warm coffee/breakfast landside before immigration (~7:45 AM)!", map: "Kuala Lumpur International Airport" },
+      { start: "08:00", end: "12:30", tag: "drive", title: "Ravi's Family Drives KLIA → Ipoh + Flight KUL → BLR (9:30 AM)", sub: "Honda City (4 Pax — Roomy!) • Flight arr BLR ~11:05 AM IST", desc: "Ravi, Raji, Jaghan & Viyanka cruise north with leisurely R&R breakfast stop (home in Ipoh ~12:30 PM). Praveen, Bowya & Arjun depart KLIA at 9:30 AM MYT!", map: "Ipoh Perak Malaysia" },
+      { start: "12:30", end: "24:00", tag: "stay", title: "Home Sweet Home — Trip Complete!", sub: "Safe arrivals in both Ipoh & Bengaluru!", desc: "Unpack, rest & share favorite family photos from an unforgettable 12-day Malaysia holiday!", map: "Ipoh Perak Malaysia" }
     ]
   }
 ];
@@ -818,16 +865,13 @@ const CONTACTS = [
 // STATE & HELPERS
 // ============================================================================
 let simulatedMs = null;
+let autoWalkTimer = null;
 let selectedDayIdx = 0;
 let activeFoodCity = "All";
-const STORE_KEY = "malaysia_trip_v22_checks";
+const STORE_KEY = "malaysia_trip_v30_checks";
 
-function loadChecks() {
-  try { return JSON.parse(localStorage.getItem(STORE_KEY) || "{}"); } catch { return {}; }
-}
-function saveChecks(obj) {
-  try { localStorage.setItem(STORE_KEY, JSON.stringify(obj)); } catch {}
-}
+function loadChecks() { try { return JSON.parse(localStorage.getItem(STORE_KEY) || "{}"); } catch { return {}; } }
+function saveChecks(obj) { try { localStorage.setItem(STORE_KEY, JSON.stringify(obj)); } catch {} }
 
 function getCurrentMYT() {
   const baseMs = simulatedMs !== null ? simulatedMs : Date.now();
@@ -847,7 +891,23 @@ function getCurrentMYT() {
 }
 
 function toMins(hhmm) { const [h, m] = hhmm.split(":").map(Number); return h * 60 + m; }
-function fmt12(hhmm) { const [h, m] = hhmm.split(":").map(Number); return `${h % 12 || 12}:${String(m).padStart(2, "0")} ${h >= 12 ? "PM" : "AM"}`; }
+function fmt12(hhmm) {
+  if (hhmm === "24:00") return "12:00 AM";
+  const [h, m] = hhmm.split(":").map(Number);
+  return `${h % 12 || 12}:${String(m).padStart(2, "0")} ${h >= 12 ? "PM" : "AM"}`;
+}
+function fmtMins12(totalMins) {
+  const clamped = Math.max(0, Math.min(1439, totalMins));
+  const h = Math.floor(clamped / 60), m = clamped % 60;
+  return `${h % 12 || 12}:${String(m).padStart(2, "0")} ${h >= 12 ? "PM" : "AM"}`;
+}
+function fmtDur(start, end) {
+  const diff = toMins(end) - toMins(start);
+  const h = Math.floor(diff / 60), m = diff % 60;
+  if (h && m) return `${h}h ${m}m`;
+  if (h) return `${h}h`;
+  return `${m}m`;
+}
 function mapsUrl(query) { return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`; }
 
 function showToast(msg) {
@@ -857,13 +917,11 @@ function showToast(msg) {
   clearTimeout(window._toastTimer);
   window._toastTimer = setTimeout(() => t.classList.remove("show"), 2000);
 }
-
 function copyText(text) {
   if (navigator.clipboard) {
     navigator.clipboard.writeText(text).then(() => showToast(`Copied: ${text}`)).catch(() => showToast(`Ref: ${text}`));
-  } else { showToast(`Ref: ${text}`); }
+  } else showToast(`Ref: ${text}`);
 }
-
 function tagInfo(tag) {
   return {
     food: ["🍛 Food", "b-food"],
@@ -875,22 +933,53 @@ function tagInfo(tag) {
 }
 
 // ============================================================================
-// RENDER LIVE NOW PANEL
+// POPULATE ALL 12 DAYS IN PREVIEW SELECTOR (ZERO MISSING DATES!)
 // ============================================================================
-function renderLive() {
+function initSimDaySelect() {
+  const sel = document.getElementById("simDaySelect");
+  sel.innerHTML = `<option value="live">⏱ Real Live Malaysia Time (Auto)</option>` +
+    TRIP_DAYS.map(d => `<option value="${d.date}">Day ${d.day} • ${d.label} (${d.city})</option>`).join("");
+}
+
+function applySimulation(dateISO, mins) {
+  const h = Math.floor(mins / 60), m = mins % 60;
+  const pad = n => String(n).padStart(2, "0");
+  simulatedMs = Date.parse(`${dateISO}T${pad(h)}:${pad(m)}:00+08:00`);
+  document.getElementById("simTimeReadout").textContent = fmtMins12(mins);
+  const matchIdx = TRIP_DAYS.findIndex(d => d.date === dateISO);
+  if (matchIdx >= 0) selectDay(matchIdx);
+  renderLive(false);
+}
+
+function scrollActiveIntoView() {
+  setTimeout(() => {
+    const el = document.querySelector("#liveTodayArea .slot.is-now");
+    if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
+  }, 120);
+}
+
+// ============================================================================
+// RENDER LIVE TRACK PANEL
+// ============================================================================
+function renderLive(shouldScroll = false) {
   const now = getCurrentMYT();
   document.getElementById("clockTime").textContent = now.time12;
   document.getElementById("clockDate").textContent = `${now.datePretty} MYT`;
   document.getElementById("simBanner").classList.toggle("active", simulatedMs !== null);
   document.getElementById("toggleSimBtn").classList.toggle("active", simulatedMs !== null);
+  if (simulatedMs !== null) {
+    document.getElementById("simBannerText").textContent = `${now.datePretty} • ${now.time12} MYT`;
+  }
 
   const heroArea = document.getElementById("liveHeroArea");
   const todayArea = document.getElementById("liveTodayArea");
-  const tripStartMs = Date.parse("2026-12-23T14:25:00+08:00");
-  const tripEndMs = Date.parse("2027-01-03T13:35:00+08:00");
+  const tripStartMs = Date.parse("2026-12-23T00:00:00+08:00");
+  const tripEndMs = Date.parse("2027-01-03T23:59:59+08:00");
 
+  // BEFORE TRIP (Show Live Countdown + Quick One-Tap Preview for Any Day)
   if (now.baseMs < tripStartMs) {
-    const diff = Math.max(0, tripStartMs - now.baseMs);
+    const takeoffMs = Date.parse("2026-12-23T14:25:00+08:00");
+    const diff = Math.max(0, takeoffMs - now.baseMs);
     const days = Math.floor(diff / 86400000);
     const hrs = Math.floor((diff % 86400000) / 3600000);
     const mins = Math.floor((diff % 3600000) / 60000);
@@ -906,20 +995,21 @@ function renderLive() {
           <div class="cd-unit"><div class="cd-num">${String(mins).padStart(2,"0")}</div><div class="cd-lbl">Mins</div></div>
           <div class="cd-unit"><div class="cd-num">${String(secs).padStart(2,"0")}</div><div class="cd-lbl">Secs</div></div>
         </div>
-        <div style="font-size:12px; color:#cde8f5;">
-          Tap <strong>🧪</strong> at the top-right anytime to preview live "Happening Now" &amp; "Coming Up Next" cards for any trip day!
+        <div class="btn-row" style="justify-content:center;">
+          <button class="btn btn-light" onclick="openPreviewForDay('2026-12-26', 600)">🧪 Test Live Track (e.g. Dec 26)</button>
+          <button class="btn btn-ghost" onclick="switchTab('itinerary')">📅 View All 12 Days</button>
         </div>
       </div>
       <div class="alert-box alert-amber">
         <strong class="a-head">Top Pre-Trip Reminders Right Now:</strong>
         1) Follow up with Simfoni Lavanya Suite (+60127403818) for <strong>OFFICIAL RECEIPT</strong> of RM 200 deposit already paid! &nbsp;
-        2) Innova Crysta (#ORD-6B0FCDB081B7C): remaining balance paid at Jetty Point pickup — quick-confirm exact figure w/ +601110108985. &nbsp;
+        2) Innova Crysta (#ORD-6B0FCDB081B7C): remaining balance paid at Jetty Point pickup — quick-confirm exact amount w/ +601110108985. &nbsp;
         3) Book KL Hotel (Jan 2–3) &amp; verify cancelled Kuah Apartments (#1781971658) closed before Dec 25!
       </div>
     `;
     todayArea.innerHTML = `
       <div class="card">
-        <div class="card-title"><span>🚀 Preview: Day 1 Arrival (Wed 23 Dec)</span>
+        <div class="card-title"><span>🚀 Preview: Day 1 Arrival Plan (Wed 23 Dec)</span>
           <button class="btn btn-teal" onclick="switchTab('itinerary')">All 12 Days →</button>
         </div>
         ${renderTimelineHTML(TRIP_DAYS[0], null)}
@@ -928,128 +1018,142 @@ function renderLive() {
     return;
   }
 
+  // AFTER TRIP
   if (now.baseMs > tripEndMs) {
     heroArea.innerHTML = `
       <div class="card countdown-card">
         <div class="status-pill">🎉 Trip Complete!</div>
         <div class="live-title">Welcome Home from Malaysia!</div>
-        <div style="font-size:13px; color:#e0f2fe; margin-top:6px;">Ipoh • Penang • Perai &amp; Arau • Langkawi • Kuala Lumpur — tap 🧪 above to revisit any day!</div>
+        <div style="font-size:13px; color:#e0f2fe; margin-top:6px;">Ipoh • Penang • Perai &amp; Arau • Langkawi • Kuala Lumpur — tap 🧪 Test above to revisit any of the 12 days!</div>
       </div>
     `;
     todayArea.innerHTML = "";
     return;
   }
 
+  // DURING TRIP: 100% CONTINUOUS ON-TRACK MATCH!
   const dayIdx = TRIP_DAYS.findIndex(d => d.date === now.dateISO);
   const today = TRIP_DAYS[dayIdx >= 0 ? dayIdx : 0];
-  let currentSlot = null, nextSlot = null;
+  let currentSlot = null, nextSlot = null, doneCount = 0;
 
   for (let i = 0; i < today.slots.length; i++) {
     const s = today.slots[i], st = toMins(s.start), en = toMins(s.end);
+    if (now.mins >= en) { doneCount++; continue; }
     if (now.mins >= st && now.mins < en) {
       currentSlot = { ...s, st, en };
       nextSlot = today.slots[i + 1] ? { ...today.slots[i + 1], sameDay: true } : null;
       break;
     }
-    if (now.mins < st && !nextSlot) { nextSlot = { ...s, sameDay: true }; break; }
   }
   if (!nextSlot && dayIdx >= 0 && dayIdx + 1 < TRIP_DAYS.length) {
     const tmr = TRIP_DAYS[dayIdx + 1];
-    nextSlot = { ...tmr.slots[0], sameDay: false, dayLabel: tmr.label };
+    // Pick first non-midnight activity tomorrow if available
+    const firstActive = tmr.slots.find(s => s.start !== "00:00") || tmr.slots[0];
+    nextSlot = { ...firstActive, sameDay: false, dayLabel: tmr.label };
   }
 
-  let nowCardHtml = "";
-  if (currentSlot) {
-    const total = Math.max(1, currentSlot.en - currentSlot.st);
-    const elapsed = Math.min(total, Math.max(0, now.mins - currentSlot.st));
-    const pct = Math.round((elapsed / total) * 100);
-    const left = Math.max(0, currentSlot.en - now.mins);
-    nowCardHtml = `
-      <div class="card now-card">
-        <div class="status-pill"><span class="pulse-dot"></span> Happening Now • Day ${today.day}</div>
-        <div class="live-title">${currentSlot.title}</div>
-        <div class="live-time">${fmt12(currentSlot.start)} – ${fmt12(currentSlot.end)} • ${currentSlot.sub}</div>
-        <div class="live-desc">${currentSlot.desc}</div>
-        <div class="progress-wrap"><div class="progress-fill" style="width:${pct}%"></div></div>
-        <div class="progress-meta"><span>${pct}% done</span><span>${left} min left</span></div>
-        <div class="btn-row">
-          ${currentSlot.map ? `<a class="btn btn-light" target="_blank" rel="noopener" href="${mapsUrl(currentSlot.map)}">📍 Google Maps</a>` : ""}
-          ${currentSlot.phone ? `<a class="btn btn-ghost" href="tel:${currentSlot.phone}">📞 Call</a>` : ""}
-          ${currentSlot.ref ? `<button class="btn btn-ghost" onclick="copyText('${currentSlot.ref}')">📋 Copy Ref</button>` : ""}
-        </div>
-      </div>
-    `;
-  } else {
-    nowCardHtml = `
-      <div class="card now-card">
-        <div class="status-pill">🌙 Rest / Buffer Window • Day ${today.day}</div>
-        <div class="live-title">Relaxing / Transition Time</div>
-        <div class="live-time">${today.label} • ${today.city}</div>
-        <div class="live-desc">No tightly scheduled item at this exact minute — relax and check what's coming up next!</div>
-      </div>
-    `;
-  }
+  const dayPct = Math.round((doneCount / today.slots.length) * 100);
+  const total = currentSlot ? Math.max(1, currentSlot.en - currentSlot.st) : 1;
+  const elapsed = currentSlot ? Math.min(total, Math.max(0, now.mins - currentSlot.st)) : 0;
+  const slotPct = Math.round((elapsed / total) * 100);
+  const left = currentSlot ? Math.max(0, currentSlot.en - now.mins) : 0;
 
-  let nextCardHtml = "";
+  const nowCardHtml = currentSlot ? `
+    <div class="card now-card">
+      <div class="status-pill"><span class="pulse-dot"></span> ON TRACK NOW • Day ${today.day} (${today.label})</div>
+      <div class="live-title">${currentSlot.title}</div>
+      <div class="live-time">${fmt12(currentSlot.start)} – ${fmt12(currentSlot.end)} (${fmtDur(currentSlot.start, currentSlot.end)}) • ${currentSlot.sub}</div>
+      <div class="live-desc">${currentSlot.desc}</div>
+      <div class="progress-wrap"><div class="progress-fill" style="width:${slotPct}%"></div></div>
+      <div class="progress-meta"><span>${slotPct}% elapsed</span><span>${left >= 60 ? `${Math.floor(left/60)}h ${left%60}m` : `${left} min`} left</span></div>
+      <div class="btn-row">
+        ${currentSlot.map ? `<a class="btn btn-light" target="_blank" rel="noopener" href="${mapsUrl(currentSlot.map)}">📍 Google Maps</a>` : ""}
+        ${currentSlot.phone ? `<a class="btn btn-ghost" href="tel:${currentSlot.phone}">📞 Call</a>` : ""}
+        ${currentSlot.ref ? `<button class="btn btn-ghost" onclick="copyText('${currentSlot.ref}')">📋 Copy Ref</button>` : ""}
+      </div>
+    </div>
+  ` : "";
+
+  let etaText = "";
   if (nextSlot) {
-    let etaText = "";
     if (nextSlot.sameDay) {
-      const diffMins = toMins(nextSlot.start) - now.mins;
-      if (diffMins > 0) {
-        const h = Math.floor(diffMins / 60), m = diffMins % 60;
-        etaText = h > 0 ? `In ${h}h ${m}m` : `In ${m} min`;
-      } else etaText = "Right Away";
+      const dm = Math.max(0, toMins(nextSlot.start) - now.mins);
+      etaText = dm >= 60 ? `In ${Math.floor(dm/60)}h ${dm%60}m` : `In ${dm} min`;
     } else {
       etaText = `${nextSlot.dayLabel} at ${fmt12(nextSlot.start)}`;
     }
-    nextCardHtml = `
-      <div class="card next-card">
-        <div class="status-pill">⏭ Coming Up Next • ${etaText}</div>
-        <div class="live-title">${nextSlot.title}</div>
-        <div class="live-time">${fmt12(nextSlot.start)} – ${fmt12(nextSlot.end)} • ${nextSlot.sub}</div>
-        <div class="live-desc">${nextSlot.desc}</div>
-        <div class="btn-row">
-          ${nextSlot.map ? `<a class="btn btn-light" target="_blank" rel="noopener" href="${mapsUrl(nextSlot.map)}">🗺 Preview Route</a>` : ""}
-          ${nextSlot.phone ? `<a class="btn btn-ghost" href="tel:${nextSlot.phone}">📞 Call</a>` : ""}
-        </div>
-      </div>
-    `;
-  } else {
-    nextCardHtml = `<div class="card next-card"><div class="status-pill">🏁 Final Stretch</div><div class="live-title">Safe Travels Home!</div></div>`;
   }
+  const nextCardHtml = nextSlot ? `
+    <div class="card next-card">
+      <div class="status-pill">⏭ UP NEXT • ${etaText}</div>
+      <div class="live-title">${nextSlot.title}</div>
+      <div class="live-time">${fmt12(nextSlot.start)} – ${fmt12(nextSlot.end)} • ${nextSlot.sub}</div>
+      <div class="live-desc">${nextSlot.desc}</div>
+      <div class="btn-row">
+        ${nextSlot.map ? `<a class="btn btn-light" target="_blank" rel="noopener" href="${mapsUrl(nextSlot.map)}">🗺 Preview Route</a>` : ""}
+        ${nextSlot.phone ? `<a class="btn btn-ghost" href="tel:${nextSlot.phone}">📞 Call</a>` : ""}
+      </div>
+    </div>
+  ` : `<div class="card next-card"><div class="status-pill">🏁 Final Day</div><div class="live-title">Safe Travels Home!</div></div>`;
 
   heroArea.innerHTML = `<div class="live-grid">${nowCardHtml}${nextCardHtml}</div>`;
   todayArea.innerHTML = `
     <div class="card">
       <div class="card-title">
-        <span>📍 Today's Timeline — Day ${today.day} (${today.label})</span>
-        <span style="font-size:11.5px; color:var(--teal);">${today.stay}</span>
+        <span>📍 Live Moving Track — Day ${today.day} (${today.label})</span>
+        <button class="btn btn-green" style="padding:5px 10px; min-height:28px; font-size:11.5px;" onclick="scrollActiveIntoView()">🎯 Jump to Now</button>
+      </div>
+      <div class="day-track-bar">
+        <div class="dt-top">
+          <span>Day ${today.day} Track: ${doneCount} of ${today.slots.length} blocks crossed off</span>
+          <span>${dayPct}% Done</span>
+        </div>
+        <div class="dt-rail"><div class="dt-fill" style="width:${dayPct}%"></div></div>
       </div>
       ${today.alert ? `<div class="alert-box alert-${today.alert.type}"><strong class="a-head">${today.alert.title}</strong>${today.alert.text}</div>` : ""}
       ${renderTimelineHTML(today, now.mins)}
       <div style="font-size:12.5px; color:var(--teal); font-weight:700; margin-top:8px;">💡 Day Tip: ${today.tip}</div>
     </div>
   `;
+  if (shouldScroll) scrollActiveIntoView();
 }
 
 function renderTimelineHTML(dayObj, currentMins) {
-  return `<div class="timeline">${dayObj.slots.map(s => {
+  return `<div class="timeline">${dayObj.slots.map((s, idx) => {
     const st = toMins(s.start), en = toMins(s.end);
-    let cls = "", stateBadge = "";
+    let cls = "", stateBadge = "", nodeTxt = String(idx + 1), miniProg = "";
     if (currentMins !== null) {
-      if (currentMins >= st && currentMins < en) { cls = "is-now"; stateBadge = `<span class="slot-badge b-now">● Now</span>`; }
-      else if (currentMins >= en) { cls = "is-past"; stateBadge = `<span class="slot-badge b-done">✓ Done</span>`; }
+      if (currentMins >= en) {
+        cls = "is-past";
+        nodeTxt = "✓";
+        stateBadge = `<span class="slot-badge b-done">✓ Done</span>`;
+      } else if (currentMins >= st && currentMins < en) {
+        cls = "is-now";
+        nodeTxt = "●";
+        const pct = Math.round(((currentMins - st) / Math.max(1, en - st)) * 100);
+        stateBadge = `<span class="slot-badge b-now">● On Track (${pct}%)</span>`;
+        miniProg = `<div class="slot-mini-prog"><div class="slot-mini-fill" style="width:${pct}%"></div></div>`;
+      } else {
+        const dm = st - currentMins;
+        const eta = dm >= 60 ? `In ${Math.floor(dm/60)}h ${dm%60}m` : `In ${dm}m`;
+        stateBadge = `<span class="slot-badge b-eta">${eta}</span>`;
+      }
     }
     const [tLabel, tCls] = tagInfo(s.tag);
     return `
       <div class="slot ${cls}">
+        <span class="slot-node">${nodeTxt}</span>
         <div class="slot-head">
-          <span class="slot-time">${fmt12(s.start)} – ${fmt12(s.end)}</span>
+          <div class="slot-time-wrap">
+            <span class="slot-time">${fmt12(s.start)} – ${fmt12(s.end)}</span>
+            <span class="slot-dur">${fmtDur(s.start, s.end)}</span>
+          </div>
           <div style="display:flex; gap:5px; align-items:center;">${stateBadge}<span class="slot-badge ${tCls}">${tLabel}</span></div>
         </div>
         <div class="slot-title">${s.title}</div>
         <div class="slot-sub">${s.sub}</div>
         <div class="slot-body">${s.desc}</div>
+        ${miniProg}
         <div class="btn-row">
           ${s.map ? `<a class="btn btn-teal" target="_blank" rel="noopener" href="${mapsUrl(s.map)}">📍 Maps</a>` : ""}
           ${s.phone ? `<a class="btn btn-green" href="tel:${s.phone}">📞 Call</a>` : ""}
@@ -1081,7 +1185,10 @@ function selectDay(idx) {
   const curMins = d.date === now.dateISO ? now.mins : null;
   document.getElementById("dayDetailArea").innerHTML = `
     <div class="card">
-      <div class="card-title"><span>Day ${d.day} — ${d.label}: ${d.title}</span></div>
+      <div class="card-title">
+        <span>Day ${d.day} — ${d.label}: ${d.title}</span>
+        <button class="btn btn-teal" style="padding:5px 10px; min-height:30px; font-size:11.5px;" onclick="openPreviewForDay('${d.date}', 600)">🧪 Simulate This Day</button>
+      </div>
       <div class="day-meta">
         <div class="meta-chip"><div class="meta-k">Route</div><div class="meta-v">${d.route}</div></div>
         <div class="meta-chip"><div class="meta-k">Transport</div><div class="meta-v">${d.transport}</div></div>
@@ -1173,13 +1280,17 @@ function renderContacts() {
 }
 
 // ============================================================================
-// NAVIGATION, SHARE & SIMULATOR
+// NAVIGATION, SHARE & ALL-12-DAY SIMULATOR
 // ============================================================================
 function switchTab(tabId) {
   document.querySelectorAll(".panel").forEach(p => p.classList.remove("active"));
   document.getElementById("panel-" + tabId).classList.add("active");
   document.querySelectorAll("[data-tab]").forEach(btn => btn.classList.toggle("active", btn.dataset.tab === tabId));
-  window.scrollTo({ top: 0, behavior: "smooth" });
+  if (tabId === "live") {
+    renderLive(true);
+  } else {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
 }
 document.querySelectorAll("[data-tab]").forEach(btn => btn.addEventListener("click", () => switchTab(btn.dataset.tab)));
 
@@ -1187,56 +1298,99 @@ document.getElementById("toggleSimBtn").addEventListener("click", () => {
   document.getElementById("simDrawer").classList.toggle("open");
 });
 
-document.getElementById("shareBtn").addEventListener("click", () => {
-  const url = window.location.href;
-  const shareData = { title: "Malaysia Family Holiday — Live Schedule", text: "Our live Dec 2026 – Jan 2027 Malaysia Trip moving schedule & bookings:", url };
-  if (navigator.share) {
-    navigator.share(shareData).catch(() => {});
-  } else {
-    copyText(url);
-  }
-});
+function stopAutoWalk() {
+  if (autoWalkTimer) { clearInterval(autoWalkTimer); autoWalkTimer = null; }
+  const btn = document.getElementById("simPlayBtn");
+  btn.textContent = "▶ Auto-Walk Day";
+  btn.classList.remove("playing");
+}
+
+function openPreviewForDay(dateISO, mins) {
+  stopAutoWalk();
+  document.getElementById("simDrawer").classList.add("open");
+  document.getElementById("simDaySelect").value = dateISO;
+  document.getElementById("simSlider").value = String(mins);
+  switchTab("live");
+  applySimulation(dateISO, mins);
+  scrollActiveIntoView();
+}
 
 function resetToLive() {
+  stopAutoWalk();
   simulatedMs = null;
-  document.getElementById("simPreset").value = "live";
-  document.getElementById("simCustom").value = "";
+  document.getElementById("simDaySelect").value = "live";
   document.getElementById("simDrawer").classList.remove("open");
-  renderLive();
+  renderLive(true);
   showToast("Live Malaysia Time (MYT)");
 }
 
-document.getElementById("simPreset").addEventListener("change", (e) => {
-  if (e.target.value === "live") { simulatedMs = null; }
-  else {
-    simulatedMs = Date.parse(e.target.value);
-    const matchIdx = TRIP_DAYS.findIndex(d => d.date === e.target.value.slice(0, 10));
-    if (matchIdx >= 0) selectDay(matchIdx);
-  }
-  renderLive();
+document.getElementById("simDaySelect").addEventListener("change", (e) => {
+  stopAutoWalk();
+  if (e.target.value === "live") { resetToLive(); return; }
+  const mins = Number(document.getElementById("simSlider").value) || 600;
+  applySimulation(e.target.value, mins);
 });
 
-document.getElementById("simCustom").addEventListener("change", (e) => {
-  if (!e.target.value) return;
-  simulatedMs = Date.parse(e.target.value + ":00+08:00");
-  document.getElementById("simPreset").value = "live";
-  const matchIdx = TRIP_DAYS.findIndex(d => d.date === e.target.value.slice(0, 10));
-  if (matchIdx >= 0) selectDay(matchIdx);
-  renderLive();
+document.getElementById("simSlider").addEventListener("input", (e) => {
+  const mins = Number(e.target.value);
+  let dateISO = document.getElementById("simDaySelect").value;
+  if (dateISO === "live") {
+    dateISO = TRIP_DAYS[0].date;
+    document.getElementById("simDaySelect").value = dateISO;
+  }
+  applySimulation(dateISO, mins);
+});
+
+document.getElementById("simPlayBtn").addEventListener("click", () => {
+  if (autoWalkTimer) { stopAutoWalk(); return; }
+  let dateISO = document.getElementById("simDaySelect").value;
+  if (dateISO === "live") {
+    dateISO = TRIP_DAYS[3].date; // Default to Dec 26 if user clicks Play directly
+    document.getElementById("simDaySelect").value = dateISO;
+    document.getElementById("simSlider").value = "450";
+  }
+  const btn = document.getElementById("simPlayBtn");
+  btn.textContent = "⏸ Pause Walk";
+  btn.classList.add("playing");
+  autoWalkTimer = setInterval(() => {
+    const slider = document.getElementById("simSlider");
+    let nextMins = Number(slider.value) + 15;
+    if (nextMins > 1425) {
+      const curIdx = TRIP_DAYS.findIndex(d => d.date === document.getElementById("simDaySelect").value);
+      if (curIdx >= 0 && curIdx + 1 < TRIP_DAYS.length) {
+        const nextDay = TRIP_DAYS[curIdx + 1].date;
+        document.getElementById("simDaySelect").value = nextDay;
+        nextMins = 420;
+      } else {
+        stopAutoWalk();
+        return;
+      }
+    }
+    slider.value = String(nextMins);
+    applySimulation(document.getElementById("simDaySelect").value, nextMins);
+  }, 700);
 });
 
 document.getElementById("simResetBtn").addEventListener("click", resetToLive);
 
+document.getElementById("shareBtn").addEventListener("click", () => {
+  const url = window.location.href;
+  const shareData = { title: "Malaysia Family Holiday — Live Schedule", text: "Our live Dec 2026 – Jan 2027 Malaysia Trip moving schedule & bookings:", url };
+  if (navigator.share) navigator.share(shareData).catch(() => {});
+  else copyText(url);
+});
+
 // INIT
+initSimDaySelect();
 renderBookings();
 renderChecklists();
 renderFood();
 renderContacts();
 selectDay(0);
-renderLive();
+renderLive(false);
 setInterval(() => {
-  if (simulatedMs !== null) simulatedMs += 1000;
-  renderLive();
+  if (simulatedMs !== null && !autoWalkTimer) simulatedMs += 1000;
+  if (!autoWalkTimer) renderLive(false);
 }, 1000);
 </script>
 </body>
