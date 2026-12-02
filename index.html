@@ -361,7 +361,7 @@
     <div class="hero-bar">
       <div>
         <div class="brand-title"><span class="pulse-dot"></span> Malaysia Trip 2026</div>
-        <div class="brand-sub">23 Dec – 3 Jan • 7 Pax • v3.0</div>
+        <div class="brand-sub">23 Dec – 3 Jan • 7 Pax • v3.1 (All 4 Stays Booked!)</div>
       </div>
       <div class="hero-right">
         <div class="clock-pill">
@@ -419,7 +419,7 @@
   <section class="panel active" id="panel-live">
     <div id="liveHeroArea"></div>
     <div id="liveTodayArea"></div>
-    <div class="sync-footer">Synced Master Schedule v3.0 • Last Updated: 2 Dec 2026 • Tip: Tap browser Share → "Add to Home Screen" to pin like an app!</div>
+    <div class="sync-footer">Synced Master Schedule v3.1 (All 4 Stays Confirmed!) • Last Updated: 2 Dec 2026 • Tip: Tap browser Share → "Add to Home Screen" to pin like an app!</div>
   </section>
 
   <!-- PANEL 2: FULL 12-DAY PLAN -->
@@ -431,8 +431,8 @@
   <!-- PANEL 3: BOOKINGS -->
   <section class="panel" id="panel-bookings">
     <div class="alert-box alert-green">
-      <strong class="a-head">Booked Total So Far: MYR 2,182.55 (MYR 1,294.60 Paid + RM 200 Deposit Paid!)</strong>
-      Penang VIP Suites (#1781994960), Arau H&amp;B Homestay (#1805140121 PAID), Langkawi Simfoni Lavanya Suite 06 (#1805141960 PAID + RM 200 deposit paid), Cuti Cuti 7-Pax Return Ferry (#1796191735-3075696 PAID), and Nafihan Toyota Innova Crysta (#ORD-6B0FCDB081B7C, balance at pickup). Only KL Hotel (Jan 2–3) left to book!
+      <strong class="a-head">ALL 4 STAYS + FERRY + INNOVA 100% CONFIRMED! (Total MYR 2,305.87)</strong>
+      Penang VIP Suites (#1781994960), Arau H&amp;B Homestay (#1805140121 PAID), Langkawi Simfoni Lavanya Suite 06 (#1805141960 PAID + RM 200 dep paid), Modern Cozy 3BR Suite Near KLIA (#1805301480, MYR 123.32 auto-charge 30 Dec), Cuti Cuti 7-Pax Ferry (#1796191735-3075696 PAID), and Nafihan Toyota Innova Crysta (#ORD-6B0FCDB081B7C)!
     </div>
     <div class="booking-grid" id="bookingCards"></div>
   </section>
@@ -667,35 +667,36 @@ const TRIP_DAYS = [
     ]
   },
   {
-    day: 11, date: "2027-01-02", label: "Sat 2 Jan", city: "Kuala Lumpur",
-    title: "Ipoh → KL: Brickfields Lunch, 3 PM Check-in & Petronas Twin Towers Finale",
-    route: "Ipoh → Kuala Lumpur", transport: "Honda City (~205 km) [+ Opt ETS]",
-    stay: "KL Hotel (TO BE BOOKED)", pace: "Highway + KL Grand Finale",
-    tip: "Leave Honda City parked at KL hotel Saturday evening and use Grab downtown — sleep by 10 PM sharp for 5 AM wake-up!",
+    day: 11, date: "2027-01-02", label: "Sat 2 Jan", city: "Mitsui / KLIA",
+    title: "Ipoh → Mitsui Outlet Park KLIA Shopping & Modern Cozy 3BR Suite Near KLIA",
+    route: "Ipoh → Kota Warisan → Mitsui Outlet Park", transport: "Honda City (~250 km via ELITE — No KL Traffic!)",
+    stay: "Modern Cozy 3BR Suite Near KLIA (#1805301480)", pace: "Relaxed Drive + Outlet Shopping",
+    tip: "Staying at 1 Jalan WP 3/3 (Kota Warisan) is only 15–20 mins from KLIA — everyone gets extra sleep tomorrow morning!",
     slots: [
-      { start: "00:00", end: "08:30", tag: "stay", title: "Overnight Rest & Final Morning in Ipoh", sub: "Wake up ~7:45 AM", desc: "Final check of rooms before loading suitcases!", map: "Ipoh Perak Malaysia" },
-      { start: "08:30", end: "09:30", tag: "stay", title: "Final Ipoh Breakfast &amp; Load Flight Suitcases", sub: "Optional: 2 adults + big suitcases via 2h 15m ETS to KL Sentral", desc: "<strong>PASSPORT CHECK: CARRY ALL 7 ORIGINAL PASSPORTS!</strong> Double-check home for chargers &amp; souvenirs before departing.", map: "Ipoh Railway Station" },
-      { start: "09:30", end: "12:30", tag: "drive", title: "Road Trip: Ipoh → Kuala Lumpur", sub: "PLUS Southbound (~205 km, ~2h 30m – 3h)", desc: "Smooth Saturday morning drive; quick coffee stop at Tapah or Behrang R&R.", map: "Brickfields Little India Kuala Lumpur" },
-      { start: "12:30", end: "15:00", tag: "food", title: "Indian Lunch in Brickfields (KL Little India!)", sub: "MTR 1924 Malaysia / Saravanaa Bhavan / Jai Hind", desc: "Fun Bengaluru nostalgia at MTR 1924 (authentic Bangalore Rava Idli & Masala Dosa!), pure veg Saravanaa Bhavan, or Jai Hind + Little India sweets stroll!", map: "MTR 1924 Malaysia Brickfields" },
-      { start: "15:00", end: "16:30", tag: "stay", title: "Check-in at Kuala Lumpur Hotel & Web Check-in", sub: "KL Hotel TO BE BOOKED (Check-in 3:00 PM)", desc: "Freshen up, complete Online Web Check-in for tomorrow's 9:30 AM BLR flight, and inform reception of 5:15–5:30 AM early checkout.", map: "KLCC Kuala Lumpur" },
-      { start: "16:30", end: "19:00", tag: "sight", title: "Afternoon KL Highlight (Pick 1)", sub: "Batu Caves OR Petrosains / Aquaria + Saloma Link", desc: "Option A: Batu Caves 272 rainbow steps (cooler after 4:30 PM; watch monkeys!). Option B: Indoor Petrosains / Aquaria KLCC + neon Saloma Link Bridge at dusk!", map: "Batu Caves Selangor Malaysia" },
-      { start: "19:00", end: "22:00", tag: "sight", title: "GRAND FINALE: Petronas Twin Towers & 8 PM Fountain!", sub: "Suria KLCC Esplanade & Symphony Lake", desc: "7 PM farewell Indian dinner at Restoran Pelita Nasi Kandar (Jalan Ampang, 5m walk) or KLCC. 8:00 PM (and 9:00 PM): FREE Lake Symphony Light & Sound Fountain Show right beneath the glittering Twin Towers!", map: "Suria KLCC Lake Symphony" },
-      { start: "22:00", end: "24:00", tag: "stay", title: "EARLY LIGHTS OUT! (4:45 AM Wake-Up)", sub: "Confirm KLIA Terminal 1 vs Terminal 2 tonight!", desc: "Set two alarms; lay out passports, boarding passes & kids' travel clothes by the door.", map: "KLCC Kuala Lumpur" }
+      { start: "00:00", end: "08:30", tag: "stay", title: "Overnight Rest & Final Morning in Ipoh", sub: "Wake up ~7:45 AM", desc: "Final check of rooms before loading flight suitcases!", map: "Ipoh Perak Malaysia" },
+      { start: "08:30", end: "09:30", tag: "stay", title: "Final Ipoh Breakfast &amp; Load Flight Suitcases", sub: "1 Jalan WP 3/3 is ~5 mins from Salak Tinggi ERL if 2 pax take train", desc: "<strong>PASSPORT CHECK: CARRY ALL 7 ORIGINAL PASSPORTS!</strong> Load Bengaluru flight suitcases + 1-night bag cleanly.", map: "Ipoh Perak Malaysia" },
+      { start: "09:30", end: "12:30", tag: "drive", title: "Road Trip: Ipoh → Kota Warisan / Sepang", sub: "PLUS Southbound → ELITE Highway (~250 km, ~3 hrs)", desc: "Smooth Saturday cruise bypassing downtown KL traffic! Quick coffee & stretch break at Tapah or Rawang R&R.", map: "Kota Warisan Sepang Selangor" },
+      { start: "12:30", end: "14:00", tag: "food", title: "Indian / Mamak Lunch in Kota Warisan", sub: "Restoran Al-Bismi / Restoran Ceria Maju (5 mins from Suite!)", desc: "Banana leaf rice, biryani, roti canai & teh tarik right beside your Kota Warisan stay before check-in!", map: "Restoran Al-Bismi Kota Warisan Sepang" },
+      { start: "14:00", end: "15:00", tag: "sight", title: "Optional Stop: Putrajaya Pink Mosque OR Head Early to Mitsui", sub: "Putrajaya ~15m • Mitsui Outlet Park ~10–15m (Opens 10 AM)", desc: "Quick scenic family photo stop at Putra Mosque (Putrajaya) OR cool off early inside Mitsui Outlet Park KLIA before 3:00 PM check-in!", map: "Mitsui Outlet Park KLIA Sepang" },
+      { start: "15:00", end: "16:30", tag: "stay", title: "Check-in: Modern Cozy 3BR Suite Near KLIA &amp; Web Check-in!", sub: "1 Jalan WP 3/3, 43900 Sepang • #1805301480 (+60387031962)", desc: "CONFIRMED (MYR 123.32 auto-charges 30 Dec)! 100 m² 3BR Suite (2 Queen + 1 Single Bed, FREE Parking, WiFi &amp; Gym). Drop all suitcases &amp; complete online web check-in for tomorrow's 9:30 AM flight!", map: "1 Jalan WP 3/3 Sepang 43900", phone: "+60387031962", ref: "1805301480" },
+      { start: "16:30", end: "20:00", tag: "sight", title: "Mitsui Outlet Park KLIA Sepang (Shopping &amp; Family Hangout!)", sub: "Persiaran Komersial, 64000 KLIA • Open until 10:00 PM", desc: "Huge factory outlet deals (Nike, Adidas, Coach, Puma, Skechers, kids' wear, luggage &amp; chocolates!), 100% air-conditioned with cafés, Japan Avenue &amp; live KLIA flight screens!", map: "Mitsui Outlet Park KLIA Sepang" },
+      { start: "20:00", end: "21:30", tag: "food", title: "Farewell Malaysia Family Dinner", sub: "Restoran Al-Bismi / Ceria Maju (Kota Warisan) or Mitsui", desc: "Relaxed final family dinner just 5 mins from your suite — zero traffic stress!", map: "Restoran Al-Bismi Kota Warisan Sepang" },
+      { start: "21:30", end: "24:00", tag: "stay", title: "Pack Mitsui Shopping &amp; Early Sleep (5:30 AM Wake-Up!)", sub: "Only 15–20 mins drive to KLIA tomorrow!", desc: "Pack Mitsui purchases inside checked suitcases (check weight limits!). Confirm KLIA Terminal 1 vs Terminal 2 &amp; place ALL 7 passports + boarding passes by the door!", map: "1 Jalan WP 3/3 Sepang 43900" }
     ]
   },
   {
     day: 12, date: "2027-01-03", label: "Sun 3 Jan", city: "KLIA → Home",
-    title: "Early KLIA Drop-off (9:30 AM Flight) & Ravi's Family Drive Back to Ipoh",
-    route: "KL Hotel → KLIA → Ipoh / Bengaluru", transport: "Honda City + 9:30 AM Flight",
-    stay: "Home Sweet Home!", pace: "Dawn Airport Run + Relaxed Return",
+    title: "Relaxed Morning KLIA Send-Off (9:30 AM Flight) & Ravi's Family Return to Ipoh",
+    route: "Sepang Suite → KLIA (15m!) → Ipoh / BLR", transport: "Honda City + 9:30 AM Flight",
+    stay: "Home Sweet Home!", pace: "Easy 15-Min Airport Drop-off + Return Drive",
     tip: "Safe flight to Praveen, Bowya & Arjun — message the family WhatsApp group once landed in Bengaluru (~11:05 AM IST)!",
     slots: [
-      { start: "00:00", end: "04:45", tag: "stay", title: "Early Sleep at KL Hotel", sub: "Alarms set for 4:45 AM!", desc: "Final hours of rest before airport transfer.", map: "KLCC Kuala Lumpur" },
-      { start: "04:45", end: "05:30", tag: "stay", title: "Early Wake-Up &amp; Express Hotel Check-out", sub: "Check rooms, safes &amp; chargers!", desc: "<strong>FINAL PASSPORT CHECK: Verify ALL 7 ORIGINAL PASSPORTS &amp; boarding passes in hand!</strong> Return keys &amp; load Bengaluru suitcases into car.", map: "Kuala Lumpur International Airport" },
-      { start: "05:30", end: "06:30", tag: "drive", title: "Drive KL Hotel → KLIA (T1 or T2)", sub: "~60 km via MEX / ELITE (~50–60 mins Sunday AM)", desc: "Verify Terminal 1 vs Terminal 2 before departing! Arrive KLIA 3 hours before international flight.", map: "Kuala Lumpur International Airport" },
-      { start: "06:30", end: "08:00", tag: "food", title: "KLIA Check-in & Farewell Breakfast Together", sub: "Departure Hall Drop-Off • 9:30 AM Flight", desc: "Baggage drop & boarding passes for Praveen, Bowya & Arjun. Share one final warm coffee/breakfast landside before immigration (~7:45 AM)!", map: "Kuala Lumpur International Airport" },
-      { start: "08:00", end: "12:30", tag: "drive", title: "Ravi's Family Drives KLIA → Ipoh + Flight KUL → BLR (9:30 AM)", sub: "Honda City (4 Pax — Roomy!) • Flight arr BLR ~11:05 AM IST", desc: "Ravi, Raji, Jaghan & Viyanka cruise north with leisurely R&R breakfast stop (home in Ipoh ~12:30 PM). Praveen, Bowya & Arjun depart KLIA at 9:30 AM MYT!", map: "Ipoh Perak Malaysia" },
-      { start: "12:30", end: "24:00", tag: "stay", title: "Home Sweet Home — Trip Complete!", sub: "Safe arrivals in both Ipoh & Bengaluru!", desc: "Unpack, rest & share favorite family photos from an unforgettable 12-day Malaysia holiday!", map: "Ipoh Perak Malaysia" }
+      { start: "00:00", end: "05:30", tag: "stay", title: "Restful Sleep at KLIA 3BR Suite (Extra Sleep!)", sub: "Alarms set for 5:30 AM — only 15–20m to KLIA!", desc: "No 4:30 AM rush thanks to staying right beside KLIA!", map: "1 Jalan WP 3/3 Sepang 43900" },
+      { start: "05:30", end: "06:05", tag: "stay", title: "Wake-Up, Room Check &amp; Express Check-out", sub: "Modern Cozy 3BR Suite Near KLIA (#1805301480)", desc: "<strong>FINAL PASSPORT CHECK: Verify ALL 7 ORIGINAL PASSPORTS &amp; boarding passes in hand!</strong> Check all 3 bedrooms, drop keys &amp; load Bengaluru suitcases into Honda City.", map: "1 Jalan WP 3/3 Sepang 43900", phone: "+60387031962", ref: "1805301480" },
+      { start: "06:05", end: "06:30", tag: "drive", title: "Quick 15–20 Min Drive: Suite → KLIA (T1 or T2)", sub: "~15 km straight into KLIA Departure Level!", desc: "Verify Terminal 1 vs Terminal 2 before departing! Breeze into KLIA Departure Drop-off right at 6:30 AM (full 3 hours before international flight!).", map: "Kuala Lumpur International Airport" },
+      { start: "06:30", end: "08:00", tag: "food", title: "KLIA Check-in &amp; Farewell Breakfast Together", sub: "Departure Hall Drop-Off • 9:30 AM BLR Flight", desc: "Baggage drop &amp; boarding passes for Praveen, Bowya &amp; Arjun. Share one final warm coffee/breakfast landside before immigration (~7:45 AM)!", map: "Kuala Lumpur International Airport" },
+      { start: "08:00", end: "12:30", tag: "drive", title: "Ravi's Family Drives KLIA → Ipoh + Flight KUL → BLR (9:30 AM)", sub: "Honda City (4 Pax — Roomy!) • Flight arr BLR ~11:05 AM IST", desc: "Ravi, Raji, Jaghan &amp; Viyanka cruise north with leisurely R&amp;R breakfast stop (home in Ipoh ~12:00–12:30 PM). Praveen, Bowya &amp; Arjun depart KLIA at 9:30 AM MYT!", map: "Ipoh Perak Malaysia" },
+      { start: "12:30", end: "24:00", tag: "stay", title: "Home Sweet Home — Trip Complete!", sub: "Safe arrivals in both Ipoh &amp; Bengaluru!", desc: "Unpack, rest &amp; share favorite family photos from an unforgettable 12-day Malaysia holiday!", map: "Ipoh Perak Malaysia" }
     ]
   }
 ];
@@ -770,17 +771,18 @@ const BOOKINGS = [
     phone: "+601110108985", wa: "601110108985", map: "Jetty Point Complex Langkawi"
   },
   {
-    status: "PENDING / TO BOOK", stClass: "st-pend",
-    title: "6. Kuala Lumpur Stay (1 Night) + Flights Info",
-    ref: "TO-BE-BOOKED",
+    status: "CONFIRMED (Auto-Charge 30 Dec)", stClass: "st-conf",
+    title: "6. Modern Cozy 3BR Suite Near KLIA — Sepang (1 Night)",
+    ref: "1805301480",
     rows: [
-      ["KL Hotel Target", "Sat 2 Jan (3:00 PM) → Sun 3 Jan (Early 5:00 AM Exit) • KLCC / KL Sentral / Bukit Bintang w/ parking"],
-      ["Flight In", "Wed 23 Dec • Dep Bengaluru 11:55 AM IST → Arr KLIA ~6:30 PM MYT (Confirm T1 vs T2)"],
-      ["Flight Out", "Sun 3 Jan • Dep KLIA 9:30 AM MYT → Arr Bengaluru ~11:05 AM IST (Arrive KLIA 6:30 AM!)"],
-      ["Old Agoda Check", "Verify cancelled Kuah Apartments (#1781971658) won't auto-charge on Dec 25!"]
+      ["Dates", "Sat 2 Jan (3:00 PM) → Sun 3 Jan (Early ~6:00 AM Exit! Official 12 PM)"],
+      ["Unit", "100 m² 3BR Suite • 2 Queen Beds + 1 Single Bed • 4 Adults + 3 Kids"],
+      ["Address", "1 Jalan WP 3/3, 43900 Sepang / Kota Warisan (10–15m to Mitsui • 15–20m to KLIA!)"],
+      ["Payment", "MYR 123.32 auto-charges 30 Dec (Visa ••3245, after RM 64.43 AgodaCash; Free cancel until 31 Dec!)"],
+      ["Benefits", "FREE Parking, Free WiFi & Free Fitness Center Access"]
     ],
-    warn: "Remember Praveen, Bowya & Arjun must submit Malaysia Digital Arrival Card (MDAC) online Dec 20–22!",
-    map: "Kuala Lumpur International Airport"
+    warn: "Notify +60387031962 ahead of ~3 PM Sat arrival & ~6:00 AM Sun early checkout key-drop! Also confirm BLR↔KUL flights (KLIA T1 vs T2) & submit MDAC Dec 20–22.",
+    phone: "+60387031962", map: "1 Jalan WP 3/3 Sepang 43900"
   }
 ];
 
@@ -791,8 +793,8 @@ const CHECKLIST_GROUPS = [
       { id: "p0", text: "Follow up with Langkawi Simfoni Lavanya Suite 06 (+60127403818) for OFFICIAL RECEIPT of the RM 200 deposit ALREADY PAID!", meta: "URGENT • Follow up NOW" },
       { id: "p1", text: "WhatsApp Nafihan Car Rental (+601110108985): confirm exact remaining pickup payment (RM 454 vs RM 504), 7:45 AM Dec 28 meet-up & 2:00 PM Dec 30 return", meta: "URGENT • Pay Balance at Pickup" },
       { id: "p2", text: "Verify Agoda Support closes cancelled Kuah Apartments (#1781971658) so Visa ••3245 isn't charged Dec 25", meta: "URGENT • By 8 Dec" },
-      { id: "p3", text: "Book Kuala Lumpur Hotel (Sat 2 Jan 3 PM – Sun 3 Jan 5 AM) near KLCC / KL Sentral with car parking", meta: "HIGH • By 12 Dec" },
-      { id: "p4", text: "Ensure Visa ••3245 ready for Penang VIP Suites auto-charge (MYR 433.95 on 8 Dec) & print Cuti Cuti Ferry PDF", meta: "HIGH • 8 Dec" },
+      { id: "p3", text: "Notify Modern Cozy 3BR Suite Near KLIA (+60387031962, #1805301480) of Sat 2 Jan 3 PM arrival & Sun 3 Jan 6:00 AM early checkout", meta: "MEDIUM • By 29 Dec" },
+      { id: "p4", text: "Ensure Visa ••3245 ready for auto-charges: Penang VIP Suites (MYR 433.95 on 8 Dec) & KLIA 3BR Suite (MYR 123.32 on 30 Dec) + print Cuti Cuti Ferry PDF", meta: "HIGH • 8 Dec & 30 Dec" },
       { id: "p5", text: "Message Arau H&B Homestay (#1805140121) on Agoda for host phone & 5:00 AM early checkout key-drop plan", meta: "MEDIUM • By 20 Dec" },
       { id: "p6", text: "WhatsApp Penang VIP Suites (+60194801273, Dec 21) & Simfoni Lavanya (+60127403818, Dec 25) for check-in guides", meta: "MEDIUM • Dec 21 & 25" },
       { id: "p7", text: "Pre-book Penang Hill Fast Lane (Dec 25), The TOP Komtar (Dec 26) & Langkawi SkyCab Express (Dec 29)", meta: "MEDIUM • By 20 Dec" },
@@ -847,8 +849,8 @@ const RESTAURANTS = [
   { city: "Langkawi", name: "Tomato Nasi Kandar / Hameed's", area: "Near Kuah Jetty & Inside Jetty Point", meal: "24-Hr / Quick", desc: "Ultra-convenient right after 6:30 AM ferry or before 3:30 PM ferry! Roti canai, teh tarik, biryani & nasi kandar.", hours: "24 Hours (Tomato)", map: "Tomato Nasi Kandar Kuah Langkawi" },
   { city: "Langkawi", name: "Mumbai Palace / Asian Tadka / Kirthika", area: "Pantai Cenang Strip", meal: "Lunch / Dinner", desc: "Mumbai Palace (Butter Chicken/Rogan Josh), Asian Tadka (North Indian parathas/karahi), Kirthika Kitchen (South Indian dosa).", hours: "11:30 AM – 11 PM", map: "Mumbai Palace Langkawi" },
   { city: "Ipoh", name: "Sri Ananda Bahwan / Ganesh Mess / Pakeeza / M Salim", area: "Central Ipoh / Old Town", meal: "All Meals", desc: "Ananda Bahwan (all-day), Ganesh Mess (rustic banana leaf), Pakeeza (NYE Mughlai/Biryani), M Salim (Nasi Kandar).", hours: "7 AM – 10 PM+", map: "Pakeeza Restaurant Ipoh" },
-  { city: "KL", name: "MTR 1924 / Saravanaa Bhavan / Jai Hind", area: "Brickfields (KL Little India)", meal: "Day 11 Lunch", desc: "MTR 1924 (iconic Bengaluru heritage Rava Idli & Masala Dosa!), pure veg Saravanaa Bhavan & Jai Hind.", hours: "8 AM – 10 PM", map: "MTR 1924 Malaysia Brickfields" },
-  { city: "KL", name: "Restoran Pelita Nasi Kandar", area: "Jalan Ampang (5 mins walk from KLCC!)", meal: "Day 11 Dinner", desc: "Super easy final Malaysia family dinner right beside Petronas Twin Towers & 8 PM Lake Symphony show!", hours: "24 Hours", map: "Restoran Pelita Jalan Ampang KLCC" }
+  { city: "Mitsui / KLIA", name: "Restoran Al-Bismi / Restoran Ceria Maju", area: "Kota Warisan, Sepang (5m from KLIA Suite!)", meal: "Day 11 Lunch & Dinner", desc: "Local Indian-Muslim / Mamak favorites right beside 1 Jalan WP 3/3 — banana leaf, roti canai, biryani & teh tarik!", hours: "7 AM – 11 PM+", map: "Restoran Al-Bismi Kota Warisan Sepang" },
+  { city: "Mitsui / KLIA", name: "Mitsui Outlet Park KLIA Dining / Japan Ave", area: "Persiaran Komersial, 64000 KLIA (10–15m from Suite)", meal: "Day 11 Tea / Dinner", desc: "Wide air-conditioned cafés, food court & family dining right inside Mitsui Outlet Park while shopping!", hours: "10 AM – 10 PM", map: "Mitsui Outlet Park KLIA Sepang" }
 ];
 
 const CONTACTS = [
@@ -858,7 +860,8 @@ const CONTACTS = [
   { name: "Perai Ayya Muniswarar Temple", sub: "Day 5 Darshan & 12:30 PM Sunday Lunch", phone: "+6043901957" },
   { name: "Simfoni Lavanya Suite 06", sub: "Agoda #1805141960 • Get RM 200 Receipt!", phone: "+60127403818", wa: "60127403818" },
   { name: "Nafihan Car Rental (Innova)", sub: "Order #ORD-6B0FCDB081B7C • Bal at Pickup", phone: "+601110108985", wa: "601110108985" },
-  { name: "Cuti Cuti Langkawi Ferry", sub: "Ref #1796191735-3075696 (7 Pax 2-Way)", phone: "+6049610099" }
+  { name: "Cuti Cuti Langkawi Ferry", sub: "Ref #1796191735-3075696 (7 Pax 2-Way)", phone: "+6049610099" },
+  { name: "Modern Cozy 3BR Suite Near KLIA", sub: "Agoda #1805301480 • 15m to KLIA & Mitsui!", phone: "+60387031962" }
 ];
 
 // ============================================================================
@@ -1001,10 +1004,10 @@ function renderLive(shouldScroll = false) {
         </div>
       </div>
       <div class="alert-box alert-amber">
-        <strong class="a-head">Top Pre-Trip Reminders Right Now:</strong>
+        <strong class="a-head">Top Pre-Trip Reminders (ALL 4 STAYS BOOKED!):</strong>
         1) Follow up with Simfoni Lavanya Suite (+60127403818) for <strong>OFFICIAL RECEIPT</strong> of RM 200 deposit already paid! &nbsp;
         2) Innova Crysta (#ORD-6B0FCDB081B7C): remaining balance paid at Jetty Point pickup — quick-confirm exact amount w/ +601110108985. &nbsp;
-        3) Book KL Hotel (Jan 2–3) &amp; verify cancelled Kuah Apartments (#1781971658) closed before Dec 25!
+        3) Auto-charges on Visa ••3245: Penang Dec 8 (RM 433.95) &amp; KLIA Suite Dec 30 (RM 123.32) — verify cancelled Kuah Apartments (#1781971658) closed!
       </div>
     `;
     todayArea.innerHTML = `
@@ -1245,7 +1248,7 @@ function toggleCheck(id, val) {
 }
 
 function renderFood() {
-  const cities = ["All", "Penang", "Perai & Arau", "Langkawi", "Ipoh", "KL"];
+  const cities = ["All", "Penang", "Perai & Arau", "Langkawi", "Ipoh", "Mitsui / KLIA"];
   document.getElementById("foodFilters").innerHTML = cities.map(c =>
     `<button class="filter-chip ${c === activeFoodCity ? "active" : ""}" onclick="setFoodCity('${c}')">${c}</button>`
   ).join("");
